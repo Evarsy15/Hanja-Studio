@@ -1,5 +1,12 @@
-// The board always spans 500 logical units, including after a resize.
-function bindBoard(el, target, changed) {
+// Diagnostic boards use 500 logical units. The scratchpad uses a wider sheet.
+function bindBoard(
+  el,
+  target,
+  changed,
+  width = 500,
+  height = 500,
+  lineWidth = 7,
+) {
   const ctx = el.getContext("2d");
   let strokes = [],
     current = null,
@@ -8,8 +15,8 @@ function bindBoard(el, target, changed) {
     highlight = [],
     regions = [];
   function draw(notify = true) {
-    ctx.clearRect(0, 0, 500, 500);
-    ctx.lineWidth = 7;
+    ctx.clearRect(0, 0, width, height);
+    ctx.lineWidth = lineWidth;
     ctx.lineJoin = ctx.lineCap = "round";
     for (const { id, points } of [...strokes, ...(current ? [current] : [])]) {
       ctx.strokeStyle = highlight.includes(id) ? "#bd4831" : "#193a33";
@@ -26,13 +33,13 @@ function bindBoard(el, target, changed) {
     ctx.restore();
     if (notify) changed(strokes.length, !!current);
   }
-  ctx.scale(el.width / 500, el.height / 500);
+  ctx.scale(el.width / width, el.height / height);
   function sample(e) {
     const rect = el.getBoundingClientRect();
-    const clamp = (v) => Math.max(0, Math.min(500, v));
+    const clamp = (v, size) => Math.max(0, Math.min(size, v));
     current.points.push({
-      x: clamp(((e.clientX - rect.left) * 500) / rect.width),
-      y: clamp(((e.clientY - rect.top) * 500) / rect.height),
+      x: clamp(((e.clientX - rect.left) * width) / rect.width, width),
+      y: clamp(((e.clientY - rect.top) * height) / rect.height, height),
       tMs: Math.round(e.timeStamp - start),
     });
   }
@@ -86,7 +93,7 @@ function bindBoard(el, target, changed) {
         version: "1.0",
         requestId: crypto.randomUUID(),
         target,
-        canvas: { width: 500, height: 500 },
+        canvas: { width, height },
         strokes: structuredClone(strokes),
       };
     },

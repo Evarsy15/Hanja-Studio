@@ -8,14 +8,24 @@ const esc = (x) =>
 const icon = (name) => `<i data-lucide="${name}"></i>`;
 const button = (action, label, cls = "") =>
   `<button class="${cls}" data-act="${action}">${label}</button>`;
-const modes = [
-  ["write", "pen-line", "필기 연습"],
+const learning = [
+  ["notes", "pen-line", "필기 연습"],
   ["flip", "layers", "암기 카드"],
+];
+const quizzes = [
+  ["word", "square-pen", "단어 쓰기"],
+  ["write", "brush", "쓰기 퀴즈"],
+  ["reading", "book-open", "음 맞히기"],
+  ["meaning", "book-marked", "뜻 맞히기"],
   ["quiz", "list-checks", "객관식 퀴즈"],
 ];
+const modes = [learning[1], ...quizzes];
+const shortcuts = (items) =>
+  `<div class="modes">${items.map(([id, i, t]) => button(id, `<b>${icon(i)}</b><strong>${t}</strong>`)).join("")}</div>`;
 const nav = [
   ["home", "house", "홈"],
-  ...modes,
+  ...learning,
+  ["quizzes", "list-checks", "퀴즈"],
   ["library", "book-open", "한자 사전"],
   ["saved", "bookmark", "북마크"],
   ["review", "history", "복습 노트"],
@@ -36,7 +46,7 @@ function save() {
   }
 }
 const dateKey = () => new Date().toLocaleDateString("sv-SE");
-const all = () => [...cards, ...db.extra];
+const all = () => [...cards, ...words, ...db.extra];
 const find = (id) => all().find((c) => c.id === id);
 const hanja = () => coursePool(all(), db);
 function firstCard() {
@@ -73,7 +83,7 @@ let page = db.grade ? "home" : "profile",
   run = 0;
 const main = $("main"),
   modal = $("dialog");
-const modeInfo = () => nav.find((n) => n[0] === page);
+const modeInfo = () => [...nav, ...quizzes].find((n) => n[0] === page);
 function mark(c) {
   return `<button data-act="star:${c.id}" aria-label="북마크" aria-pressed="${db.saved.includes(c.id)}" class="star">${icon("bookmark")}</button>`;
 }
@@ -84,12 +94,14 @@ function side() {
     nav
       .slice(0, -2)
       .map(
-        ([id, i, t], j) =>
-          (j === 1
+        ([id, i, t]) =>
+          (id === "notes"
             ? "<small>학습</small>"
-            : j === 4
-              ? "<small>내 서재</small>"
-              : "") +
+            : id === "quizzes"
+              ? "<hr>"
+              : id === "library"
+                ? "<small>내 서재</small>"
+                : "") +
           button(
             id,
             icon(i) +
@@ -97,7 +109,10 @@ function side() {
               (id === "review" && db.review.length
                 ? `<em>${db.review.length}</em>`
                 : ""),
-            id === page ? "active" : "",
+            id === page ||
+              (id === "quizzes" && quizzes.some((q) => q[0] === page))
+              ? "active"
+              : "",
           ),
       )
       .join("") +
@@ -108,10 +123,13 @@ function render() {
   main.innerHTML = `<header><h1>${page === "home" ? "학습 홈" : modeInfo()[2]}</h1><span>${icon("calendar-days")}${new Date().toLocaleDateString("ko-KR", { dateStyle: "full" })}</span></header><section></section>`;
   const body = $("section");
   if (page === "profile") profile(body);
+  else if (page === "notes") notebook(body);
+  else if (page === "quizzes") body.innerHTML = quizMenu();
   else if (page === "home") {
     art ??= panorama();
-    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(courseTitle(db))}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "써 보기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
-  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(courseTitle(db)) + " · 과정 변경", "link")}</h2><div class="modes">${modes.map(([id, i, t]) => button(id, `<b>${icon(i)}</b><strong>${t}</strong>`)).join("")}</div>
+    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(courseTitle(db))}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "쓰기 퀴즈", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
+  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(courseTitle(db)) + " · 과정 변경", "link")}</h2>${shortcuts(learning)}
+  <h2>퀴즈</h2>${quizMenu()}
   <h2>과정 한자 ${button("courseList", "과정 전체 보기 " + icon("chevron-right"), "link")}</h2><div class="shelf">${hanja()
     .slice(0, 6)
     .map((c) =>
@@ -135,7 +153,7 @@ function render() {
       : empty("학습 기록 없음") +
         button("drawn", "추첨한 한자 보기", "outline");
   } else {
-    body.innerHTML = `<div class="bar"><label>${icon("search")}<input id="query" value="${esc(query)}" placeholder="한자, 뜻, 음 검색"></label>${button("studyList", "목록 암기 " + icon("arrow-right"), "primary")}</div><div class="tabs">${["전체", "내 과정", "한자", "사자성어", "반대 한자", "반대어", "가져온 자료"].map((f, i) => button("filter:" + f, f, filter === f ? "active" : "")).join("")}</div><div id="results"></div>`;
+    body.innerHTML = `<div class="bar"><label>${icon("search")}<input id="query" value="${esc(query)}" placeholder="한자, 뜻, 음 검색"></label>${button("studyList", "목록 암기 " + icon("arrow-right"), "primary")}</div><div class="tabs">${["전체", "내 과정", "한자", "한자어", "사자성어", "반대 한자", "반대어", "가져온 자료"].map((f, i) => button("filter:" + f, f, filter === f ? "active" : "")).join("")}</div><div id="results"></div>`;
     $("#query").oninput = (e) => {
       query = e.target.value;
       list();
@@ -190,11 +208,20 @@ function list(limit = 100) {
 }
 function showDetail(c) {
   detail = c;
-  modal.innerHTML = `<div class="bar">${mark(c)}${button("close", icon("x") + "닫기", "link")}</div><div class="han big">${c.term}</div><h2>${esc(gloss(c))}</h2><div class="actions">${button("reviewToggle", db.review.includes(c.id) ? "복습에서 제외" : "복습에 추가", "outline")}${c.category === "한자" ? button("practice:" + c.id, icon("pen-line") + "써 보기", "primary") : ""}</div>`;
+  modal.innerHTML = `<div class="bar">${mark(c)}${button("close", icon("x") + "닫기", "link")}</div><div class="han big">${c.term}</div><h2>${esc(gloss(c))}</h2><div class="actions">${button("reviewToggle", db.review.includes(c.id) ? "복습에서 제외" : "복습에 추가", "outline")}${c.category === "한자" ? button("practice:" + c.id, icon("pen-line") + "쓰기 퀴즈", "primary") : ""}</div>`;
   drawIcons();
   if (!modal.open) modal.showModal();
 }
+function quizMenu() {
+  return `<div class="quiz-menu"><div><h3>주관식</h3>${shortcuts(quizzes.slice(0, -1))}</div><div><h3>객관식</h3>${shortcuts(quizzes.slice(-1))}</div></div>`;
+}
+let wordScope = "";
 function start(mode, items) {
+  if (mode === "word" && !items) {
+    const pool = wordPool(hanja());
+    wordScope = pool.length ? "내 과정" : "공통 어휘";
+    items = mix(pool.length ? pool : words).slice(0, 10);
+  }
   page = mode;
   deck = items || mix(hanja()).slice(0, 10);
   score = pos = 0;
@@ -213,9 +240,10 @@ function study(body) {
     body.innerHTML = `<div class="empty">${icon("circle-check")}<h2>학습 완료</h2><p>${deck.length}개 중 ${score}개 완료 · ${deck.length - score}개 복습 필요</p><div class="actions">${button("repeat", "다시 학습", "outline")}${button("review", "복습 노트", "primary")}</div></div>`;
     return;
   }
-  body.innerHTML = `<div class="bar"><span>${c.category}　 ${pos + 1} / ${deck.length}</span><progress max="${deck.length}" value="${pos + 1}"></progress>${mark(c)}</div><article></article>`;
+  body.innerHTML = `<div class="bar"><span>${page === "word" ? wordScope : c.category}　 ${pos + 1} / ${deck.length}</span><progress max="${deck.length}" value="${pos + 1}"></progress>${mark(c)}</div><article></article>`;
   const area = $("article");
-  if (page === "write") {
+  if (["word", "reading", "meaning"].includes(page)) shortAnswer(area, c);
+  else if (page === "write") {
     area.innerHTML = `<div class="write"><div><div class="board"><canvas width="1000" height="1000" aria-label="필기판"></canvas></div><div class="actions">${button("undo", icon("undo-2") + "한 획 취소", "link")}${button("clear", icon("trash-2") + "지우기", "link")}</div></div><div class="prompt"><small>다음 훈음에 맞는 한자를 쓰세요</small><h2>${esc(gloss(c))}</h2><div id="answer" aria-live="polite"></div></div></div>`;
     board = bindBoard($("canvas"), c.term, (count, busy) => {
       run++;
@@ -312,7 +340,7 @@ function finish(ok, advance = true) {
   }
 }
 function settings(body) {
-  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>필기는 저장하지 않습니다. 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
+  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
   $("#file").onchange = async (e) => {
     const file = e.target.files[0],
       info = $("#importInfo");
@@ -370,8 +398,8 @@ document.addEventListener("click", (e) => {
     list();
   }
   if (modal.open) modal.close();
+  if (modes.some((m) => m[0] === a)) return start(a);
   if (nav.some((n) => n[0] === a)) {
-    if (modes.some((m) => m[0] === a)) return start(a);
     page = a;
     query = "";
     filter = "전체";

@@ -2,16 +2,27 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
-const { cards, importCards, bindBoard, grades, gradePool, coursePool } =
-  vm.runInNewContext(
-    fs.readFileSync("profile.js", "utf8") +
-      "\n" +
-      fs.readFileSync("data.js", "utf8") +
-      "\n" +
-      fs.readFileSync("pen.js", "utf8") +
-      "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool})",
-    { crypto, structuredClone, cards: require("./catalog.cjs") },
-  );
+const {
+  cards,
+  importCards,
+  bindBoard,
+  grades,
+  gradePool,
+  coursePool,
+  words,
+  wordPool,
+  accepts,
+} = vm.runInNewContext(
+  fs.readFileSync("profile.js", "utf8") +
+    "\n" +
+    fs.readFileSync("data.js", "utf8") +
+    "\n" +
+    fs.readFileSync("pen.js", "utf8") +
+    "\n" +
+    fs.readFileSync("quizzes.js", "utf8") +
+    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts})",
+  { crypto, structuredClone, cards: require("./catalog.cjs") },
+);
 test("bundled data round trips without duplicates", () => {
   assert.equal(importCards(cards).length, 6002);
   assert.equal(new Set(cards.map((c) => c.id)).size, cards.length);
@@ -114,4 +125,22 @@ test("school stages partition the 1800 characters and preserve legacy profiles",
   for (const c of require("../../data/samples.json")) {
     assert.equal(cards.find((x) => x.id === c.id).term, c.term);
   }
+});
+test("word prompts and grade membership", () => {
+  assert.equal(new Set(words.map((c) => c.id)).size, 50);
+  assert.equal(wordPool(cards).length, 50);
+  const beginner = wordPool(gradePool(cards, "8급", false));
+  assert.ok(beginner.length >= 10);
+  assert.ok(beginner.some((c) => c.term === "學校"));
+  assert.ok(!beginner.some((c) => c.term === "讀書"));
+});
+test("typed answers distinguish readings, glosses and written words", () => {
+  const c = { term: "間", meaning: "사이, 틈[隙]", reading: "간" };
+  assert.ok(accepts("meaning", c, " 틈 "));
+  assert.ok(!accepts("meaning", c, "간"));
+  assert.ok(accepts("reading", c, "간".normalize("NFD")));
+  assert.ok(!accepts("reading", c, " "));
+  assert.ok(accepts("word", words[0], "學 校"));
+  assert.ok(!accepts("word", words[0], "학교"));
+  assert.ok(!accepts("word", words[0], "校學"));
 });

@@ -894,3 +894,96 @@ canvas {
     height: 10px;
   }
 }
+.paper {
+  margin-top: 18px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(#dad7c9 1px, transparent 1px) 0 0 / 22px 22px,
+    #fffefa;
+}
+.modes {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+}
+section h3 {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 18px 0 10px;
+}
+.word-boards {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px auto 0;
+}
+.word-boards .board {
+  width: min(220px, 44%);
+  min-width: 0;
+  margin: 0 0 12px;
+}
+.short {
+  margin: 24px auto 16px;
+  max-width: 380px;
+  display: flex;
+  gap: 10px;
+}
+.short input {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-size: 18px;
+}
+.short button {
+  flex-shrink: 0;
+}
+.short[hidden],
+.ink-tools[hidden] {
+  display: none;
+}
+.ink-tools {
+  flex-wrap: wrap;
+}
+@media (max-width: 780px) {
+  .modes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .modes button {
+    gap: 7px;
+    padding: 12px 8px;
+  }
+  .modes strong {
+    font-size: 15px;
+  }
+  .modes b {
+    width: 32px;
+    height: 32px;
+  }
+}
+nav hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 12px 10px;
+}
+#feedback h2.han {
+  font-size: 36px;
+  letter-spacing: 0.15em;
+}
+@media (min-width: 1280px) {
+  .quiz-menu {
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    gap: 17px;
+  }
+  .quiz-menu > div:first-child .modes {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 780px) {
+  nav hr {
+    display: none;
+  }
+  .quiz-menu .modes button:only-child {
+    grid-column: 1/-1;
+  }
+}
