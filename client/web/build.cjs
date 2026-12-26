@@ -1,6 +1,6 @@
 const fs = require("node:fs");
 const icons =
-  "House,BookOpen,Bookmark,PenLine,Layers,History,Settings,Shuffle,ArrowUpRight,ArrowRight,ArrowLeft,Check,X,ChevronRight,CalendarDays,Upload,Search,Undo2,Trash2,Eye,RotateCcw,ListChecks,Plus,Grid2X2,BookMarked,Download,Brush,Sun,ChevronLeft,Clock3,CheckCircle2,CircleCheck,SlidersHorizontal,Library,GraduationCap,SquarePen".split(
+  "House,BookOpen,Bookmark,PenLine,Layers,History,Settings,Shuffle,ArrowRight,ArrowLeft,Check,X,ChevronRight,CalendarDays,Upload,Search,Undo2,Trash2,Eye,RotateCcw,ListChecks,Plus,Grid2X2,BookMarked,Download,Brush,Sun,ChevronLeft,Clock3,CheckCircle2,CircleCheck,SlidersHorizontal,Library,GraduationCap,SquarePen".split(
     ",",
   );
 const js = require("esbuild").buildSync({

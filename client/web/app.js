@@ -9,9 +9,9 @@ const icon = (name) => `<i data-lucide="${name}"></i>`;
 const button = (action, label, cls = "") =>
   `<button class="${cls}" data-act="${action}">${label}</button>`;
 const modes = [
-  ["write", "pen-line", "필기 연습", "훈음을 보고 직접 써 보세요."],
-  ["flip", "layers", "암기 카드", "카드를 뒤집어 뜻과 음을 익혀요."],
-  ["quiz", "list-checks", "객관식 퀴즈", "네 가지 보기에서 정답을 골라요."],
+  ["write", "pen-line", "필기 연습"],
+  ["flip", "layers", "암기 카드"],
+  ["quiz", "list-checks", "객관식 퀴즈"],
 ];
 const nav = [
   ["home", "house", "홈"],
@@ -111,7 +111,7 @@ function render() {
   else if (page === "home") {
     art ??= panorama();
     body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(courseTitle(db))}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "써 보기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
-  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(courseTitle(db)) + " · 과정 변경", "link")}</h2><div class="modes">${modes.map(([id, i, t, d]) => button(id, `<div><b>${icon(i)}</b>${icon("arrow-up-right")}</div><strong>${t}</strong><p>${d}</p>`)).join("")}</div>
+  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(courseTitle(db)) + " · 과정 변경", "link")}</h2><div class="modes">${modes.map(([id, i, t]) => button(id, `<b>${icon(i)}</b><strong>${t}</strong>`)).join("")}</div>
   <h2>과정 한자 ${button("courseList", "과정 전체 보기 " + icon("chevron-right"), "link")}</h2><div class="shelf">${hanja()
     .slice(0, 6)
     .map((c) =>
@@ -132,7 +132,7 @@ function render() {
               `<div class="row"><time>${x.day}</time><b class="han">${esc(x.term)}</b><span>${modes.find((m) => m[0] === x.mode)[2]}</span><strong>${x.ok ? "완료" : "복습 필요"}</strong></div>`,
           )
           .join("")
-      : empty("학습을 마치면 기록이 쌓여요.") +
+      : empty("학습 기록 없음") +
         button("drawn", "추첨한 한자 보기", "outline");
   } else {
     body.innerHTML = `<div class="bar"><label>${icon("search")}<input id="query" value="${esc(query)}" placeholder="한자, 뜻, 음 검색"></label>${button("studyList", "목록 암기 " + icon("arrow-right"), "primary")}</div><div class="tabs">${["전체", "내 과정", "한자", "사자성어", "반대 한자", "반대어", "가져온 자료"].map((f, i) => button("filter:" + f, f, filter === f ? "active" : "")).join("")}</div><div id="results"></div>`;
@@ -171,10 +171,10 @@ function list(limit = 100) {
         .join("")
     : empty(
         query || filter !== "전체"
-          ? "일치하는 카드가 없어요."
+          ? "검색 결과 없음"
           : page === "saved"
-            ? "북마크한 카드가 여기에 모여요."
-            : "틀렸거나 다시 볼 카드가 여기에 모여요.",
+            ? "북마크 없음"
+            : "복습할 카드 없음",
       );
   if (rows.length > limit)
     $("#results").insertAdjacentHTML(

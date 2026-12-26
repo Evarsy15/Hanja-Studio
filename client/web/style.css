@@ -170,8 +170,7 @@ header,
 h2,
 .bar,
 .row,
-.row > button:first-child,
-.modes button > div {
+.row > button:first-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -324,7 +323,6 @@ dialog {
   border-radius: 15px;
   box-shadow: 0 2px 4px #25372404;
 }
-.modes button,
 .shelf button {
   flex-direction: column;
   padding: 22px 23px;
@@ -339,11 +337,10 @@ dialog {
   border-color: #95b1a6;
   box-shadow: 0 5px 16px #153c3010;
 }
-.modes button > div {
-  width: 100%;
-  color: #87938a;
-  margin-bottom: 10px;
-  align-items: flex-start;
+.modes button {
+  padding: 18px 20px;
+  gap: 14px;
+  justify-content: flex-start;
 }
 .modes b {
   display: grid;
@@ -572,9 +569,6 @@ canvas {
   .modes button {
     padding: 17px 15px;
   }
-  .modes p {
-    font-size: 13px;
-  }
   .heroTerm {
     gap: 16px;
   }
@@ -649,9 +643,6 @@ canvas {
   }
   article {
     padding: 15px;
-  }
-  .modes button > div {
-    margin: 0;
   }
   .row {
     padding: 4px;
