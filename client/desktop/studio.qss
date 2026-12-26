@@ -1,0 +1,18 @@
+QMainWindow {background:#f7f8f4}
+QWidget {color:#203c32;font-size:16px}
+QFrame#rail,QFrame#paper {background:white;border:1px solid #e0e5dd}
+QFrame#paper {border-radius:18px}
+QLabel#logo {color:#234e41;font-size:18px;font-weight:700}
+QLabel#caption {color:#60786d;font-size:14px}
+QLabel#prompt {font-size:28px;font-weight:700}
+QLabel#answer {font-family:'Noto Serif CJK KR','Batang',serif;font-size:96px}
+QPushButton,QLineEdit,QComboBox,QListWidget {background:white;border:1px solid #d7dfd9;padding:12px;border-radius:9px}
+QPushButton:hover, QListWidget::item:selected {background:#e6f0ea;color:#245344}
+QPushButton:focus {border:1px solid #618876}
+QFrame#rail QPushButton {border:none;text-align:left;padding:14px 20px}
+QFrame#rail QPushButton:checked {background:#e6f0ea;color:#205543;font-weight:700}
+QPushButton#primary {background:#245744;color:white;font-weight:700}
+QPushButton#primary:hover {background:#153e30}
+QPushButton:disabled,QPushButton#primary:disabled {color:#75817a;background:#edf0ec;border:none}
+QListWidget::item {padding:10px}
+QLabel#seal {background:#af4632;color:white;border-radius:7px;font-size:23px;font-weight:bold}

@@ -1,10 +1,10 @@
 # Core와 데스크톱 사이의 필기 진단 계약 v1.0
 
-**두 팀이 공유하는 호출은 비동기 `diagnose(request) → response` 하나다.** 정답 한 글자가 주어진 문제를 대상으로 한다. [스키마](contracts/v1/schema.json)와 [합성 예시 6쌍](contracts/v1/examples.json)을 함께 사용한다. 언어, GUI 프레임워크, 모델, 전송 방식은 이 계약 밖에서 선택한다. 아직 실행 서비스는 없다.
+**두 팀이 공유하는 호출은 비동기 `diagnose(request) → response` 하나다.** 정답 한 글자가 주어진 문제를 대상으로 한다. [스키마](contracts/v1/schema.json)와 [합성 예시 6쌍](contracts/v1/examples.json)을 함께 사용한다. 언어, GUI 프레임워크, 모델, 전송 방식은 이 계약 밖에서 선택한다. 현재 로컬 Python과 FastAPI에서 동일한 요청을 검증한다. 인식 모델 연결 전까지 유효한 요청에는 `abstain`을 반환한다. [실행 방법](../client/desktop/README.md)을 참고한다.
 
 | 담당 | 지금 시작할 작업 | 상대 팀 없이 검증하는 방법 |
 |---|---|---|
-| Frontend · client/desktop (PyQt6 예정), client/web (JS 시안) | 문제와 훈음, 필기 세션, 캔버스, 결과 표시, 복습 기록 | [화면 가이드](FRONTEND.md)를 따라 예시의 request를 재생하고 response를 표시한다 |
+| Frontend · client/desktop (PyQt6), client/web (JS 시안) | 문제와 훈음, 필기 세션, 캔버스, 결과 표시, 복습 기록 | [화면 가이드](FRONTEND.md)를 따라 예시의 request를 재생하고 response를 표시한다 |
 | Core · core | 입력 검사, 기준 자형 조회, 획 대응, IDS 비교, 판정, 한국어 설명 | 같은 request를 UI 없이 주입해 결과 형식과 참조 무결성을 검사한다 |
 | 연결 담당 · 양측 합의 | 호출 어댑터와 버전 관리 | 모의 구현을 로컬 작업자 구현으로 바꿔 같은 화면 테스트를 반복한다 |
 
@@ -52,3 +52,7 @@ messageKo는 바로 표시할 한국어 일반 텍스트다. confidence는 응�
 버전은 호출 전 양쪽이 고정한다. v1.0에 새 필드를 조용히 추가하지 않는다. 계약 변경 시 새 버전 경로에 스키마·예시·이전 버전 변환 방침을 함께 제안한다. 화면 색상, 모델 교체, 내부 트리 구조는 계약 변경 없이 진행한다.
 
 **통합 통과 조건** — 양측이 6개 사례를 읽고, 잘못된 요청을 거부하며, 실패 후 재시도와 역순 응답을 처리한다. 크기 변경 후에도 강조가 같은 획에 남아야 한다. 모델의 실제 정확도는 [연구 계획](RESEARCH.md)에 따라 별도로 검증한다.
+
+## 구현된 전송 경로
+
+데스크톱은 기본적으로 작업 스레드에서 `core.diagnosis.service.diagnose`를 호출한다. 선택적 HTTP 모드는 `POST /v1/diagnose`에 동일한 JSON을 보낸다. 기존 시험용 `/predict` 경로도 v1 본문만 받는다. 이전 튜플 배열 및 `is_correct` 응답과는 호환되지 않는다. 정상 응답은 HTTP 200, 입력 관련 오류는 HTTP 422와 error 객체다. 요청 ID를 읽을 수 없는 잘못된 입력에는 서버가 오류 추적용 ID를 생성한다. 웹 시안은 별도 어댑터 연결 전까지 자체 비교 화면을 사용한다.

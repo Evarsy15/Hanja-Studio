@@ -1,0 +1,506 @@
+[
+  {
+    "id": "sample-1",
+    "term": "山",
+    "reading": "산",
+    "meaning": "메",
+    "category": "한자"
+  },
+  {
+    "id": "sample-2",
+    "term": "水",
+    "reading": "수",
+    "meaning": "물",
+    "category": "한자"
+  },
+  {
+    "id": "sample-3",
+    "term": "火",
+    "reading": "화",
+    "meaning": "불",
+    "category": "한자"
+  },
+  {
+    "id": "sample-4",
+    "term": "木",
+    "reading": "목",
+    "meaning": "나무",
+    "category": "한자"
+  },
+  {
+    "id": "sample-5",
+    "term": "金",
+    "reading": "금",
+    "meaning": "쇠",
+    "category": "한자"
+  },
+  {
+    "id": "sample-6",
+    "term": "土",
+    "reading": "토",
+    "meaning": "흙",
+    "category": "한자"
+  },
+  {
+    "id": "sample-7",
+    "term": "日",
+    "reading": "일",
+    "meaning": "날",
+    "category": "한자"
+  },
+  {
+    "id": "sample-8",
+    "term": "月",
+    "reading": "월",
+    "meaning": "달",
+    "category": "한자"
+  },
+  {
+    "id": "sample-9",
+    "term": "天",
+    "reading": "천",
+    "meaning": "하늘",
+    "category": "한자"
+  },
+  {
+    "id": "sample-10",
+    "term": "地",
+    "reading": "지",
+    "meaning": "땅",
+    "category": "한자"
+  },
+  {
+    "id": "sample-11",
+    "term": "人",
+    "reading": "인",
+    "meaning": "사람",
+    "category": "한자"
+  },
+  {
+    "id": "sample-12",
+    "term": "心",
+    "reading": "심",
+    "meaning": "마음",
+    "category": "한자"
+  },
+  {
+    "id": "sample-13",
+    "term": "口",
+    "reading": "구",
+    "meaning": "입",
+    "category": "한자"
+  },
+  {
+    "id": "sample-14",
+    "term": "手",
+    "reading": "수",
+    "meaning": "손",
+    "category": "한자"
+  },
+  {
+    "id": "sample-15",
+    "term": "足",
+    "reading": "족",
+    "meaning": "발",
+    "category": "한자"
+  },
+  {
+    "id": "sample-16",
+    "term": "目",
+    "reading": "목",
+    "meaning": "눈",
+    "category": "한자"
+  },
+  {
+    "id": "sample-17",
+    "term": "耳",
+    "reading": "이",
+    "meaning": "귀",
+    "category": "한자"
+  },
+  {
+    "id": "sample-18",
+    "term": "力",
+    "reading": "력",
+    "meaning": "힘",
+    "category": "한자"
+  },
+  {
+    "id": "sample-19",
+    "term": "父",
+    "reading": "부",
+    "meaning": "아버지",
+    "category": "한자"
+  },
+  {
+    "id": "sample-20",
+    "term": "母",
+    "reading": "모",
+    "meaning": "어머니",
+    "category": "한자"
+  },
+  {
+    "id": "sample-21",
+    "term": "子",
+    "reading": "자",
+    "meaning": "아들",
+    "category": "한자"
+  },
+  {
+    "id": "sample-22",
+    "term": "女",
+    "reading": "녀",
+    "meaning": "계집",
+    "category": "한자"
+  },
+  {
+    "id": "sample-23",
+    "term": "兄",
+    "reading": "형",
+    "meaning": "형",
+    "category": "한자"
+  },
+  {
+    "id": "sample-24",
+    "term": "弟",
+    "reading": "제",
+    "meaning": "아우",
+    "category": "한자"
+  },
+  {
+    "id": "sample-25",
+    "term": "一",
+    "reading": "일",
+    "meaning": "한",
+    "category": "한자"
+  },
+  {
+    "id": "sample-26",
+    "term": "二",
+    "reading": "이",
+    "meaning": "두",
+    "category": "한자"
+  },
+  {
+    "id": "sample-27",
+    "term": "三",
+    "reading": "삼",
+    "meaning": "석",
+    "category": "한자"
+  },
+  {
+    "id": "sample-28",
+    "term": "四",
+    "reading": "사",
+    "meaning": "넉",
+    "category": "한자"
+  },
+  {
+    "id": "sample-29",
+    "term": "五",
+    "reading": "오",
+    "meaning": "다섯",
+    "category": "한자"
+  },
+  {
+    "id": "sample-30",
+    "term": "六",
+    "reading": "륙",
+    "meaning": "여섯",
+    "category": "한자"
+  },
+  {
+    "id": "sample-31",
+    "term": "七",
+    "reading": "칠",
+    "meaning": "일곱",
+    "category": "한자"
+  },
+  {
+    "id": "sample-32",
+    "term": "八",
+    "reading": "팔",
+    "meaning": "여덟",
+    "category": "한자"
+  },
+  {
+    "id": "sample-33",
+    "term": "九",
+    "reading": "구",
+    "meaning": "아홉",
+    "category": "한자"
+  },
+  {
+    "id": "sample-34",
+    "term": "十",
+    "reading": "십",
+    "meaning": "열",
+    "category": "한자"
+  },
+  {
+    "id": "sample-35",
+    "term": "百",
+    "reading": "백",
+    "meaning": "일백",
+    "category": "한자"
+  },
+  {
+    "id": "sample-36",
+    "term": "千",
+    "reading": "천",
+    "meaning": "일천",
+    "category": "한자"
+  },
+  {
+    "id": "sample-37",
+    "term": "東",
+    "reading": "동",
+    "meaning": "동녘",
+    "category": "한자"
+  },
+  {
+    "id": "sample-38",
+    "term": "西",
+    "reading": "서",
+    "meaning": "서녘",
+    "category": "한자"
+  },
+  {
+    "id": "sample-39",
+    "term": "南",
+    "reading": "남",
+    "meaning": "남녘",
+    "category": "한자"
+  },
+  {
+    "id": "sample-40",
+    "term": "北",
+    "reading": "북",
+    "meaning": "북녘",
+    "category": "한자"
+  },
+  {
+    "id": "sample-41",
+    "term": "休",
+    "reading": "휴",
+    "meaning": "쉴",
+    "category": "한자"
+  },
+  {
+    "id": "sample-42",
+    "term": "末",
+    "reading": "말",
+    "meaning": "끝",
+    "category": "한자"
+  },
+  {
+    "id": "sample-43",
+    "term": "未",
+    "reading": "미",
+    "meaning": "아닐",
+    "category": "한자"
+  },
+  {
+    "id": "sample-44",
+    "term": "本",
+    "reading": "본",
+    "meaning": "근본",
+    "category": "한자"
+  },
+  {
+    "id": "sample-45",
+    "term": "學",
+    "reading": "학",
+    "meaning": "배울",
+    "category": "한자"
+  },
+  {
+    "id": "sample-46",
+    "term": "校",
+    "reading": "교",
+    "meaning": "학교",
+    "category": "한자"
+  },
+  {
+    "id": "sample-47",
+    "term": "書",
+    "reading": "서",
+    "meaning": "글",
+    "category": "한자"
+  },
+  {
+    "id": "sample-48",
+    "term": "文",
+    "reading": "문",
+    "meaning": "글월",
+    "category": "한자"
+  },
+  {
+    "id": "sample-49",
+    "term": "一石二鳥",
+    "reading": "일석이조",
+    "meaning": "한 가지 일을 해서 두 가지 이득을 얻음",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-50",
+    "term": "溫故知新",
+    "reading": "온고지신",
+    "meaning": "이미 배운 것을 되새겨 새로운 이치를 깨달음",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-51",
+    "term": "有備無患",
+    "reading": "유비무환",
+    "meaning": "미리 준비하면 걱정할 일이 없음",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-52",
+    "term": "十匙一飯",
+    "reading": "십시일반",
+    "meaning": "여럿이 조금씩 보태 한 사람을 도와줌",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-53",
+    "term": "東問西答",
+    "reading": "동문서답",
+    "meaning": "물어본 내용과 상관없는 대답을 함",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-54",
+    "term": "同苦同樂",
+    "reading": "동고동락",
+    "meaning": "어려움과 즐거움을 함께 나눔",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-55",
+    "term": "大器晩成",
+    "reading": "대기만성",
+    "meaning": "큰 인물은 오랜 노력 끝에 이루어짐",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-56",
+    "term": "自業自得",
+    "reading": "자업자득",
+    "meaning": "자신이 한 일의 결과를 자신이 받음",
+    "category": "사자성어"
+  },
+  {
+    "id": "sample-57",
+    "term": "大 ↔ 小",
+    "reading": "대 ↔ 소",
+    "meaning": "클 ↔ 작을",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-58",
+    "term": "上 ↔ 下",
+    "reading": "상 ↔ 하",
+    "meaning": "위 ↔ 아래",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-59",
+    "term": "左 ↔ 右",
+    "reading": "좌 ↔ 우",
+    "meaning": "왼 ↔ 오른",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-60",
+    "term": "開 ↔ 閉",
+    "reading": "개 ↔ 폐",
+    "meaning": "열 ↔ 닫을",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-61",
+    "term": "長 ↔ 短",
+    "reading": "장 ↔ 단",
+    "meaning": "길 ↔ 짧을",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-62",
+    "term": "多 ↔ 少",
+    "reading": "다 ↔ 소",
+    "meaning": "많을 ↔ 적을",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-63",
+    "term": "前 ↔ 後",
+    "reading": "전 ↔ 후",
+    "meaning": "앞 ↔ 뒤",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-64",
+    "term": "入 ↔ 出",
+    "reading": "입 ↔ 출",
+    "meaning": "들 ↔ 날",
+    "category": "반대 한자"
+  },
+  {
+    "id": "sample-65",
+    "term": "成功 ↔ 失敗",
+    "reading": "성공 ↔ 실패",
+    "meaning": "뜻한 일을 이룸 ↔ 뜻한 일을 이루지 못함",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-66",
+    "term": "開始 ↔ 終了",
+    "reading": "개시 ↔ 종료",
+    "meaning": "일을 시작함 ↔ 일을 끝냄",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-67",
+    "term": "增加 ↔ 減少",
+    "reading": "증가 ↔ 감소",
+    "meaning": "수나 양이 늘어남 ↔ 수나 양이 줄어듦",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-68",
+    "term": "過去 ↔ 未來",
+    "reading": "과거 ↔ 미래",
+    "meaning": "지나간 때 ↔ 앞으로 올 때",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-69",
+    "term": "贊成 ↔ 反對",
+    "reading": "찬성 ↔ 반대",
+    "meaning": "의견에 동의함 ↔ 의견에 맞서 동의하지 않음",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-70",
+    "term": "擴大 ↔ 縮小",
+    "reading": "확대 ↔ 축소",
+    "meaning": "크기를 키움 ↔ 크기를 줄임",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-71",
+    "term": "出發 ↔ 到着",
+    "reading": "출발 ↔ 도착",
+    "meaning": "목적지를 향해 떠남 ↔ 목적지에 닿음",
+    "category": "반대어"
+  },
+  {
+    "id": "sample-72",
+    "term": "絶對 ↔ 相對",
+    "reading": "절대 ↔ 상대",
+    "meaning": "다른 것에 의존하지 않음 ↔ 다른 것과의 관계에 따름",
+    "category": "반대어"
+  }
+]

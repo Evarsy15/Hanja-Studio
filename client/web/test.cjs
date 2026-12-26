@@ -7,7 +7,7 @@ const { cards, importCards, bindBoard } = vm.runInNewContext(
     "\n" +
     fs.readFileSync("pen.js", "utf8") +
     "\n;({cards,importCards,bindBoard})",
-  { crypto, structuredClone },
+  { crypto, structuredClone, cards: require("../../data/samples.json") },
 );
 test("bundled data round trips without duplicates", () => {
   assert.equal(importCards(cards).length, 72);
