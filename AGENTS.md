@@ -2,7 +2,7 @@
 
 ## 커밋 메시지
 
-커밋 제목의 맨 앞에 작업 영역을 나타내는 헤더를 적고 한 칸 띄운 뒤 변경 내용을 쓴다. 관련 문서와 테스트도 해당 영역의 헤더를 사용한다.
+커밋 제목의 맨 앞에 작업 영역을 나타내는 헤더를 적고 한 칸 띄운 뒤 변경 내용을 영어로 쓴다. 제목 전체는 영어로 작성한다. 한국어 설명이 필요하면 제목 아래 한 줄을 비우고 본문에만 적는다. 관련 문서와 테스트도 해당 영역의 헤더를 사용한다.
 
 - `[Frontend]` 데스크톱·모바일 화면, 필기 입력, 사용자 상호작용 등 클라이언트 작업
 - `[Core]` IDS, 자형 인식, 오류 진단, 모델, 서버 등 코어 작업
@@ -11,9 +11,9 @@
 
 ### 예시
 
-- `[Frontend] 필기판에 한 획 취소 기능 추가`
-- `[Core] IDS 분해 결과 검증`
-- `[Frontend] [Core] 진단 응답 규격 문서 갱신`
+- `[Frontend] Add single-stroke undo to the writing canvas`
+- `[Core] Validate IDS decomposition results`
+- `[Frontend] [Core] Update the diagnosis response specification`
 
 ## 커밋과 푸시
 
