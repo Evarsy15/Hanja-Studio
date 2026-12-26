@@ -4,7 +4,7 @@
 
 | 담당 | 지금 시작할 작업 | 상대 팀 없이 검증하는 방법 |
 |---|---|---|
-| Frontend · client/desktop | 문제와 훈음, 필기 세션, 캔버스, 결과 표시, 복습 기록 | [화면 가이드](FRONTEND.md)를 따라 예시의 request를 재생하고 response를 표시한다 |
+| Frontend · client/desktop (PyQt6 예정), client/web (JS 시안) | 문제와 훈음, 필기 세션, 캔버스, 결과 표시, 복습 기록 | [화면 가이드](FRONTEND.md)를 따라 예시의 request를 재생하고 response를 표시한다 |
 | Core · core | 입력 검사, 기준 자형 조회, 획 대응, IDS 비교, 판정, 한국어 설명 | 같은 request를 UI 없이 주입해 결과 형식과 참조 무결성을 검사한다 |
 | 연결 담당 · 양측 합의 | 호출 어댑터와 버전 관리 | 모의 구현을 로컬 작업자 구현으로 바꿔 같은 화면 테스트를 반복한다 |
 

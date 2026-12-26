@@ -1,14 +1,14 @@
-# Hanja Studio 데스크톱 시안
+# Hanja Studio 웹 시안
 
 Node.js 22.12 이상과 npm을 설치한 뒤 이 디렉터리에서 실행한다. 첫 설치에는 인터넷 연결이 필요하다.
 
 ```sh
 npm ci
 npm test
-npm start
+npm run build
 ```
 
-Electron의 기본 샌드박스를 지원하는 데스크톱 환경에서 실행한다. 브라우저로만 확인하려면 `npm run build` 후 `dist/index.html`을 연다. 빌드 결과에는 화면, 예시 자료와 Lucide 아이콘이 포함된다. 외부 서버가 필요 없다. 브라우저와 Electron은 저장 공간을 공유하지 않는다. HTML을 옮기거나 브라우저 데이터를 지우면 이전 기록을 읽지 못할 수 있다.
+Electron의 기본 샌드박스를 지원하는 데스크톱 환경에서 실행한다. 브라우저에서 `dist/index.html`을 연다. 기존 Electron 시안은 `npm start`로 실행한다. 빌드 결과에는 화면, 예시 자료와 Lucide 아이콘이 포함된다. 외부 서버가 필요 없다. 브라우저와 Electron은 저장 공간을 공유하지 않는다. HTML을 옮기거나 브라우저 데이터를 지우면 이전 기록을 읽지 못할 수 있다.
 
 ## 화면 수정
 
