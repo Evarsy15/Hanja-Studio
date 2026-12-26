@@ -15,11 +15,15 @@ const learning = [
 const quizzes = [
   ["word", "square-pen", "단어 쓰기"],
   ["write", "brush", "쓰기 퀴즈"],
-  ["reading", "book-open", "음 맞히기"],
-  ["meaning", "book-marked", "뜻 맞히기"],
+  ["huneum", "book-marked", "훈음 퀴즈"],
   ["quiz", "list-checks", "객관식 퀴즈"],
 ];
 const modes = [learning[1], ...quizzes];
+function modeLabel(mode) {
+  // Preserve historical attempts from the two former quiz types.
+  const id = ["reading", "meaning"].includes(mode) ? "huneum" : mode;
+  return modes.find((m) => m[0] === id)?.[2] ?? "학습";
+}
 const shortcuts = (items) =>
   `<div class="modes">${items.map(([id, i, t]) => button(id, `<b>${icon(i)}</b><strong>${t}</strong>`)).join("")}</div>`;
 const nav = [
@@ -147,7 +151,7 @@ function render() {
         db.log
           .map(
             (x) =>
-              `<div class="row"><time>${x.day}</time><b class="han">${esc(x.term)}</b><span>${modes.find((m) => m[0] === x.mode)[2]}</span><strong>${x.ok ? "완료" : "복습 필요"}</strong></div>`,
+              `<div class="row"><time>${x.day}</time><b class="han">${esc(x.term)}</b><span>${modeLabel(x.mode)}</span><strong>${x.ok ? "완료" : "복습 필요"}</strong></div>`,
           )
           .join("")
       : empty("학습 기록 없음") +
@@ -242,7 +246,7 @@ function study(body) {
   }
   body.innerHTML = `<div class="bar"><span>${page === "word" ? wordScope : c.category}　 ${pos + 1} / ${deck.length}</span><progress max="${deck.length}" value="${pos + 1}"></progress>${mark(c)}</div><article></article>`;
   const area = $("article");
-  if (["word", "reading", "meaning"].includes(page)) shortAnswer(area, c);
+  if (["word", "huneum"].includes(page)) shortAnswer(area, c);
   else if (page === "write") {
     area.innerHTML = `<div class="write"><div><div class="board"><canvas width="1000" height="1000" aria-label="필기판"></canvas></div><div class="actions">${button("undo", icon("undo-2") + "한 획 취소", "link")}${button("clear", icon("trash-2") + "지우기", "link")}</div></div><div class="prompt"><small>다음 훈음에 맞는 한자를 쓰세요</small><h2>${esc(gloss(c))}</h2><div id="answer" aria-live="polite"></div></div></div>`;
     board = bindBoard($("canvas"), c.term, (count, busy) => {

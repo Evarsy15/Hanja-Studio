@@ -972,18 +972,18 @@ nav hr {
 @media (min-width: 1280px) {
   .quiz-menu {
     display: grid;
-    grid-template-columns: 4fr 1fr;
+    grid-template-columns: 3fr 1fr;
     gap: 17px;
   }
   .quiz-menu > div:first-child .modes {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 @media (max-width: 780px) {
   nav hr {
     display: none;
   }
-  .quiz-menu .modes button:only-child {
+  .quiz-menu .modes button:last-child:nth-child(odd) {
     grid-column: 1/-1;
   }
 }

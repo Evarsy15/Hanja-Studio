@@ -134,12 +134,16 @@ test("word prompts and grade membership", () => {
   assert.ok(beginner.some((c) => c.term === "學校"));
   assert.ok(!beginner.some((c) => c.term === "讀書"));
 });
-test("typed answers distinguish readings, glosses and written words", () => {
+test("huneum requires both a matching meaning and reading", () => {
   const c = { term: "間", meaning: "사이, 틈[隙]", reading: "간" };
-  assert.ok(accepts("meaning", c, " 틈 "));
-  assert.ok(!accepts("meaning", c, "간"));
-  assert.ok(accepts("reading", c, "간".normalize("NFD")));
-  assert.ok(!accepts("reading", c, " "));
+  for (const input of ["사이 간", "틈간", " 틈 간 ".normalize("NFD")]) {
+    assert.ok(accepts("huneum", c, input));
+  }
+  for (const input of ["간", "틈", "간 틈", "틈 강", "다른 간", " "]) {
+    assert.ok(!accepts("huneum", c, input));
+  }
+});
+test("written words require the correct characters in order", () => {
   assert.ok(accepts("word", words[0], "學 校"));
   assert.ok(!accepts("word", words[0], "학교"));
   assert.ok(!accepts("word", words[0], "校學"));

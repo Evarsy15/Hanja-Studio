@@ -69,18 +69,18 @@ function accepts(mode, c, input) {
   const answer = clean(input);
   if (!answer) return false;
   if (mode === "word") return answer === clean(c.term);
-  if (mode === "reading") return answer === clean(c.reading);
+  if (mode !== "huneum") return false;
   return c.meaning
     .split(/[,/]/)
     .some((m) =>
       [m, m.replace(/\[[^\]]*\]|\([^)]*\)/g, "")].some(
-        (v) => clean(v) === answer,
+        (v) => clean(v) && clean(v + c.reading) === answer,
       ),
     );
 }
 function shortAnswer(area, c) {
   const word = page === "word";
-  const label = word ? "한자 입력" : page === "reading" ? "음 입력" : "뜻 입력";
+  const label = word ? "한자 입력" : "훈음 입력";
   area.innerHTML =
     (word
       ? `<h2>${c.reading}</h2><p>${c.meaning}</p>
