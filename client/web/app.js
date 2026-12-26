@@ -29,6 +29,7 @@ const shortcuts = (items) =>
 const nav = [
   ["home", "house", "홈"],
   ...learning,
+  ["cycle", "rotate-ccw", "범위 순회"],
   ["notes", "pen-line", "필기 연습"],
   ["quizzes", "list-checks", "전체 퀴즈"],
   ["library", "book-open", "한자 사전"],
@@ -46,6 +47,9 @@ let db = {
   log: [],
   goal: 10,
   drawn: [],
+  method: "spaced",
+  ranges: {},
+  seconds: 5,
   plan: {},
   journal: [],
 };
@@ -112,7 +116,9 @@ function sideMenu() {
         (id === "review" && db.review.length
           ? `<em>${db.review.length}</em>`
           : ""),
-      id === page || (id === "packs" && page === "flip") ? "active" : "",
+      id === page || (id === "packs" && ["flip", "cycle"].includes(page))
+        ? "active"
+        : "",
     );
   function group(key, name, primary, extra) {
     const open = expanded.has(key);
@@ -144,10 +150,12 @@ function side() {
     `</nav><footer><div class="goal"><div>오늘의 목표 <strong>${count} / ${db.goal}</strong></div><progress value="${count}" max="${db.goal}"></progress></div>${button("settings", icon("settings") + "설정", page === "settings" ? "active" : "")}${button("notes", icon("pen-line") + "필기 연습", page === "notes" ? "active" : "")}</footer>`;
 }
 function render() {
+  stopCycle();
   side();
   main.innerHTML = `<header><h1>${page === "home" ? "학습 홈" : modeInfo()[2]}</h1><span>${icon("calendar-days")}${new Date().toLocaleDateString("ko-KR", { dateStyle: "full" })}</span></header><section></section>`;
   const body = $("section");
   if (page === "profile") profile(body);
+  else if (page === "cycle") cycleView(body);
   else if (page === "packs") studyMenu(body);
   else if (page === "notes") notebook(body);
   else if (page === "quizzes") body.innerHTML = quizMenu();
@@ -371,7 +379,8 @@ function finish(ok, advance = true) {
   }
 }
 function settings(body) {
-  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 한자어, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 한자 노트, 암기 일정, 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
+  body.innerHTML = `<article class="settings"><form id="rotation"></form><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 한자어, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 한자 노트, 암기 일정, 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
+  cycleSettings(body);
   $("#file").onchange = async (e) => {
     const file = e.target.files[0],
       info = $("#importInfo");
@@ -422,6 +431,7 @@ document.addEventListener("click", (e) => {
     $(`[data-act="expand:${id}"]`).focus({ preventScroll: true });
     return;
   }
+  if (a === "cycleNote") return noteDialog(deck[pos].term);
   if (a === "journal") return noteDialog();
   if (a === "detailNote") return noteDialog(detail.term);
   if (a === "quickNote") {

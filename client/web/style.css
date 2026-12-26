@@ -1128,3 +1128,71 @@ footer {
     flex-basis: 100%;
   }
 }
+#rotation .targets label {
+  display: flex;
+  gap: 6px;
+  padding: 12px 16px;
+}
+#rotation .targets svg {
+  display: none;
+}
+#rotation .targets label:has(:checked) svg {
+  display: block;
+  width: 16px;
+}
+.range-panel:not([hidden]) {
+  margin-top: 16px;
+  display: grid;
+  gap: 16px;
+  max-width: 440px;
+}
+.limits {
+  display: flex;
+  gap: 20px;
+}
+.limits label {
+  display: grid;
+  min-width: 0;
+  gap: 7px;
+}
+.limits input,
+.range-panel select {
+  padding: 10px 12px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.range-panel output {
+  color: var(--green);
+  font-weight: 600;
+}
+.cycle-card .han {
+  font-size: clamp(100px, 16vw, 190px);
+  line-height: 1.45;
+}
+.cycle-card h2 {
+  margin: 0 0 16px;
+  font-size: 26px;
+}
+.cycle-card {
+  margin-bottom: 32px;
+}
+.cycle-view .actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 520px) {
+  .cycle-view {
+    padding: 18px 6px;
+  }
+  .cycle-view .actions {
+    gap: 6px;
+  }
+  .cycle-view button {
+    padding: 10px;
+  }
+  .cycle-view .outline svg {
+    display: none;
+  }
+}

@@ -30,9 +30,13 @@ function studyMenu(body) {
   body.innerHTML = `<h2>카드 묶음</h2><div class="packs">${[...sets]
     .map(([k, items]) => {
       if (k === "가져온 자료" && !items.length) return "";
-      const due = dueCards(items, db.plan).length;
+      const cycle = k === "한자" && db.method === "cycle";
+      const due = cycle ? 0 : dueCards(items, db.plan).length;
+      const range = cycle
+        ? cycleRange(items.length, db.ranges[rangeKey(db)])
+        : null;
       return `<button data-act="pack:${k}" ${items.length ? "" : "disabled"}>
-    <strong>${k}</strong><small>${k === "한자" ? esc(courseTitle(db)) + " · " : ""}${items.length.toLocaleString("ko-KR")}장</small>
+    <strong>${k}</strong><small>${k === "한자" ? esc(courseTitle(db)) + " · " : ""}${cycle ? `범위 순회 · ${range.from}–${range.to}` : items.length.toLocaleString("ko-KR") + "장"}</small>
     ${due && k !== "복습할 카드" ? `<em>복습 ${due}</em>` : ""}${icon("chevron-right")}</button>`;
     })
     .join("")}</div>`;
@@ -44,6 +48,7 @@ function beginPack(k) {
     render();
     return;
   }
+  if (k === "한자" && db.method === "cycle") return beginCycle(items);
   if (k === "복습할 카드") return start("flip", items.slice(0, 10));
   const due = dueCards(items, db.plan);
   const fresh = mix(items.filter((c) => !db.plan[c.id]));

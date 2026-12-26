@@ -15,6 +15,9 @@ const {
   schedule,
   dueCards,
   studyGroups,
+  rangeKey,
+  cycleRange,
+  stepRange,
 } = vm.runInNewContext(
   fs.readFileSync("profile.js", "utf8") +
     "\n" +
@@ -25,7 +28,9 @@ const {
     fs.readFileSync("quizzes.js", "utf8") +
     "\n" +
     fs.readFileSync("study.js", "utf8") +
-    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups})",
+    "\n" +
+    fs.readFileSync("cycle.js", "utf8") +
+    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange})",
   { crypto, structuredClone, cards: require("./catalog.cjs") },
 );
 test("bundled data round trips without duplicates", () => {
@@ -189,4 +194,16 @@ test("review scheduling prioritizes due cards without advancing early repeats", 
 test("word cards round-trip as vocabulary rather than idioms", () => {
   assert.equal(importCards(words)[0].category, "한자어");
   assert.throws(() => importCards([{ ...words[0], term: "學" }]));
+});
+test("inclusive cycle ranges wrap, resume and handle a single card", () => {
+  const r = cycleRange(50, { from: 3, to: 5, current: 5 });
+  assert.equal(stepRange(r, 1), 3);
+  assert.equal(stepRange({ ...r, current: 3 }, -1), 5);
+  assert.equal(stepRange(cycleRange(50, { from: 5, to: 5 }), 1), 5);
+  assert.equal(cycleRange(50, { from: 4, to: 7, current: 10 }).current, 4);
+  assert.equal(cycleRange(4, r).to, 4);
+  assert.notEqual(
+    rangeKey({ grade: "7급" }),
+    rangeKey({ grade: "7급", cumulative: true }),
+  );
 });

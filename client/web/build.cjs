@@ -18,6 +18,6 @@ fs.writeFileSync(
   "dist/index.html",
   `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:"><title>Hanja Studio</title><style>${read("style.css")}</style><body><aside></aside><main></main><dialog></dialog><script>${js}
 const cards = ${JSON.stringify(require("./catalog.cjs")).replaceAll("<", "\\u003c")};
-${["profile", "data", "landscape", "pen", "quizzes", "study", "app"].map((x) => read(x + ".js")).join("\n;\n")}
+${["profile", "data", "landscape", "pen", "quizzes", "study", "cycle", "app"].map((x) => read(x + ".js")).join("\n;\n")}
 </script><!-- ${read("node_modules/lucide/LICENSE").replaceAll("--", "—")} --></body></html>`,
 );
