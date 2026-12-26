@@ -1,6 +1,8 @@
 # 한국어 한자 필기 오자 진단 선행 조사
 
-[로드맵](ROADMAP.md) 1단계 · 1차 조사 · 문헌, 공개 코드, 공개 기준 자형 표본 검토
+[로드맵](ROADMAP.md) 1단계 · 확장 조사 · 문헌, 공개 코드, 공개 기준 자형 표본 검토
+
+[주제별 문헌 349건](BIBLIOGRAPHY.md) · [Zotero용 RIS](HANJA.ris) · [진단 인터페이스](INTERFACE.md)
 
 **첫 실험은 정답이 주어진 데스크톱 필기에서 시작한다.** 펜 좌표와 펜을 뗀 시점을 보존하면 추가 획의 위치와 가로획 길이를 직접 측정할 수 있다. 같은 입력을 이미지로도 남겨 인식기와 비교한다. 이 접근이 실제 학습자에게 유리한지는 아직 검증하지 않았다.
 
@@ -40,10 +42,10 @@
 
 | 연구 및 근거 수준 | 실제 활용 범위 | 한계와 재현 조건 |
 |---|---|---|
-| Yu 외, ICCV 2023 [Chinese Text Recognition with a Pre-Trained CLIP-Like Model Through Image-IDS Aligning](https://openaccess.thecvf.com/content/ICCV2023/html/Yu_Chinese_Text_Recognition_with_A_Pre-Trained_CLIP-Like_Model_Through_Image-IDS_ICCV_2023_paper.html) · 저자 코드 확인 | [평가 코드 26–66행](https://github.com/FudanVI/FudanOCR/blob/dce719068c7a7378c1b112438dd656b57d9fc777/image-ids-CTR/CCR-CLIP/main.py#L26-L66)은 후보의 IDS를 인코딩하고 이미지와 내적한 뒤 최고 점수 문자를 선택한다. 유사 후보 검색용 | 이 경로는 새 IDS를 생성하지 않는다. 미등록 구조를 출력하려면 관측 구성 요소와 결합 관계를 별도 추론해야 한다. 원문 본문 접근 제한으로 논문 수치 인용은 보류 |
+| Yu 외, ICCV 2023 [Chinese Text Recognition with a Pre-Trained CLIP-Like Model Through Image-IDS Aligning](https://openaccess.thecvf.com/content/ICCV2023/html/Yu_Chinese_Text_Recognition_with_A_Pre-Trained_CLIP-Like_Model_Through_Image-IDS_ICCV_2023_paper.html) · 저자 코드 확인 | [평가 코드 26–66행](https://github.com/FudanVI/FudanOCR/blob/dce719068c7a7378c1b112438dd656b57d9fc777/image-ids-CTR/CCR-CLIP/main.py#L26-L66)은 후보의 IDS를 인코딩하고 이미지와 내적한 뒤 최고 점수 문자를 선택한다. 유사 후보 검색용 | 이 경로는 새 IDS를 생성하지 않는다. 미등록 구조를 출력하려면 관측 구성 요소와 결합 관계를 별도 추론해야 한다. [공개본](https://arxiv.org/abs/2309.01083)의 필기 평가 자료는 3,755개 클래스다. 한국 교육용 한자 범위와 별도로 대조해야 한다 |
 | Chen 외, IJCAI 2021 [Zero-Shot Chinese Character Recognition with Stroke-Level Decomposition](https://arxiv.org/abs/2106.11613) · 초록 확인 | 획열을 예측하고 같은 획열에 여러 글자가 대응하는 문제를 매칭으로 처리한다. 미학습 글자 인식 비교군 | 정답 후보를 고르는 과정에서 오자 자체의 정보가 사라질 수 있다. 매칭 전 획열과 공간 관계를 보존해야 한다 |
 | Li 외, [TAN](https://doi.org/10.1109/TMM.2022.3163517) · 서지와 [저자 코드](https://github.com/yqingli123/TAN/tree/10c484e76518eecbe2b19b3f8b47feec1d4fece1) 확인 | 필기 오자 교정을 트리 분석으로 다룬다. 객체와 관계를 나눠 표현하는 학습 입력을 참고할 수 있다 | 임의의 유효 IDS 출력이나 오류 좌표 반환은 확인하지 못했다. 학습 경로와 사전을 복원해야 한다 |
-| Hu 외, [Count, Decode and Fetch](https://doi.org/10.2139/ssrn.4518260) 및 [Count, decompose and correct](https://doi.org/10.1016/j.patcog.2024.111110) · Crossref 서지 확인 | 오자 교정 연구 후속 조사 대상. CDF 명칭으로 검색할 때 두 제목을 구별한다 | 두 기록의 방법과 버전 관계, 카운트 단위, 반환 형식, 성능을 확인하지 못했다. 같은 모델로 간주하지 않았다 |
+| Hu 외, [Count, Decode and Fetch](https://doi.org/10.2139/ssrn.4518260) 및 [Count, decompose and correct](https://doi.org/10.1016/j.patcog.2024.111110) · [공개본](https://arxiv.org/abs/2307.16253) 본문 확인 | 구성 요소별 개수 예측으로 IDS 생성을 보조한다 | 사전 등재 여부로 정오를 결정하는 규칙은 정답 지정 과제에 맞춰 변경해야 한다 |
 | [Online Chinese character recognition using attributed relational graph matching](https://doi.org/10.1049/ip-vis:19960326) · 서지 확인 | 관계 그래프 기반 비교의 선행 사례. 프로젝트에서는 획을 노드로 두고 교차·접촉·상하 관계를 간선으로 기록하는 방안을 제안한다 | 구체적인 간선과 비용 함수는 프로젝트 제안이다. 누락과 분할을 구분하려면 일대일 이외의 대응도 시험해야 한다 |
 | Bendale·Boult, CVPR 2016 [Towards Open Set Deep Networks](https://arxiv.org/abs/1511.06233) · 초록 및 [OSDN](https://github.com/abhijitbendale/OSDN) 확인 | OpenMax가 미지 입력을 판별하는 방식을 최고 softmax 점수 임계값과 비교한다 | 원 연구는 ImageNet 기반이다. 한자에서의 성능은 미확인이다. 구조를 읽을 수 있는 오자까지 거절하지 않도록 별도 평가한다 |
 
@@ -53,7 +55,7 @@
 |---|---|---|
 | [CCR-CLIP](https://github.com/FudanVI/FudanOCR/tree/dce719068c7a7378c1b112438dd656b57d9fc777/image-ids-CTR) | README에 환경 파일, Baidu Cloud 사전학습 가중치 링크, CTR Benchmark와 [SDN 데이터 안내](https://github.com/FudanVI/FudanOCR/tree/main/stroke-level-decomposition)가 있다 | 가중치 다운로드와 추론은 미검증. 저장소 트리에서 명시적 LICENSE 파일을 찾지 못했다. 코드·가중치·학습 데이터 권리를 각각 확인해야 한다 |
 | TAN | train.sh, 모델, 데이터 로더 공개. train_WAP_gpus.py는 로컬 절대 경로의 트리 자료와 사전 파일을 참조한다 | 확인한 커밋에 해당 학습 자료, 가중치, 명시적 라이선스가 없어 그대로 학습하기 어렵다 |
-| CDF 및 후속 제목 후보 | DOI와 저자 정보 | 제목과 HCCEC 키워드로 공식 저장소를 식별하지 못했다. 원문·부록, 데이터, 가중치, 라이선스 모두 추가 확인 필요 |
+| CDF | 공개 논문과 평가 분할 설명 | 제목과 HCCEC 키워드로 공식 저장소를 식별하지 못했다. 데이터 다운로드 경로, 가중치, 라이선스 모두 추가 확인 필요 |
 | [Hanzi Writer](https://github.com/chanind/hanzi-writer/blob/83a762374e2344f2fb8cceca4a2ac5dfeca386f5/src/strokeMatches.ts) | MIT 코드. 시작점·끝점, 방향, 길이, Fréchet 거리 등을 검사한다. 학습 가중치 없이 비교 가능 | 기준 획을 따라 쓰는 판정과 자유 필기의 전체 획 대응은 조건이 다르다. 데이터 권리는 별도다 |
 | [Make Me a Hanzi 이용 조건](https://github.com/skishore/makemeahanzi/blob/master/COPYING) | 9천 자 이상 간체·번체 자료. dictionary.txt는 LGPL 3 이상, graphics.txt는 Arphic Public License | 파일별 출처와 가공 이력을 분리한다. 한국 교육용 기준 자형 대조와 배포 의무 검토 전에는 원자료를 포함하지 않는다 |
 | [CJKVI IDS](https://github.com/cjkvi/cjkvi-ids#licenses) 및 [Unicode 16, 18장](https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/) | IDS 문법과 분해 후보 대조. ids.txt는 CHISE 조건을 따른다. README가 ids-ext-cde.txt 예외와 기타 자료의 GPLv2를 구분한다 | 원문과 정규화한 트리를 함께 저장한다. 분해가 다른 경우 문자열 불일치만으로 오답 처리하지 않는다 |
@@ -69,4 +71,35 @@
 4. **보류** — 과제 정답이 후보 목록에 있는지 먼저 확인한다. 미등록이지만 국소 근거가 뚜렷하면 관측 사실을 유지한다. 서로 다른 획 대응이 비슷하게 타당하면 단정하지 않는다. 검증 세트에서 임계값을 정한 뒤 시험 세트에서는 고정한다.
 5. **보고** — 정상·허용 변형 중 오자로 판정한 비율, 실제 오자 재현율, 오자 판정 정밀도와 F1, 실제 오자 전체 중 유형과 위치를 모두 맞힌 비율을 기록한다. 보류한 오자도 재현율 분모에 넣는다. 보류율과 판정한 표본의 오류율을 함께 제시하고 합성 결과를 실제 필기와 분리한다.
 
-**다음 결정** — 2단계 DB 설계 전에 한국 교육용 기준 자형과 허용 변형의 근거 자료를 정한다. 글자별로 평가 후보 포함 여부, 분해 가능 여부, 획 좌표 유무, 지역·출처·사용 조건을 별도 열로 관리한다. CDF 원문 확보와 공개 모델 실행 검증은 남아 있다. 이 조사는 모델 선정이나 로드맵 단계 완료를 의미하지 않는다.
+**다음 결정** — 2단계 DB 설계 전에 한국 교육용 기준 자형과 허용 변형의 근거 자료를 정한다. 글자별로 평가 후보 포함 여부, 분해 가능 여부, 획 좌표 유무, 지역·출처·사용 조건을 별도 열로 관리한다. CDF 공식 구현 확보와 공개 모델 실행 검증은 남아 있다. 이 조사는 모델 선정이나 로드맵 단계 완료를 의미하지 않는다.
+
+## 4. 확장 조사에서 먼저 읽을 연구
+
+### CDF의 판정 규칙을 그대로 사용할 수 없는 이유
+
+[Hu 외 공개본 v1](https://arxiv.org/pdf/2307.16253) 3.2절과 6.1–6.2절, 표 1–2를 확인했다. [OpenAlex](https://openalex.org/W4404515863)는 사전 공개본과 학술지 DOI를 한 기록으로 연결한다. 아래 수치는 공개본 기준이며 최종 출판본과의 차이는 미확인이다.
+
+- Counter가 각 구성 요소의 출현 개수를 예측한다. Decoder는 구성 요소를 출력할 때마다 남은 수량을 갱신하며 IDS를 생성한다. 논문은 GB18030-2005 기준 사전에 없는 구조를 오자로 다룬다. Fetcher는 의도한 정자 후보를 찾는다.
+- 데이터 전체에 정자 40만 표본과 오자 11,400표본이 있다. 시험에는 학습에서 본 정자 2,000종과 보지 못한 오자 570종을 쓴다. 오자 표본 중 획 오류 41.1%, 구성 요소 오류 56.1%, 구조 오류 2.8%다. 구조 오류 사례가 적어 전체 점수만으로는 취약점을 알기 어렵다.
+
+| 공개본 표 1, 오자 집합 (%) | 오자 판정 F1 | IDS 분해 정확도 | 교정률 | 획 오류 교정률 |
+|---|---:|---:|---:|---:|
+| RAN | 73.9 | 57.3 | 35.9 | 31.1 |
+| CDF-RAN | 81.7 | 68.4 | 57.4 | 49.6 |
+| TAN | 74.4 | 58.0 | 38.7 | 33.3 |
+| CDF-TAN | 78.2 | 64.8 | 53.3 | 46.5 |
+
+교정률은 IDS 분해와 의도 문자 예측을 모두 맞혀야 한다. 위치를 정확히 표시했다는 뜻은 아니다. 표 2에서 Fetcher의 의도 문자 정확도는 1순위 69.0%, 5순위 이내 90.1%다. 우리 문제에서는 target이 주어지므로 의도 문자 검색을 생략하고 관측한 구조를 정답과 비교할 수 있다. 단, 정답에 끌려 실제 오자를 지워 버리지 않도록 관측 단계에는 정답을 숨긴 비교군을 둔다.
+
+### 개발 결정별로 읽을 순서
+
+| 질문 | 자료와 확인 범위 | 설계에 반영할 점 |
+|---|---|---|
+| 다른 실재 문자를 쓴 경우는 어떻게 분류할까? | [Visual-C3, ACL 2024](https://aclanthology.org/2024.acl-long.469/) 본문 표 1에서 10,072문장, 실재 문자 오용 5,670건, 비정상 자형 6,349건을 구분한다 | CDF와 misspelled의 정의가 다르다. 원본 라벨과 프로젝트의 과제 정오를 각각 저장한다. 문장 속 문자 상자는 획 위치 라벨로 사용할 수 없다 |
+| 구조 차이를 어디서 찾을까? | [TAN 초록](https://openalex.org/W4226381405)은 트리 분해 뒤 이상적 문자를 찾고 오류를 교정·위치화한다. [IDS 편집거리 연구 초록](https://openalex.org/W7131788933)은 간체자의 유사 이웃을 탐색한다 | 글자 후보 검색과 실제 필기에서의 위치 표시를 따로 검증한다. IDS 거리만으로 좌표를 반환하지 않는다 |
+| 필순이 달라도 대응 가능한가? | [속성 관계 그래프 연구 초록](https://openalex.org/W2089106928)은 입력과 기준을 그래프로 표현한다. [교육용 획 대응 연구 초록](https://openalex.org/W2536878212)은 학습자와 기준 획의 대응을 다룬다. [획 생성 오류 검출](https://doi.org/10.1007/978-3-540-77255-2_89)은 서지 확인 | 순번 고정과 공간 대응의 오검출률을 비교한다. 시간 정보는 남기되 자형의 정오와 필순을 분리한다 |
+| UI에서 무슨 근거를 보여 줄까? | [KID 초록](https://openalex.org/W2025608334)은 방향·필순·공간 정렬과 시각 피드백을 연결한다. [Hanzi 자동 피드백](https://doi.org/10.1145/2567574.2567575)도 필순과 방향 문제를 다룬다 | 틀린 획 선택과 예상 위치 표시를 구분한다. 교육 효과는 재작성 성공률로 별도 측정한다 |
+| 획 데이터가 얼마나 세밀해야 할까? | [OpenHandWrite 초록](https://openalex.org/W4415058871)에 중국어 화자 42명이 각 1,200자를 쓴 자료가 소개된다 | 글자·구성 요소·획 단위 분석을 위한 데이터 설계를 참고한다. 한국인 학습자의 실제 오자 표본은 따로 확보한다 |
+| 한국어권 근거는 무엇인가? | [한국인 중급 중국어 학습자의 오류 연구 초록](https://openalex.org/W4205314284), [중학교 900자](https://doi.org/10.17293/dbkcls.2012..53.213)와 [고등학교 900자](https://doi.org/10.17963/ccek.2015..44.227) 활용률 연구 서지 | 한국인의 중국어 쓰기와 국내 한문 교육의 모집단 차이를 기록한다. 교육용 목록과 허용 자형은 현행 공식 자료로 재확인한다 |
+
+후속 원문 검토 우선순위는 [Two-stage decomposition network](https://doi.org/10.1016/j.patcog.2026.114464), [필순과 무관한 획 대응 탐색 비교](https://doi.org/10.1007/s11704-014-3207-6), [실시간 일본 한자 필순 평가](https://doi.org/10.1016/j.patrec.2018.07.025)다. 각각 미등록 구조 보존, 대응 비용, 입력 도중 피드백의 근거를 확인하기 위한 후보이며 현재는 서지만 확인했다.

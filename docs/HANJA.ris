@@ -1,0 +1,4319 @@
+TY  - JOUR
+TI  - An Analysis of Some Errors Made in Writing Chinese Characters by Learners at the University of Nairobi
+PY  - 2026
+DO  - 10.63988/whnd5069
+UR  - https://doi.org/10.63988/whnd5069
+KW  - 오자 판별·교정·피드백
+AU  - Rotich, Jing Xu
+AU  - Oduor, Jane A. N.
+AU  - Wotsuna, Catherine N. Agoya
+T2  - Impact Journal of Transformation
+ER  -
+
+TY  - JOUR
+TI  - Two-stage decomposition network for handwritten Chinese character error correction
+PY  - 2026
+DO  - 10.1016/j.patcog.2026.114464
+UR  - https://doi.org/10.1016/j.patcog.2026.114464
+KW  - 오자 판별·교정·피드백
+AU  - Hu, Pengfei
+AU  - Zhang, Zhenrong
+AU  - Ma, Jiefeng
+AU  - Du, Jun
+AU  - Zhang, Jianshu
+AU  - Gao, Jianqing
+AU  - Ma, Feng
+AU  - Liu, Qingfeng
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - A Study on the Effectiveness of Teacher Error Correction Feedback on Chinese Character Writing Acquisition Among Beginner Chinese Learners
+PY  - 2025
+DO  - 10.35534/pss.0710132
+UR  - https://doi.org/10.35534/pss.0710132
+KW  - 오자 판별·교정·피드백
+AU  - Chen, Xi
+AU  - Shao, Pengbo
+T2  - Progress in Social Sciences
+ER  -
+
+TY  - CONF
+TI  - A Training-free LLM-based Approach to General Chinese Character Error Correction
+PY  - 2025
+DO  - 10.18653/v1/2025.acl-long.678
+UR  - https://doi.org/10.18653/v1/2025.acl-long.678
+KW  - 오자 판별·교정·피드백
+AU  - Zhou, Houquan
+AU  - Zhang, Bo
+AU  - Li, Zhenghua
+AU  - Yan, Ming
+AU  - Zhang, Min
+T2  - Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+ER  -
+
+TY  - JOUR
+TI  - A smart pen-based analysis of Chinese character stroke order errors among beginning Central Asian students
+PY  - 2025
+DO  - 10.58649/1694-8033-2025-2(122)-87-97
+UR  - https://doi.org/10.58649/1694-8033-2025-2%28122%29-87-97
+KW  - 오자 판별·교정·피드백
+AU  - Lai, Yun
+T2  - Bulletin of the Jusup Balasagyn Kyrgyz National University
+ER  -
+
+TY  - JOUR
+TI  - Count, decompose and correct: A new approach to handwritten Chinese character error correction
+PY  - 2025
+DO  - 10.1016/j.patcog.2024.111110
+UR  - https://doi.org/10.1016/j.patcog.2024.111110
+KW  - 오자 판별·교정·피드백
+AU  - Hu, Pengfei
+AU  - Ma, Jiefeng
+AU  - Zhang, Zhenrong
+AU  - Du, Jun
+AU  - Zhang, Jianshu
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Online Handwritten Chinese Character Recognition and Real-Time Error Correction Based on Deep Learning and Intelligent System
+PY  - 2024
+DO  - 10.1109/nmitcon62075.2024.10699302
+UR  - https://doi.org/10.1109/nmitcon62075.2024.10699302
+KW  - 오자 판별·교정·피드백
+AU  - Lai, Yun
+T2  - 2024 Second International Conference on Networks, Multimedia and Information Technology (NMITCON)
+ER  -
+
+TY  - CHAP
+TI  - Radical Similarity Based Model Optimization and Post-correction for Chinese Character Recognition
+PY  - 2024
+DO  - 10.1007/978-3-031-70533-5_10
+UR  - https://doi.org/10.1007/978-3-031-70533-5_10
+KW  - 오자 판별·교정·피드백
+AU  - Han, Zhongyuan
+AU  - Du, Jun
+AU  - Xue, Mobai
+AU  - Ma, Jiefeng
+AU  - Hu, Pengfei
+AU  - Zhang, Zhenrong
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Towards Real-World Writing Assistance: A Chinese Character Checking Benchmark with Faked and Misspelled Characters
+PY  - 2024
+DO  - 10.18653/v1/2024.acl-long.469
+UR  - https://doi.org/10.18653/v1/2024.acl-long.469
+KW  - 오자 판별·교정·피드백
+AU  - Li, Yinghui
+AU  - Xu, Zishan
+AU  - Chen, Shaoshen
+AU  - Huang, Haojing
+AU  - Li, Yangning
+AU  - Ma, Shirong
+AU  - Jiang, Yong
+AU  - Li, Zhongli
+AU  - Zhou, Qingyu
+AU  - Zheng, Hai-Tao
+AU  - Shen, Ying
+T2  - Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+ER  -
+
+TY  - CHAP
+TI  - YoloGPT: Enhancing Chinese Character Recognition and Correction
+PY  - 2024
+DO  - 10.1007/978-981-97-9443-0_33
+UR  - https://doi.org/10.1007/978-981-97-9443-0_33
+KW  - 오자 판별·교정·피드백
+AU  - Yang, Sheng
+AU  - Lian, Zhanbiao
+AU  - Li, Kunyu
+AU  - Liu, Peilin
+AU  - Wu, Fengge
+AU  - Zhao, Junsuo
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - A Tree-Structure Analysis Network on Handwritten Chinese Character Error Correction
+PY  - 2023
+DO  - 10.1109/tmm.2022.3163517
+UR  - https://doi.org/10.1109/tmm.2022.3163517
+KW  - 오자 판별·교정·피드백
+AU  - Li, Yunqing
+AU  - Du, Jun
+AU  - Zhang, Jianshu
+AU  - Wu, Changjie
+T2  - IEEE Transactions on Multimedia
+ER  -
+
+TY  - JOUR
+TI  - Typos Correction in Overseas Chinese Learning Based on Chinese Character Semantic Knowledge Graph
+PY  - 2023
+DO  - 10.4236/jdaip.2023.112011
+UR  - https://doi.org/10.4236/jdaip.2023.112011
+KW  - 오자 판별·교정·피드백
+AU  - Xiong, Jing
+AU  - Zhai, Xue
+AU  - Zhang, Zhan
+AU  - Gao, Feng
+T2  - Journal of Data Analysis and Information Processing
+ER  -
+
+TY  - JOUR
+TI  - A Corpus-Based Analysis of Chinese Character Errors
+PY  - 2022
+DO  - 10.54097/ijeh.v3i2.804
+UR  - https://doi.org/10.54097/ijeh.v3i2.804
+KW  - 오자 판별·교정·피드백
+AU  - Zhang, Ming
+AU  - Zhang, Yang
+T2  - International Journal of Education and Humanities
+ER  -
+
+TY  - JOUR
+TI  - An examination of Chinese character writing errors: Developmental differences among Chinese as a foreign language learners
+PY  - 2022
+DO  - 10.1177/25138502211066611
+UR  - https://doi.org/10.1177/25138502211066611
+KW  - 오자 판별·교정·피드백
+AU  - Deng, Siqi
+AU  - Hu, Wenhua
+T2  - Journal of Chinese Writing Systems
+ER  -
+
+TY  - JOUR
+TI  - Analysis of Chinese Character Writing Errors by Secondary School Students in Yaoundé, Cameroon
+PY  - 2022
+DO  - 10.4236/ce.2022.138156
+UR  - https://doi.org/10.4236/ce.2022.138156
+KW  - 오자 판별·교정·피드백
+AU  - Olivier, Kenne Michel
+T2  - Creative Education
+ER  -
+
+TY  - JOUR
+TI  - The Study on Chinese Character Acquisition Errors of Foreign Students
+PY  - 2020
+DO  - 10.18178/ijlt.6.1.38-42
+UR  - https://doi.org/10.18178/ijlt.6.1.38-42
+KW  - 오자 판별·교정·피드백
+AU  - International College for Chinese Studies, Nanjing Normal University, Nanjing, China
+AU  - Gan, Junhua
+T2  - International Journal of Learning and Teaching
+ER  -
+
+TY  - CHAP
+TI  - Chinese Key-Image Learning: An App Designed with Handwriting Evaluation and Instant Feedback to Support Chinese Character Learning
+PY  - 2019
+DO  - 10.1007/978-3-030-35343-8_58
+UR  - https://doi.org/10.1007/978-3-030-35343-8_58
+KW  - 오자 판별·교정·피드백
+AU  - Chen, Hsueh-Chih
+AU  - Chang, Li-Yun
+AU  - Tsai, Meng-Hua
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - A method of Chinese character shape representation and its application in the error correction for normative handwritten Chinese characters
+PY  - 2017
+DO  - 10.1109/umedia.2017.8074142
+UR  - https://doi.org/10.1109/umedia.2017.8074142
+KW  - 오자 판별·교정·피드백
+AU  - Bai, Xiaodong
+AU  - Qiao, Xiaojun
+T2  - 2017 10th International Conference on Ubi-media Computing and Workshops (Ubi-Media)
+ER  -
+
+TY  - JOUR
+TI  - Chinese character writing errors, the causes of these writing errors and teaching methodology
+PY  - 2015
+DO  - 10.18173/2354-1075.2015-0157
+UR  - https://doi.org/10.18173/2354-1075.2015-0157
+KW  - 오자 판별·교정·피드백
+AU  - Thị Yến, Trần
+T2  - Journal of Science, Educational Science
+ER  -
+
+TY  - CONF
+TI  - Detecting handwriting errors with visual feedback in early childhood for Chinese characters
+PY  - 2014
+DO  - 10.1145/2593968.2610470
+UR  - https://doi.org/10.1145/2593968.2610470
+KW  - 오자 판별·교정·피드백
+AU  - Tang, Will W.W.
+AU  - Leong, Hong Va
+AU  - Ngai, Grace
+AU  - Chan, Stephen C.F.
+T2  - Proceedings of the 2014 conference on Interaction design and children
+ER  -
+
+TY  - CONF
+TI  - Hanzi handwriting acquisition with automatic feedback
+PY  - 2014
+DO  - 10.1145/2567574.2567575
+UR  - https://doi.org/10.1145/2567574.2567575
+KW  - 오자 판별·교정·피드백
+AU  - Kuo, Chin-Hwa
+AU  - Peng, Jian-Wen
+AU  - Chang, Wen-Chen
+T2  - Proceedings of the Fourth International Conference on Learning Analytics And Knowledge
+ER  -
+
+TY  - CHAP
+TI  - A Web-Based Chinese Handwriting Education System with Automatic Feedback and Analysis
+PY  - 2006
+DO  - 10.1007/11925293_17
+UR  - https://doi.org/10.1007/11925293_17
+KW  - 오자 판별·교정·피드백
+AU  - Tang, Kai-Tai
+AU  - Li, Ka-Ki
+AU  - Leung, Howard
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - A multiple classifier approach to detect Chinese character recognition errors
+PY  - 2005
+DO  - 10.1016/j.patcog.2004.09.004
+UR  - https://doi.org/10.1016/j.patcog.2004.09.004
+KW  - 오자 판별·교정·피드백
+AU  - Hung, K.-Y.
+AU  - Luk, R.W.P.
+AU  - Yeung, D.S.
+AU  - Chung, K.F.L.
+AU  - Shu, W.
+T2  - Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - Deformation Transformation for Handwritten Chinese Character Shape Correction
+PY  - 2000
+DO  - 10.1007/3-540-40063-x_59
+UR  - https://doi.org/10.1007/3-540-40063-x_59
+KW  - 오자 판별·교정·피드백
+AU  - Jin, Lianwen
+AU  - Huang, Jiancheng
+AU  - Yin, Junxun
+AU  - He, Qianhua
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CHAP
+TI  - Children’s stroke sequence errors in writing Chinese characters
+PY  - 1998
+DO  - 10.1007/978-94-015-9161-4_7
+UR  - https://doi.org/10.1007/978-94-015-9161-4_7
+KW  - 오자 판별·교정·피드백
+AU  - Law, Nancy
+AU  - Ki, W. W.
+AU  - Chung, A. L. S.
+AU  - Ko, P. Y.
+AU  - Lam, H. C.
+T2  - Neuropsychology and Cognition
+ER  -
+
+TY  - JOUR
+TI  - Basic Instructional Design for Digital Chinese Character Writing in International Chinese Education
+PY  - 2026
+DO  - 10.54254/2753-7048/2026.ht31253
+UR  - https://doi.org/10.54254/2753-7048/2026.ht31253
+KW  - 학습·필기 평가
+AU  - Xu, Yifan
+T2  - Lecture Notes in Education Psychology and Public Media
+ER  -
+
+TY  - CONF
+TI  - Lightweight handcrafted feature-guided fusion for Chinese handwriting aesthetic assessment
+PY  - 2026
+DO  - 10.1117/12.3136328
+UR  - https://doi.org/10.1117/12.3136328
+KW  - 학습·필기 평가
+AU  - Deng, Brian
+T2  - Fifth International Conference on Image Processing, Object Detection, and Tracking (IPODT 2026)
+ER  -
+
+TY  - CHAP
+TI  - L1 diversity in Chinese character recognition among CSL learners
+PY  - 2025
+DO  - 10.4324/9781003441663-3
+UR  - https://doi.org/10.4324/9781003441663-3
+KW  - 학습·필기 평가
+AU  - Wu, Yongyi
+AU  - Wang, Cheng
+T2  - Diversity and Inclusiveness in Chinese as a Second Language Education
+ER  -
+
+TY  - CHAP
+TI  - Screening for Chinese character writing disorders in children
+PY  - 2025
+DO  - 10.4324/9781003657910-7
+UR  - https://doi.org/10.4324/9781003657910-7
+KW  - 학습·필기 평가
+AU  - Yang, Zhirui
+T2  - Precise Screening of Language Disorders in Chinese Children
+ER  -
+
+TY  - JOUR
+TI  - A Study on the Relationship Between Stroke Order Accuracy and Character Form Accuracy in Chinese Character Writing by Thai Learners
+PY  - 2024
+DO  - 10.62381/h241815
+UR  - https://doi.org/10.62381/h241815
+KW  - 학습·필기 평가
+AU  - Yang, Rizhao
+AU  - Tian, Chunlai
+T2  - Higher Education and Practice
+ER  -
+
+TY  - JOUR
+TI  - Enhancing Chinese Character Mastery: The Role of Digital Apps in Teaching Stroke Order to Foreign Language Learners
+PY  - 2024
+DO  - 10.59562/mediatik.v7i2.3086
+UR  - https://doi.org/10.59562/mediatik.v7i2.3086
+KW  - 학습·필기 평가
+AU  - Annisa Syauqina Kadar
+AU  - Muthia Mutmainnah Darmuh
+AU  - Jusriana Sartika Sumule
+AU  - Winda Ayu Utami Rhamadanty
+T2  - Jurnal MediaTIK
+ER  -
+
+TY  - JOUR
+TI  - Game Design of “Chinese Character Book” for Overseas Chinese Language Learners
+PY  - 2024
+DO  - 10.12677/ae.2024.145712
+UR  - https://doi.org/10.12677/ae.2024.145712
+KW  - 학습·필기 평가
+AU  - 莫, 雯
+T2  - Advances in Education
+ER  -
+
+TY  - JOUR
+TI  - Influence of computer-assisted stroke order learning on Chinese character writing in second language learners
+PY  - 2024
+DO  - 10.1080/09588221.2024.2443769
+UR  - https://doi.org/10.1080/09588221.2024.2443769
+KW  - 학습·필기 평가
+AU  - Sun, Hui
+AU  - Wang, Tianlin
+AU  - Yu, Miao
+T2  - Computer Assisted Language Learning
+ER  -
+
+TY  - JOUR
+TI  - Influence of stroke-order learning on Chinese character recognition among Chinese as a second language learners
+PY  - 2024
+DO  - 10.1016/j.system.2024.103295
+UR  - https://doi.org/10.1016/j.system.2024.103295
+KW  - 학습·필기 평가
+AU  - Sun, Hui
+AU  - Wang, Tianlin
+AU  - Yu, Miao
+T2  - System
+ER  -
+
+TY  - JOUR
+TI  - Analysis of Chinese Character Writing Norms for Learners of Chinese as A Second Language
+PY  - 2023
+DO  - 10.54097/ijeh.v7i2.5295
+UR  - https://doi.org/10.54097/ijeh.v7i2.5295
+KW  - 학습·필기 평가
+AU  - Peng, Xinying
+T2  - International Journal of Education and Humanities
+ER  -
+
+TY  - JOUR
+TI  - Interference effects of radical markings and stroke order animations on Chinese character learning among L2 learners
+PY  - 2022
+DO  - 10.3389/fpsyg.2022.783613
+UR  - https://doi.org/10.3389/fpsyg.2022.783613
+KW  - 학습·필기 평가
+AU  - Hou, Fengyun
+AU  - Jiang, Xin
+T2  - Frontiers in Psychology
+ER  -
+
+TY  - JOUR
+TI  - The influence of sensory-motor components of handwriting on Chinese character learning in second- and fourth-grade Chinese children.
+PY  - 2020
+DO  - 10.1037/edu0000443
+UR  - https://doi.org/10.1037/edu0000443
+KW  - 학습·필기 평가
+AU  - Xu, Zhengye
+AU  - Liu, Duo
+AU  - Joshi, R. Malatesha
+T2  - Journal of Educational Psychology
+ER  -
+
+TY  - CONF
+TI  - Automatic Quality Evaluation of Chinese Character Handwriting by Foreign Students Based on Handwriting Movement Characteristics
+PY  - 2019
+DO  - 10.1145/3331453.3361668
+UR  - https://doi.org/10.1145/3331453.3361668
+KW  - 학습·필기 평가
+AU  - Zhang, Jun
+T2  - Proceedings of the 3rd International Conference on Computer Science and Application Engineering
+ER  -
+
+TY  - JOUR
+TI  - Robust and real-time stroke order evaluation using incremental stroke context for learners to write Kanji characters correctly
+PY  - 2019
+DO  - 10.1016/j.patrec.2018.07.025
+UR  - https://doi.org/10.1016/j.patrec.2018.07.025
+KW  - 학습·필기 평가
+AU  - Nguyen, Cuong Tuan
+AU  - Nguyen, Hung Tuan
+AU  - Mita, Kazuhiro
+AU  - Nakagawa, Masaki
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - Computerised Handwriting Speed Test System (CHSTS): Validation of a handwriting assessment for Chinese secondary students
+PY  - 2018
+DO  - 10.1111/1440-1630.12526
+UR  - https://doi.org/10.1111/1440-1630.12526
+KW  - 학습·필기 평가
+AU  - Li‐Tsang, Cecilia W. P.
+AU  - Li, Tim M. H.
+AU  - Lau, Mandy S. W.
+AU  - Lo, Amy G. W.
+AU  - Ho, Choco H. Y.
+AU  - Leung, Howard W. H.
+T2  - Australian Occupational Therapy Journal
+ER  -
+
+TY  - CHAP
+TI  - The Application of Computer-Based Chinese Handwriting Assessment System to Children with Dysgraphia
+PY  - 2014
+DO  - 10.1007/978-3-319-08599-9_79
+UR  - https://doi.org/10.1007/978-3-319-08599-9_79
+KW  - 학습·필기 평가
+AU  - Wu, Ting-Fang
+AU  - Chen, Guey-Shya
+AU  - Lo, Hui-Shan
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CHAP
+TI  - A Usability Testing of Chinese Character Writing System for Foreign Learners
+PY  - 2013
+DO  - 10.1007/978-3-642-39241-2_18
+UR  - https://doi.org/10.1007/978-3-642-39241-2_18
+KW  - 학습·필기 평가
+AU  - You, Manlai
+AU  - Xu, Yu-Jie
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - The Effects of Human Finger and Chinese Character on Chinese Handwriting Performance on Mobile Touch Devices
+PY  - 2013
+DO  - 10.1177/0018720813503007
+UR  - https://doi.org/10.1177/0018720813503007
+KW  - 학습·필기 평가
+AU  - Chen, Zhe
+AU  - Rau, Pei-Luen Patrick
+AU  - Chen, Cuiling
+T2  - Human Factors: The Journal of the Human Factors and Ergonomics Society
+ER  -
+
+TY  - JOUR
+TI  - A study on Chinese-character learning strategies and character learning performance among American learners of Chinese
+PY  - 2012
+DO  - 10.1515/caslar-2012-0012
+UR  - https://doi.org/10.1515/caslar-2012-0012
+KW  - 학습·필기 평가
+AU  - Sung,, Ko-Yin
+T2  - Chinese as a Second Language Research
+ER  -
+
+TY  - CONF
+TI  - Automatic matching of character strokes for computer-aided Chinese handwriting education
+PY  - 2011
+DO  - 10.1109/iceeem.2011.6137807
+UR  - https://doi.org/10.1109/iceeem.2011.6137807
+KW  - 학습·필기 평가
+AU  - Weihua An
+AU  - Li, Chao
+T2  - Proceeding of the International Conference on e-Education, Entertainment and e-Management
+ER  -
+
+TY  - CONF
+TI  - Chinese handwriting quality evaluation based on analysis of recognition confidence
+PY  - 2011
+DO  - 10.1109/icinfa.2011.5948991
+UR  - https://doi.org/10.1109/icinfa.2011.5948991
+KW  - 학습·필기 평가
+AU  - Yan Gao
+AU  - Jin, Lianwen
+AU  - Nanxi Li
+T2  - 2011 IEEE International Conference on Information and Automation
+ER  -
+
+TY  - CHAP
+TI  - The Development of Computer-assisted Assessment in Chinese Handwriting Performance
+PY  - 2009
+DO  - 10.1007/978-3-540-92841-6_100
+UR  - https://doi.org/10.1007/978-3-540-92841-6_100
+KW  - 학습·필기 평가
+AU  - Yu, N. Y.
+AU  - Chang, S. H.
+T2  - IFMBE Proceedings
+ER  -
+
+TY  - JOUR
+TI  - The Preliminary Development of Computer-Assisted Assessment of Chinese Handwriting Performance
+PY  - 2009
+DO  - 10.2466/pms.108.3.887-904
+UR  - https://doi.org/10.2466/pms.108.3.887-904
+KW  - 학습·필기 평가
+AU  - Chang, Shao-Hsia
+AU  - Yu, Nan-Ying
+AU  - Shie, Jung-Jiun
+T2  - Perceptual and Motor Skills
+ER  -
+
+TY  - CONF
+TI  - A Method for Layout Evaluation of Online Handwritten Chinese Character Quality Based on Template
+PY  - 2008
+DO  - 10.1109/ccpr.2008.75
+UR  - https://doi.org/10.1109/ccpr.2008.75
+KW  - 학습·필기 평가
+AU  - Xia, Weiping
+AU  - Jin, Lianwen
+T2  - 2008 Chinese Conference on Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Offline Chinese handwriting recognition: an assessment of current technology
+PY  - 2007
+DO  - 10.1007/s11704-007-0015-2
+UR  - https://doi.org/10.1007/s11704-007-0015-2
+KW  - 학습·필기 평가
+AU  - Srihari, Sargur N.
+AU  - Yang, Xuanshen
+AU  - Ball, Gregory R.
+T2  - Frontiers of Computer Science in China
+ER  -
+
+TY  - JOUR
+TI  - Handwriting assessments for Chinese elementary school students
+PY  - 1998
+DO  - 10.1080/20566077.1998.11800241
+UR  - https://doi.org/10.1080/20566077.1998.11800241
+KW  - 학습·필기 평가
+AU  - Tseng, Mei-Hui
+T2  - World Federation of Occupational Therapists Bulletin
+ER  -
+
+TY  - JOUR
+TI  - Associative modeling of Chinese character stroke sequences combining transformer and geometric constraints
+PY  - 2026
+DO  - 10.1007/s41060-026-01052-6
+UR  - https://doi.org/10.1007/s41060-026-01052-6
+KW  - 획 추출·순서·궤적·대응
+AU  - Yang, Yan
+T2  - International Journal of Data Science and Analytics
+ER  -
+
+TY  - JOUR
+TI  - Hierarchical offline-to-online Chinese handwriting trajectory reconstruction via dual-domain priors
+PY  - 2026
+DO  - 10.1007/s44443-026-01050-5
+UR  - https://doi.org/10.1007/s44443-026-01050-5
+KW  - 획 추출·순서·궤적·대응
+AU  - Wang, Lei
+AU  - Sharum, Mohd Yunus
+AU  - Yaakob, Razali Bin
+AU  - Kasmiran, Khairul Azhar
+AU  - Liu, Yu
+AU  - Wang, Cunrui
+T2  - Journal of King Saud University Computer and Information Sciences
+ER  -
+
+TY  - CHAP
+TI  - Research on a Handwritten Chinese Character Stroke Extraction Method Integrating FocalNets
+PY  - 2026
+DO  - 10.1007/978-981-92-2862-1_26
+UR  - https://doi.org/10.1007/978-981-92-2862-1_26
+KW  - 획 추출·순서·궤적·대응
+AU  - Zuo, Jingyu
+AU  - Li, Chengcheng
+AU  - Wu, You
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - The influence of stroke order priming on Chinese character recognition in primary school students
+PY  - 2026
+DO  - 10.1016/j.bscd.2026.100004
+UR  - https://doi.org/10.1016/j.bscd.2026.100004
+KW  - 획 추출·순서·궤적·대응
+AU  - Yang, Yu
+AU  - Chen, Mingfang
+AU  - Xiao, Huidan
+AU  - Chen, Lili
+AU  - Cao, Guopeng
+AU  - Chen, Bing
+AU  - Zhang, Ye
+T2  - Brain Science and Child Development
+ER  -
+
+TY  - CONF
+TI  - Adversarial Style Interpolation for High-fidelity Stroke-aware Chinese Character Image Synthesis
+PY  - 2025
+DO  - 10.1109/ijcnn64981.2025.11229165
+UR  - https://doi.org/10.1109/ijcnn64981.2025.11229165
+KW  - 획 추출·순서·궤적·대응
+AU  - Li, Jiaxin
+AU  - Ding, Chun
+AU  - Wu, Si
+T2  - 2025 International Joint Conference on Neural Networks (IJCNN)
+ER  -
+
+TY  - CHAP
+TI  - Chinese Character Stroke Extraction Combining Prior Knowledge and Skip Connections
+PY  - 2025
+DO  - 10.1007/978-981-96-9818-9_8
+UR  - https://doi.org/10.1007/978-981-96-9818-9_8
+KW  - 획 추출·순서·궤적·대응
+AU  - Wang, Zhe
+AU  - Li, Chengcheng
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - FINet: Handwriting trajectory reconstruction of Chinese characters based on the font imitate network
+PY  - 2025
+DO  - 10.1016/j.patcog.2024.110949
+UR  - https://doi.org/10.1016/j.patcog.2024.110949
+KW  - 획 추출·순서·궤적·대응
+AU  - Zhu, Yuanping
+AU  - Li, Shengnan
+AU  - Wang, Hui
+AU  - Wei, Feilong
+T2  - Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - Offline Handwritten Chinese Character Stroke Order Recognition Based on Deep Learning
+PY  - 2025
+DO  - 10.1007/978-981-96-9812-7_11
+UR  - https://doi.org/10.1007/978-981-96-9812-7_11
+KW  - 획 추출·순서·궤적·대응
+AU  - Han, Haoyuan
+AU  - Li, Chengcheng
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Real-Time Stroke Sequence Recognition for Chinese Handwriting Characters
+PY  - 2025
+DO  - 10.1109/icet67421.2025.11380445
+UR  - https://doi.org/10.1109/icet67421.2025.11380445
+KW  - 획 추출·순서·궤적·대응
+AU  - Wang, Yunqi
+AU  - Xiao, Chengyu
+AU  - Yu, Philip Leung-Ho
+T2  - 2025 5th International Conference on Educational Technology (ICET)
+ER  -
+
+TY  - JOUR
+TI  - Stroke features in the Chinese character recognition
+PY  - 2025
+DO  - 10.1177/17470218251357441
+UR  - https://doi.org/10.1177/17470218251357441
+KW  - 획 추출·순서·궤적·대응
+AU  - Luo, Feifan
+AU  - Zhang, Ye
+AU  - Liang, Wencong
+AU  - Blais, Caroline
+AU  - Plouffe Demers, Marie-Pier
+AU  - Fiset, Daniel
+AU  - Sun, Dan
+AU  - Chen, Bing
+T2  - Quarterly Journal of Experimental Psychology
+ER  -
+
+TY  - CONF
+TI  - Zero-Shot Chinese Character Recognition with Stroke-Radical Attention and Ensemble Mechanism
+PY  - 2025
+DO  - 10.1109/icfeeie66944.2025.00023
+UR  - https://doi.org/10.1109/icfeeie66944.2025.00023
+KW  - 획 추출·순서·궤적·대응
+AU  - Zeng, Jinshan
+AU  - Xu, Ruiying
+AU  - Yuan, Yiyang
+AU  - Zhou, Jie
+AU  - Huang, Qing
+T2  - 2025 2nd International Conference on the Frontiers of Electronic, Electrical and Information Engineering (ICFEEIE)
+ER  -
+
+TY  - JOUR
+TI  - Chinese character recognition with radical-structured stroke trees
+PY  - 2023
+DO  - 10.1007/s10994-023-06450-6
+UR  - https://doi.org/10.1007/s10994-023-06450-6
+KW  - 획 추출·순서·궤적·대응
+AU  - Yu, Haiyang
+AU  - Chen, Jingye
+AU  - Li, Bin
+AU  - Xue, Xiangyang
+T2  - Machine Learning
+ER  -
+
+TY  - CONF
+TI  - KCPE-SMDI:Key Contour Points Extraction Method Based on Stroke Multi-Dimensional Information for Chinese Character Vectorization
+PY  - 2023
+DO  - 10.1109/csecs60003.2023.10428327
+UR  - https://doi.org/10.1109/csecs60003.2023.10428327
+KW  - 획 추출·순서·궤적·대응
+AU  - Li, Xudong
+AU  - Zhao, Caiyun
+T2  - 2023 6th International Conference on Software Engineering and Computer Science (CSECS)
+ER  -
+
+TY  - JOUR
+TI  - Stroke Extraction of Chinese Character Based on Deep Structure Deformable Image Registration
+PY  - 2023
+DO  - 10.1609/aaai.v37i1.25220
+UR  - https://doi.org/10.1609/aaai.v37i1.25220
+KW  - 획 추출·순서·궤적·대응
+AU  - Li, Meng
+AU  - Yu, Yahan
+AU  - Yang, Yi
+AU  - Ren, Guanghao
+AU  - Wang, Jian
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+ER  -
+
+TY  - CONF
+TI  - Zero-Shot Chinese Character Recognition with Stroke- and Radical-Level Decompositions
+PY  - 2023
+DO  - 10.1109/ijcnn54540.2023.10191050
+UR  - https://doi.org/10.1109/ijcnn54540.2023.10191050
+KW  - 획 추출·순서·궤적·대응
+AU  - Zeng, Jinshan
+AU  - Xu, Ruiying
+AU  - Wu, Yu
+AU  - Li, Hongwei
+AU  - Lu, Jiaxing
+T2  - 2023 International Joint Conference on Neural Networks (IJCNN)
+ER  -
+
+TY  - CHAP
+TI  - The effects of stroke-order accuracy on L2 Chinese character writing 1
+PY  - 2022
+DO  - 10.4324/9781003029038-3
+UR  - https://doi.org/10.4324/9781003029038-3
+KW  - 획 추출·순서·궤적·대응
+AU  - Chen, Tianxu
+AU  - Feng, Bing
+AU  - Wang, Mengyue
+AU  - Doan, Khanh-Ngan
+T2  - Reading in Chinese as an Additional Language
+ER  -
+
+TY  - CHAP
+TI  - Extraction and Merging of Stroke Structure of Chinese Characters
+PY  - 2021
+DO  - 10.1007/978-3-030-90439-5_13
+UR  - https://doi.org/10.1007/978-3-030-90439-5_13
+KW  - 획 추출·순서·궤적·대응
+AU  - Shu, Jian
+AU  - Chen, Yuehui
+AU  - Cao, Yi
+AU  - Zhao, Yaou
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - SmartSO: Chinese Character and Stroke Order Recognition With Smartwatch
+PY  - 2021
+DO  - 10.1109/tmc.2020.2980842
+UR  - https://doi.org/10.1109/tmc.2020.2980842
+KW  - 획 추출·순서·궤적·대응
+AU  - Zhang, Jian
+AU  - Bi, Hongliang
+AU  - Chen, Yanjiao
+AU  - Zhang, Qian
+AU  - Fu, Zhaoyuan
+AU  - Li, Yunzhe
+AU  - Li, Zeyu
+T2  - IEEE Transactions on Mobile Computing
+ER  -
+
+TY  - CONF
+TI  - Zero-Shot Chinese Character Recognition with Stroke-Level Decomposition
+PY  - 2021
+DO  - 10.24963/ijcai.2021/85
+UR  - https://doi.org/10.24963/ijcai.2021/85
+KW  - 획 추출·순서·궤적·대응
+AU  - Chen, Jingye
+AU  - Li, Bin
+AU  - Xue, Xiangyang
+T2  - Proceedings of the Thirtieth International Joint Conference on Artificial Intelligence
+ER  -
+
+TY  - CONF
+TI  - Keypoints Detection for Stroke Order of Chinese Characters
+PY  - 2020
+DO  - 10.1109/indo-taiwanican48429.2020.9181315
+UR  - https://doi.org/10.1109/indo-taiwanican48429.2020.9181315
+KW  - 획 추출·순서·궤적·대응
+AU  - Li, Hao-Ting
+AU  - Huang, Tz-Ting
+AU  - Chiang, Chen-Kuo
+T2  - 2020 Indo – Taiwan 2nd International Conference on Computing, Analytics and Networks (Indo-Taiwan ICAN)
+ER  -
+
+TY  - JOUR
+TI  - Stroke Sequence-Dependent Deep Convolutional Neural Network for Online Handwritten Chinese Character Recognition
+PY  - 2020
+DO  - 10.1109/tnnls.2019.2956965
+UR  - https://doi.org/10.1109/tnnls.2019.2956965
+KW  - 획 추출·순서·궤적·대응
+AU  - Liu, Xin
+AU  - Hu, Baotian
+AU  - Chen, Qingcai
+AU  - Wu, Xiangping
+AU  - You, Jinghan
+T2  - IEEE Transactions on Neural Networks and Learning Systems
+ER  -
+
+TY  - CHAP
+TI  - Two-Stage Fully Convolutional Networks for Stroke Recovery of Handwritten Chinese Character
+PY  - 2020
+DO  - 10.1007/978-3-030-41299-9_25
+UR  - https://doi.org/10.1007/978-3-030-41299-9_25
+KW  - 획 추출·순서·궤적·대응
+AU  - Wang, Yujung
+AU  - Sonogashira, Motoharu
+AU  - Hashimoto, Atsushi
+AU  - Iiyama, Masaaki
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Chinese Character Stroke Based Orientation Identification for Scanned Documents
+PY  - 2018
+DO  - 10.1109/cisp-bmei.2018.8633269
+UR  - https://doi.org/10.1109/cisp-bmei.2018.8633269
+KW  - 획 추출·순서·궤적·대응
+AU  - Wang, Jian
+T2  - 2018 11th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics (CISP-BMEI)
+ER  -
+
+TY  - JOUR
+TI  - Stroke-order-free on-line Chinese character recognition by stroke adjustment of two-layer bipartite weighted matching
+PY  - 2018
+DO  - 10.1016/j.future.2017.09.074
+UR  - https://doi.org/10.1016/j.future.2017.09.074
+KW  - 획 추출·순서·궤적·대응
+AU  - Tung, Cheng-Huang
+AU  - Jean, En-Yih
+T2  - Future Generation Computer Systems
+ER  -
+
+TY  - CONF
+TI  - Trajectory-based Radical Analysis Network for Online Handwritten Chinese Character Recognition
+PY  - 2018
+DO  - 10.1109/icpr.2018.8546074
+UR  - https://doi.org/10.1109/icpr.2018.8546074
+KW  - 획 추출·순서·궤적·대응
+AU  - Zhang, Jianshu
+AU  - Zhu, Yixing
+AU  - Du, Jun
+AU  - Dai, Lirong
+T2  - 2018 24th International Conference on Pattern Recognition (ICPR)
+ER  -
+
+TY  - CONF
+TI  - Stroke Extraction of Handwritten Chinese Character Based on Ambiguous Zone Information
+PY  - 2017
+DO  - 10.1109/icmip.2017.45
+UR  - https://doi.org/10.1109/icmip.2017.45
+KW  - 획 추출·순서·궤적·대응
+AU  - Zhou, Zhengyang
+AU  - Zhan, Enqi
+AU  - Zheng, Jianbin
+T2  - 2017 2nd International Conference on Multimedia and Image Processing (ICMIP)
+ER  -
+
+TY  - CONF
+TI  - Decomposition and matching: Towards efficient automatic Chinese character stroke extraction
+PY  - 2016
+DO  - 10.1109/vcip.2016.7805484
+UR  - https://doi.org/10.1109/vcip.2016.7805484
+KW  - 획 추출·순서·궤적·대응
+AU  - Xu, Zongyi
+AU  - Liang, Yan
+AU  - Zhang, Qianni
+AU  - Dong, Le
+AU  - Izquierdo, Ebroul
+T2  - 2016 Visual Communications and Image Processing (VCIP)
+ER  -
+
+TY  - JOUR
+TI  - A review of stroke order in hanzi handwriting
+PY  - 2014
+DO  - 10.1515/cercles-2014-0022
+UR  - https://doi.org/10.1515/cercles-2014-0022
+KW  - 획 추출·순서·궤적·대응
+AU  - Zhang, Haiwei
+T2  - Language Learning in Higher Education
+ER  -
+
+TY  - JOUR
+TI  - StrokeBank: Automating Personalized Chinese Handwriting Generation
+PY  - 2014
+DO  - 10.1609/aaai.v28i2.19029
+UR  - https://doi.org/10.1609/aaai.v28i2.19029
+KW  - 획 추출·순서·궤적·대응
+AU  - Zong, Alfred
+AU  - Zhu, Yuke
+T2  - Proceedings of the AAAI Conference on Artificial Intelligence
+ER  -
+
+TY  - CONF
+TI  - A Stroke-Density Based Double Elastic Meshing Feature Extraction Method for Chinese Handwritten Character Recognition
+PY  - 2013
+DO  - 10.1109/icig.2013.164
+UR  - https://doi.org/10.1109/icig.2013.164
+KW  - 획 추출·순서·궤적·대응
+AU  - Wei, Wei
+AU  - Bo, Ning
+T2  - 2013 Seventh International Conference on Image and Graphics
+ER  -
+
+TY  - CONF
+TI  - Automatic Correspondence Finding for Chinese Characters Using Graph Matching
+PY  - 2013
+DO  - 10.1109/icig.2013.115
+UR  - https://doi.org/10.1109/icig.2013.115
+KW  - 획 추출·순서·궤적·대응
+AU  - Wang, Chenxi
+AU  - Lian, Zhouhui
+AU  - Tang, Yingmin
+AU  - Xiao, Jianguo
+T2  - 2013 Seventh International Conference on Image and Graphics
+ER  -
+
+TY  - CHAP
+TI  - Single-Stroke Extraction Algorithm for Handwriting Chinese Characters
+PY  - 2013
+DO  - 10.1007/978-3-642-40640-9_52
+UR  - https://doi.org/10.1007/978-3-642-40640-9_52
+KW  - 획 추출·순서·궤적·대응
+AU  - Liu, Dan
+AU  - Che, Dan
+T2  - Lecture Notes in Electrical Engineering
+ER  -
+
+TY  - CHAP
+TI  - A Normalization Method of Converting Online Handwritten Chinese Character to Stroke- Segment-Mesh Glyph
+PY  - 2012
+DO  - 10.1007/978-3-642-27951-5_32
+UR  - https://doi.org/10.1007/978-3-642-27951-5_32
+KW  - 획 추출·순서·궤적·대응
+AU  - Huang, HanQuan
+AU  - Lin, Min
+AU  - Zhang, MaiKu
+T2  - Advances in Intelligent and Soft Computing
+ER  -
+
+TY  - CONF
+TI  - Stroke-Based Chinese Character Completion
+PY  - 2012
+DO  - 10.1109/sitis.2012.49
+UR  - https://doi.org/10.1109/sitis.2012.49
+KW  - 획 추출·순서·궤적·대응
+AU  - Xiaoqing Wang
+AU  - Xiaohui Liang
+AU  - Jiajia Hu
+AU  - Linjia Sun
+T2  - 2012 Eighth International Conference on Signal Image Technology and Internet Based Systems
+ER  -
+
+TY  - CHAP
+TI  - Beautification of Chinese Character Stroke-Segment-Mesh Glyph Stroke Curve
+PY  - 2011
+DO  - 10.1007/978-3-642-25986-9_16
+UR  - https://doi.org/10.1007/978-3-642-25986-9_16
+KW  - 획 추출·순서·궤적·대응
+AU  - Zhang, MaiKu
+AU  - Lin, Min
+AU  - Huang, HanQuan
+T2  - Advances in Intelligent and Soft Computing
+ER  -
+
+TY  - JOUR
+TI  - Creating a Kanji Stroke Order Font
+PY  - 2010
+DO  - 10.5300/2010-3/199
+UR  - https://doi.org/10.5300/2010-3/199
+KW  - 획 추출·순서·궤적·대응
+AU  - Eyre, Timothy
+T2  - Zpravodaj Československého sdružení uživatelů TeXu
+ER  -
+
+TY  - CONF
+TI  - Unsupervised Learning of Stroke Tagger for Online Kanji Handwriting Recognition
+PY  - 2010
+DO  - 10.1109/icpr.2010.486
+UR  - https://doi.org/10.1109/icpr.2010.486
+KW  - 획 추출·순서·궤적·대응
+AU  - Blondel, Mathieu
+AU  - Seki, Kazuhiro
+AU  - Uehara, Kuniaki
+T2  - 2010 20th International Conference on Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - An Investigation of Imaginary Stroke Techinique for Cursive Online Handwriting Chinese Character Recognition
+PY  - 2009
+DO  - 10.1109/icdar.2009.29
+UR  - https://doi.org/10.1109/icdar.2009.29
+KW  - 획 추출·순서·궤적·대응
+AU  - Ding, Kai
+AU  - Deng, Guoqiang
+AU  - Jin, Lianwen
+T2  - 2009 10th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - CONF
+TI  - Structural analysis based stroke segmentation for Chinese characters
+PY  - 2009
+DO  - 10.1109/cdc.2009.5400581
+UR  - https://doi.org/10.1109/cdc.2009.5400581
+KW  - 획 추출·순서·궤적·대응
+AU  - Lam, Josh H. M.
+AU  - Yam, Yeung
+T2  - Proceedings of the 48h IEEE Conference on Decision and Control (CDC) held jointly with 2009 28th Chinese Control Conference
+ER  -
+
+TY  - CONF
+TI  - An Algorithm for Segmentation of Conglutinate Manuscript Financial Chinese Characters Based on the Character of Stroke
+PY  - 2008
+DO  - 10.1109/paciia.2008.340
+UR  - https://doi.org/10.1109/paciia.2008.340
+KW  - 획 추출·순서·궤적·대응
+AU  - Zili, Li
+AU  - Peng, Wang
+T2  - 2008 IEEE Pacific-Asia Workshop on Computational Intelligence and Industrial Application
+ER  -
+
+TY  - CONF
+TI  - Online Handwritten Kanji Recognition Based on Inter-stroke Grammar
+PY  - 2007
+DO  - 10.1109/icdar.2007.4377103
+UR  - https://doi.org/10.1109/icdar.2007.4377103
+KW  - 획 추출·순서·궤적·대응
+AU  - Ota, I.
+AU  - Ota, I.
+AU  - Ota, I.
+AU  - Ota, I.
+AU  - Ota, I.
+AU  - Yamamoto, R.
+AU  - Yamamoto, R.
+AU  - Yamamoto, R.
+AU  - Yamamoto, R.
+AU  - Yamamoto, R.
+AU  - Sako, S.
+AU  - Sako, S.
+AU  - Sako, S.
+AU  - Sako, S.
+AU  - Sako, S.
+AU  - Sagayama, S.
+AU  - Sagayama, S.
+AU  - Sagayama, S.
+AU  - Sagayama, S.
+AU  - Sagayama, S.
+T2  - Ninth International Conference on Document Analysis and Recognition (ICDAR 2007) Vol 2
+ER  -
+
+TY  - CONF
+TI  - Reconstructing Strokes and Writing Sequences from Chinese Character Images
+PY  - 2007
+DO  - 10.1109/icmlc.2007.4370133
+UR  - https://doi.org/10.1109/icmlc.2007.4370133
+KW  - 획 추출·순서·궤적·대응
+AU  - Tang, Kai-Tai
+AU  - Leung, Howard
+T2  - 2007 International Conference on Machine Learning and Cybernetics
+ER  -
+
+TY  - CONF
+TI  - An Efficient Radical-Based Algorithm for Stroke-Order-Free Online Kanji Character Recognition
+PY  - 2006
+DO  - 10.1109/icpr.2006.241
+UR  - https://doi.org/10.1109/icpr.2006.241
+KW  - 획 추출·순서·궤적·대응
+AU  - Wenjie Cai
+AU  - Uchida, S.
+AU  - Sakoe, H.
+T2  - 18th International Conference on Pattern Recognition (ICPR'06)
+ER  -
+
+TY  - CONF
+TI  - Stroke Segmentation of Chinese Characters Using Markov Random Fields
+PY  - 2006
+DO  - 10.1109/icpr.2006.1083
+UR  - https://doi.org/10.1109/icpr.2006.1083
+KW  - 획 추출·순서·궤적·대응
+AU  - Jia Zeng
+AU  - Zhi-Qiang Liu
+T2  - 18th International Conference on Pattern Recognition (ICPR'06)
+ER  -
+
+TY  - JOUR
+TI  - Extracting the trajectory of writing brush in Chinese character calligraphy
+PY  - 2004
+DO  - 10.1016/s0952-1976(04)00090-9
+UR  - https://doi.org/10.1016/s0952-1976%2804%2900090-9
+KW  - 획 추출·순서·궤적·대응
+AU  - YAO, F
+AU  - SHAO, G
+AU  - YI, J
+T2  - Engineering Applications of Artificial Intelligence
+ER  -
+
+TY  - CONF
+TI  - Dynamic stroke information analysis for video-based handwritten Chinese character recognition
+PY  - 2003
+DO  - 10.1109/iccv.2003.1238415
+UR  - https://doi.org/10.1109/iccv.2003.1238415
+KW  - 획 추출·순서·궤적·대응
+AU  - Feng Lin
+AU  - Xiaoou Tang
+T2  - Proceedings Ninth IEEE International Conference on Computer Vision
+ER  -
+
+TY  - JOUR
+TI  - A NEW STROKE EXTRACTION METHOD OF CHINESE CHARACTERS
+PY  - 2001
+DO  - 10.1142/s0218001401001064
+UR  - https://doi.org/10.1142/s0218001401001064
+KW  - 획 추출·순서·궤적·대응
+AU  - SUN, XINGMING
+AU  - YANG, LIHUA
+AU  - TANG, Y. Y.
+AU  - HU, YUNFA
+T2  - International Journal of Pattern Recognition and Artificial Intelligence
+ER  -
+
+TY  - JOUR
+TI  - A stroke-based neuro-fuzzy system for handwritten chinese character recognition
+PY  - 2001
+DO  - 10.1080/088395101753199579
+UR  - https://doi.org/10.1080/088395101753199579
+KW  - 획 추출·순서·궤적·대응
+AU  - Lin, Jue-Wen
+AU  - Lee, Shie-Jue
+AU  - Yang, Hsin-Tai
+T2  - Applied Artificial Intelligence
+ER  -
+
+TY  - JOUR
+TI  - Model-based stroke extraction and matching for handwritten Chinese character recognition
+PY  - 2001
+DO  - 10.1016/s0031-3203(00)00165-5
+UR  - https://doi.org/10.1016/s0031-3203%2800%2900165-5
+KW  - 획 추출·순서·궤적·대응
+AU  - Liu, Cheng-Lin
+AU  - Kim, In-Jung
+AU  - Kim, Jin H.
+T2  - Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - Some Experiment Results on Feature Analyses of Stroke Sequence Free Matching Algorithms for On-Line Chinese Character Recognition
+PY  - 2001
+DO  - 10.1007/3-540-45333-4_30
+UR  - https://doi.org/10.1007/3-540-45333-4_30
+KW  - 획 추출·순서·궤적·대응
+AU  - Law, Tak Ming
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - A novel stroke-based feature extraction for handwritten Chinese character recognition
+PY  - 1999
+DO  - 10.1016/s0031-3203(99)00003-5
+UR  - https://doi.org/10.1016/s0031-3203%2899%2900003-5
+KW  - 획 추출·순서·궤적·대응
+AU  - Chiu, Hung-Pin
+AU  - Tseng, Din-Chang
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Decomposition of Chinese character into strokes using mathematical morphology
+PY  - 1999
+DO  - 10.1016/s0167-8655(98)00147-0
+UR  - https://doi.org/10.1016/s0167-8655%2898%2900147-0
+KW  - 획 추출·순서·궤적·대응
+AU  - Kim, Jin Wook
+AU  - Kim, Kwang In
+AU  - Choi, Bong Joon
+AU  - Kim, Hang Joon
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - CONF
+TI  - Stroke-guided pixel matching for handwritten Chinese character recognition
+PY  - 1999
+DO  - 10.1109/icdar.1999.791875
+UR  - https://doi.org/10.1109/icdar.1999.791875
+KW  - 획 추출·순서·궤적·대응
+AU  - In-Jung Kim
+AU  - Cheng-Lin Liu
+AU  - Jin-Hyung Kim
+T2  - Proceedings of the Fifth International Conference on Document Analysis and Recognition. ICDAR '99 (Cat. No.PR00318)
+ER  -
+
+TY  - JOUR
+TI  - A Chinese-character-stroke-extraction algorithm based on contour information
+PY  - 1998
+DO  - 10.1016/s0031-3203(97)00080-0
+UR  - https://doi.org/10.1016/s0031-3203%2897%2900080-0
+KW  - 획 추출·순서·궤적·대응
+AU  - Lee, Chungnan
+AU  - Wu, Bohom
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Multi-stroke relaxation matching method for handwritten chinese character recognition
+PY  - 1998
+DO  - 10.1016/s0031-3203(97)00053-8
+UR  - https://doi.org/10.1016/s0031-3203%2897%2900053-8
+KW  - 획 추출·순서·궤적·대응
+AU  - Cheng, Fang-Hsuan
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Recognition of handprinted Chinese characters by constrained graph matching
+PY  - 1998
+DO  - 10.1016/s0262-8856(97)00066-8
+UR  - https://doi.org/10.1016/s0262-8856%2897%2900066-8
+KW  - 획 추출·순서·궤적·대응
+AU  - Suganthan, P.N.
+AU  - Yan, H.
+T2  - Image and Vision Computing
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese character analysis and preclassification using stroke structural sequence
+PY  - 1996
+DO  - 10.1109/icpr.1996.546800
+UR  - https://doi.org/10.1109/icpr.1996.546800
+KW  - 획 추출·순서·궤적·대응
+AU  - Zen Chen
+AU  - Chi-Wei Lee
+AU  - Rei-Heng Cheng
+T2  - Proceedings of 13th International Conference on Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - On-line Chinese character recognition using ART-based stroke classification
+PY  - 1996
+DO  - 10.1016/0167-8655(96)00078-5
+UR  - https://doi.org/10.1016/0167-8655%2896%2900078-5
+KW  - 획 추출·순서·궤적·대응
+AU  - Kim, Hang Joon
+AU  - Jung, Jong Wha
+AU  - Kim, Sang Kyoon
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - CONF
+TI  - On-line cursive Kanji character recognition using stroke-based affine transformation
+PY  - 1996
+DO  - 10.1109/icpr.1996.546939
+UR  - https://doi.org/10.1109/icpr.1996.546939
+KW  - 획 추출·순서·궤적·대응
+AU  - Wakahara, T.
+AU  - Nakajima, N.
+AU  - Miyahara, S.
+AU  - Odaka, K.
+T2  - Proceedings of 13th International Conference on Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Online Chinese character recognition using attributed relational graph matching
+PY  - 1996
+DO  - 10.1049/ip-vis:19960326
+UR  - https://doi.org/10.1049/ip-vis:19960326
+KW  - 획 추출·순서·궤적·대응
+AU  - Liu, J.
+AU  - Cham, W.K.
+AU  - Chang, M.M.Y.
+T2  - IEE Proceedings - Vision, Image, and Signal Processing
+ER  -
+
+TY  - CONF
+TI  - Stroke order and stroke number free on-line Chinese character recognition using attributed relational graph matching
+PY  - 1996
+DO  - 10.1109/icpr.1996.546950
+UR  - https://doi.org/10.1109/icpr.1996.546950
+KW  - 획 추출·순서·궤적·대응
+AU  - Jianzhuang Liu
+AU  - Cham, W.K.
+AU  - Chang, M.M.Y.
+T2  - Proceedings of 13th International Conference on Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - On-line Chinese character recognition with attributed relational graph matching
+PY  - 1995
+DO  - 10.1007/3-540-60697-1_102
+UR  - https://doi.org/10.1007/3-540-60697-1_102
+KW  - 획 추출·순서·궤적·대응
+AU  - Liu, Jianzhuang
+AU  - Cham, W. K.
+AU  - Chang, Michael M. Y.
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - A ROBUST STROKE EXTRACTION METHOD FOR HANDWRITTEN CHINESE CHARACTERS
+PY  - 1994
+DO  - 10.1142/s0218001494000619
+UR  - https://doi.org/10.1142/s0218001494000619
+KW  - 획 추출·순서·궤적·대응
+AU  - CHANG, HONG-DE
+AU  - WANG, JHING-FA
+T2  - International Journal of Pattern Recognition and Artificial Intelligence
+ER  -
+
+TY  - CONF
+TI  - Stroke extraction of handwritten Chinese character based on modified polygonal approximation
+PY  - 1994
+DO  - 10.1117/12.186557
+UR  - https://doi.org/10.1117/12.186557
+KW  - 획 추출·순서·궤적·대응
+AU  - Yau, Hon-Fai
+AU  - Jeng, Bor-Shenn
+AU  - Chang, Ming-Wen
+AU  - Wen, Chi-Jain
+AU  - Miou, Char-Shin
+AU  - Shieh, Dung-Ming
+AU  - Lee, Chao-Hao
+T2  - SPIE Proceedings
+ER  -
+
+TY  - JOUR
+TI  - Stroke-based handwritten Chinese character recognition using neural networks
+PY  - 1993
+DO  - 10.1016/0167-8655(93)90066-m
+UR  - https://doi.org/10.1016/0167-8655%2893%2990066-m
+KW  - 획 추출·순서·궤적·대응
+AU  - Liao, Hong-Yuan
+AU  - Huang, Jun-Shon
+AU  - Huang, Shih-Ta
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - A new approach to stroke and feature point extraction in Chinese character recognition
+PY  - 1991
+DO  - 10.1016/s0167-8655(05)80008-x
+UR  - https://doi.org/10.1016/s0167-8655%2805%2980008-x
+KW  - 획 추출·순서·궤적·대응
+AU  - Gan, K.W.
+AU  - Lua, K.T.
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - RECOGNIZING HANDWRITTEN CHINESE CHARACTERS BY STROKE-SEGMENT MATCHING USING AN ITERATION SCHEME
+PY  - 1991
+DO  - 10.1142/s0218001491000120
+UR  - https://doi.org/10.1142/s0218001491000120
+KW  - 획 추출·순서·궤적·대응
+AU  - CHOU, SHENG-LIN
+AU  - TSAI, WEN-HSIANG
+T2  - International Journal of Pattern Recognition and Artificial Intelligence
+ER  -
+
+TY  - JOUR
+TI  - A knowledge-based stroke-matching method for Chinese character recognition
+PY  - 1987
+DO  - 10.1109/tsmc.1987.6499310
+UR  - https://doi.org/10.1109/tsmc.1987.6499310
+KW  - 획 추출·순서·궤적·대응
+AU  - Leung, C. H.
+AU  - Cheung, Y. S.
+AU  - Wong, Y. L.
+T2  - IEEE Transactions on Systems, Man, and Cybernetics
+ER  -
+
+TY  - JOUR
+TI  - Recognition of handprinted Kanji characters by the stroke matching method
+PY  - 1983
+DO  - 10.1016/0167-8655(83)90090-9
+UR  - https://doi.org/10.1016/0167-8655%2883%2990090-9
+KW  - 획 추출·순서·궤적·대응
+AU  - Kobayashi, Keiji
+AU  - Yoda, Fumio
+AU  - Yamamoto, Katsuyoshi
+AU  - Nambu, Hajime
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - Thinning and stroke segmentation for handwritten Chinese character recognition
+PY  - 1982
+DO  - 10.1016/0031-3203(82)90032-2
+UR  - https://doi.org/10.1016/0031-3203%2882%2990032-2
+KW  - 획 추출·순서·궤적·대응
+AU  - Ogawa, Hideo
+AU  - Taniguchi, Keiji
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Science of the stroke sequence of Kanji
+PY  - 1980
+DO  - 10.3115/990174.990222
+UR  - https://doi.org/10.3115/990174.990222
+KW  - 획 추출·순서·궤적·대응
+AU  - Shimomura, Takeshi
+T2  - Proceedings of the 8th conference on Computational linguistics  -
+ER  -
+
+TY  - JOUR
+TI  - Bayesian classifier calibration based on synthesized samples for zero-shot Chinese character recognition
+PY  - 2026
+DO  - 10.1016/j.patcog.2025.112251
+UR  - https://doi.org/10.1016/j.patcog.2025.112251
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ao, Xiang
+AU  - Li, Xiao-Hui
+AU  - Zhang, Xu-Yao
+AU  - Liu, Cheng-Lin
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Damaged Chinese character zero-shot recognition based on lightweight graph information distillation framework
+PY  - 2026
+DO  - 10.1016/j.eswa.2026.132610
+UR  - https://doi.org/10.1016/j.eswa.2026.132610
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Peng, Zhan
+AU  - Lin, Guangfeng
+AU  - Wu, Na
+T2  - Expert Systems with Applications
+ER  -
+
+TY  - JOUR
+TI  - Debias Fine-Grained Radical Modeling via Global-Local Attention Mutual Learning for Zero-Shot Chinese Character Recognition
+PY  - 2026
+DO  - 10.1109/tmm.2026.3654386
+UR  - https://doi.org/10.1109/tmm.2026.3654386
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Pan, Song-Liang
+AU  - Li, Kunchi
+AU  - Wang, Da-Han
+AU  - Zhang, Xu-Yao
+AU  - Xie, Guo-Sen
+AU  - Liu, Jiantao
+AU  - Zhu, Shunzhi
+T2  - IEEE Transactions on Multimedia
+ER  -
+
+TY  - JOUR
+TI  - Diverse feature generation for zero-shot Chinese character recognition
+PY  - 2026
+DO  - 10.1016/j.eswa.2025.129442
+UR  - https://doi.org/10.1016/j.eswa.2025.129442
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Pan, Song-Liang
+AU  - Li, Kunchi
+AU  - Wang, Da-Han
+AU  - Zhang, Xu-Yao
+AU  - Liu, Jiantao
+AU  - Zhu, Shunzhi
+T2  - Expert Systems with Applications
+ER  -
+
+TY  - JOUR
+TI  - Entropy-aware structural alignment for zero-shot Handwritten Chinese Character Recognition
+PY  - 2026
+DO  - 10.1016/j.patcog.2026.114156
+UR  - https://doi.org/10.1016/j.patcog.2026.114156
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Luo, Qiuming
+AU  - Zeng, Tao
+AU  - Li, Feng
+AU  - Liu, Heming
+AU  - Mao, Rui
+AU  - Kong, Chang
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Graph-based radical structure tree representation for zero-shot Chinese character recognition
+PY  - 2026
+DO  - 10.1016/j.patcog.2026.113314
+UR  - https://doi.org/10.1016/j.patcog.2026.113314
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Dong, Yongsheng
+AU  - Wu, Bohui
+AU  - Ma, Jinwen
+AU  - Li, Xuelong
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - RadSimLoss: Radical Similarity-Guided Loss for Zero-Shot Chinese Character Recognition
+PY  - 2026
+DO  - 10.1109/lsp.2026.3653639
+UR  - https://doi.org/10.1109/lsp.2026.3653639
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wu, Bohui
+AU  - Dong, Yongsheng
+T2  - IEEE Signal Processing Letters
+ER  -
+
+TY  - JOUR
+TI  - Zero-shot Chinese Character Recognition with Radical Tree Positional Embedding and spatial alignment
+PY  - 2026
+DO  - 10.1016/j.engappai.2026.115537
+UR  - https://doi.org/10.1016/j.engappai.2026.115537
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zhu, Anna
+AU  - Cai, Hongyi
+AU  - Yang, Junjie
+AU  - Li, Guan
+T2  - Engineering Applications of Artificial Intelligence
+ER  -
+
+TY  - CHAP
+TI  - Adaptive Radical Similarity Learning for Chinese Character Recognition
+PY  - 2025
+DO  - 10.1007/978-3-032-04630-7_27
+UR  - https://doi.org/10.1007/978-3-032-04630-7_27
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Han, Zhongyuan
+AU  - Du, Jun
+AU  - Hu, Pengfei
+AU  - Xue, Mobai
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - Joint radical embedding and detection for zero-shot Chinese character recognition
+PY  - 2025
+DO  - 10.1016/j.patcog.2024.111286
+UR  - https://doi.org/10.1016/j.patcog.2024.111286
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Luo, Guo-Feng
+AU  - Wang, Da-Han
+AU  - Zhang, Xu-Yao
+AU  - Lin, Zi-Hao
+AU  - Zhu, Shunzhi
+T2  - Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - Radical Sequence Encoding with Fine-Tuned CLIP for Handwritten Chinese Character Recognition
+PY  - 2025
+DO  - 10.1007/978-3-032-04624-6_24
+UR  - https://doi.org/10.1007/978-3-032-04624-6_24
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Luo, Qiuming
+AU  - Zeng, Tao
+AU  - Wei, Xuan
+AU  - Kong, Chang
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - UCR: A unified character-radical dual-supervision framework for accurate Chinese character recognition
+PY  - 2025
+DO  - 10.1016/j.patcog.2025.111373
+UR  - https://doi.org/10.1016/j.patcog.2025.111373
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Li, Qilong
+AU  - Zhang, Chongsheng
+T2  - Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - Chinese Character Component Segmentation Based on Character Structure Masks
+PY  - 2024
+DO  - 10.1007/978-981-96-0885-0_4
+UR  - https://doi.org/10.1007/978-981-96-0885-0_4
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Li, Haiyan
+AU  - Yang, Fang
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Cross-Modal Alignment of Local and Global Features for Zero-Shot Chinese Character Recognition
+PY  - 2024
+DO  - 10.1109/icip51287.2024.10647599
+UR  - https://doi.org/10.1109/icip51287.2024.10647599
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Cai, Hongyi
+AU  - Zhu, Anna
+T2  - 2024 IEEE International Conference on Image Processing (ICIP)
+ER  -
+
+TY  - CHAP
+TI  - FaRE: A Feature-Aware Radical Encoding Strategy for Zero-Shot Chinese Character Recognition
+PY  - 2024
+DO  - 10.1007/978-981-96-0885-0_5
+UR  - https://doi.org/10.1007/978-981-96-0885-0_5
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zhan, Hongjian
+AU  - Li, Yangfu
+AU  - Xiong, Yu-jie
+AU  - Lu, Yue
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CHAP
+TI  - Learning Explicit Radical Representations for Zero-Shot Chinese Character Recognition
+PY  - 2024
+DO  - 10.1007/978-3-031-78119-3_21
+UR  - https://doi.org/10.1007/978-3-031-78119-3_21
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Pan, Song-Liang
+AU  - Wang, Da-Han
+AU  - Jiang, Nanfeng
+AU  - Zhang, Xu-Yao
+AU  - Zhu, Shunzhi
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Prototype Calibration with Synthesized Samples for Zero-Shot Chinese Character Recognition
+PY  - 2024
+DO  - 10.1109/icassp48485.2024.10446790
+UR  - https://doi.org/10.1109/icassp48485.2024.10446790
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ao, Xiang
+AU  - Li, Xiao-Hui
+AU  - Zhang, Xu-Yao
+AU  - Liu, Cheng-Lin
+T2  - ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+ER  -
+
+TY  - JOUR
+TI  - SideNet: Learning representations from interactive side information for zero-shot Chinese character recognition
+PY  - 2024
+DO  - 10.1016/j.patcog.2023.110208
+UR  - https://doi.org/10.1016/j.patcog.2023.110208
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Li, Ziyan
+AU  - Huang, Yuhao
+AU  - Peng, Dezhi
+AU  - He, Mengchao
+AU  - Jin, Lianwen
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Simplified Chinese Character Distance Based on Ideographic Description Sequences
+PY  - 2024
+DO  - 10.63317/4pnjzkbdy4on
+UR  - https://doi.org/10.63317/4pnjzkbdy4on
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wang, Yixia
+AU  - Keuleers, Emmanuel
+T2  - Proceedings of the Language Resources and Evaluation Conference
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese Character Generation via Embedding, Decomposition and Discrimination
+PY  - 2023
+DO  - 10.1109/ijcnn54540.2023.10191803
+UR  - https://doi.org/10.1109/ijcnn54540.2023.10191803
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zhang, Yuanyuan
+AU  - Song, Yonghong
+AU  - Li, Anqi
+T2  - 2023 International Joint Conference on Neural Networks (IJCNN)
+ER  -
+
+TY  - JOUR
+TI  - Self-information of radicals: A new clue for zero-shot Chinese character recognition
+PY  - 2023
+DO  - 10.1016/j.patcog.2023.109598
+UR  - https://doi.org/10.1016/j.patcog.2023.109598
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Luo, Guo-Feng
+AU  - Wang, Da-Han
+AU  - Du, Xia
+AU  - Yin, Hua-Yi
+AU  - Zhang, Xu-Yao
+AU  - Zhu, Shunzhi
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Stroke-Based Autoencoders: Self-Supervised Learners for Efficient Zero-Shot Chinese Character Recognition
+PY  - 2023
+DO  - 10.3390/app13031750
+UR  - https://doi.org/10.3390/app13031750
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Chen, Zongze
+AU  - Yang, Wenxia
+AU  - Li, Xin
+T2  - Applied Sciences
+ER  -
+
+TY  - CONF
+TI  - Zero-Shot Offline Handwritten Chinese Character Recognition with Graph Embedding
+PY  - 2023
+DO  - 10.1109/cscwd57460.2023.10152816
+UR  - https://doi.org/10.1109/cscwd57460.2023.10152816
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zhang, Xiong
+AU  - Weng, Zhenyu
+AU  - Zhang, Xizhe
+AU  - Hu, Jiahao
+AU  - Zhu, Yuesheng
+T2  - 2023 26th International Conference on Computer Supported Cooperative Work in Design (CSCWD)
+ER  -
+
+TY  - CHAP
+TI  - Zero-shot Generation of Training Data with Denoising Diffusion Probabilistic Model for Handwritten Chinese Character Recognition
+PY  - 2023
+DO  - 10.1007/978-3-031-41679-8_20
+UR  - https://doi.org/10.1007/978-3-031-41679-8_20
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Gui, Dongnan
+AU  - Chen, Kai
+AU  - Ding, Haisong
+AU  - Huo, Qiang
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - Chinese Character Components Segmentation Method Based on Faster RCNN
+PY  - 2022
+DO  - 10.1109/access.2022.3206832
+UR  - https://doi.org/10.1109/access.2022.3206832
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Gao, Xiang
+AU  - Yang, Fang
+AU  - Chen, Tian
+AU  - Si, Jianhui
+T2  - IEEE Access
+ER  -
+
+TY  - CONF
+TI  - Critical Radical Analysis Network for Chinese Character Recognition
+PY  - 2022
+DO  - 10.1109/icpr56361.2022.9956076
+UR  - https://doi.org/10.1109/icpr56361.2022.9956076
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Luo, Guo-Feng
+AU  - Yin, Hua-Yi
+AU  - Wang, Da-Han
+AU  - Zhang, Xu-Yao
+AU  - Zhu, Shun-Zhi
+T2  - 2022 26th International Conference on Pattern Recognition (ICPR)
+ER  -
+
+TY  - JOUR
+TI  - Hippocampus-heuristic character recognition network for zero-shot learning in Chinese character recognition
+PY  - 2022
+DO  - 10.1016/j.patcog.2022.108818
+UR  - https://doi.org/10.1016/j.patcog.2022.108818
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Huang, Guanjie
+AU  - Luo, Xiangyu
+AU  - Wang, Shaowei
+AU  - Gu, Tianlong
+AU  - Su, Kaile
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - A Transformer-based Radical Analysis Network for Chinese Character Recognition
+PY  - 2021
+DO  - 10.1109/icpr48806.2021.9412439
+UR  - https://doi.org/10.1109/icpr48806.2021.9412439
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Yang, Chen
+AU  - Wang, Qing
+AU  - Du, Jun
+AU  - Zhang, Jianshu
+AU  - Wu, Changjie
+AU  - Wang, Jiaming
+T2  - 2020 25th International Conference on Pattern Recognition (ICPR)
+ER  -
+
+TY  - CONF
+TI  - Radical Counter Network for Robust Chinese Character Recognition
+PY  - 2021
+DO  - 10.1109/icpr48806.2021.9412918
+UR  - https://doi.org/10.1109/icpr48806.2021.9412918
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Li, Yunqing
+AU  - Zhu, Yixing
+AU  - Du, Jun
+AU  - Wu, Changjie
+AU  - Zhang, Jianshu
+T2  - 2020 25th International Conference on Pattern Recognition (ICPR)
+ER  -
+
+TY  - JOUR
+TI  - The Graded Priming Effect of Semantic Radical on Chinese Character Recognition
+PY  - 2021
+DO  - 10.3389/fpsyg.2021.611066
+UR  - https://doi.org/10.3389/fpsyg.2021.611066
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Tong, Xiuhong
+AU  - Xu, Mengdi
+AU  - Zhao, Jing
+AU  - Yu, Liyan
+T2  - Frontiers in Psychology
+ER  -
+
+TY  - JOUR
+TI  - Zero-shot Handwritten Chinese Character Recognition with hierarchical decomposition embedding
+PY  - 2020
+DO  - 10.1016/j.patcog.2020.107488
+UR  - https://doi.org/10.1016/j.patcog.2020.107488
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Cao, Zhong
+AU  - Lu, Jiang
+AU  - Cui, Sen
+AU  - Zhang, Changshui
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Joint Spatial and Radical Analysis Network For Distorted Chinese Character Recognition
+PY  - 2019
+DO  - 10.1109/icdarw.2019.40092
+UR  - https://doi.org/10.1109/icdarw.2019.40092
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wu, Changjie
+AU  - Wang, Zi-Rui
+AU  - Du, Jun
+AU  - Zhang, Jianshu
+AU  - Wang, Jiaming
+T2  - 2019 International Conference on Document Analysis and Recognition Workshops (ICDARW)
+ER  -
+
+TY  - JOUR
+TI  - Preschoolers’ knowledge of Chinese characters: From radical awareness to character recognition
+PY  - 2019
+DO  - 10.1177/1468798419846205
+UR  - https://doi.org/10.1177/1468798419846205
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Chen, Hui-Ju
+T2  - Journal of Early Childhood Literacy
+ER  -
+
+TY  - JOUR
+TI  - Radical aggregation network for few-shot offline handwritten Chinese character recognition
+PY  - 2019
+DO  - 10.1016/j.patrec.2019.08.005
+UR  - https://doi.org/10.1016/j.patrec.2019.08.005
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wang, Tianwei
+AU  - Xie, Zecheng
+AU  - Li, Zhe
+AU  - Jin, Lianwen
+AU  - Chen, Xiangle
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - Automatic Chinese character similarity measurement
+PY  - 2018
+DO  - 10.3233/web-180387
+UR  - https://doi.org/10.3233/web-180387
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Liu, Ming
+AU  - Rus, Vasile
+AU  - Li, Yue
+AU  - Sheng, Chuqian
+AU  - Liu, Li
+T2  - Web Intelligence
+ER  -
+
+TY  - CONF
+TI  - Radical Analysis Network for Zero-Shot Learning in Printed Chinese Character Recognition
+PY  - 2018
+DO  - 10.1109/icme.2018.8486456
+UR  - https://doi.org/10.1109/icme.2018.8486456
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zhang, Jianshu
+AU  - Zhu, Yixing
+AU  - Du, Jun
+AU  - Dai, Lirong
+T2  - 2018 IEEE International Conference on Multimedia and Expo (ICME)
+ER  -
+
+TY  - JOUR
+TI  - Chinese-character crowding—I. Effects of structural similarity
+PY  - 2017
+DO  - 10.1167/17.11.14
+UR  - https://doi.org/10.1167/17.11.14
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Cheung, Leo Yuk Ting
+AU  - Cheung, Sing-Hang
+T2  - Journal of Vision
+ER  -
+
+TY  - CONF
+TI  - Radical Region Based CNN for Offline Handwritten Chinese Character Recognition
+PY  - 2017
+DO  - 10.1109/acpr.2017.76
+UR  - https://doi.org/10.1109/acpr.2017.76
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Weike, Luo
+AU  - Sei-Ichiro, Kamata
+T2  - 2017 4th IAPR Asian Conference on Pattern Recognition (ACPR)
+ER  -
+
+TY  - CONF
+TI  - Radical-Based Chinese Character Recognition via Multi-Labeled Learning of Deep Residual Networks
+PY  - 2017
+DO  - 10.1109/icdar.2017.100
+UR  - https://doi.org/10.1109/icdar.2017.100
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wang, Tie-Qiang
+AU  - Yin, Fei
+AU  - Liu, Cheng-Lin
+T2  - 2017 14th IAPR International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - CONF
+TI  - Rare Chinese character recognition by Radical Extraction Network
+PY  - 2017
+DO  - 10.1109/smc.2017.8122728
+UR  - https://doi.org/10.1109/smc.2017.8122728
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Yan, Ziang
+AU  - Yan, Chengzhe
+AU  - Zhang, Changshui
+T2  - 2017 IEEE International Conference on Systems, Man, and Cybernetics (SMC)
+ER  -
+
+TY  - CONF
+TI  - Faster Segmentation-Free Handwritten Chinese Text Recognition with Character Decompositions
+PY  - 2016
+DO  - 10.1109/icfhr.2016.0103
+UR  - https://doi.org/10.1109/icfhr.2016.0103
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Bluche, Theodore
+AU  - Messina, Ronaldo
+T2  - 2016 15th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+ER  -
+
+TY  - CONF
+TI  - A Component Recognition-based Chinese Character Segmentation and Structure Discrimination Method
+PY  - 2015
+DO  - 10.2991/csic-15.2015.89
+UR  - https://doi.org/10.2991/csic-15.2015.89
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Bao, Yongtang
+AU  - Qi, Yue
+AU  - Yu, Bowen
+T2  - Advances in Computer Science Research
+ER  -
+
+TY  - JOUR
+TI  - ERP effects of Radical Combinability in Chinese Character Recognition
+PY  - 2015
+DO  - 10.3724/sp.j.1041.2015.00157
+UR  - https://doi.org/10.3724/sp.j.1041.2015.00157
+KW  - 구성 요소·IDS·미학습 문자
+AU  - WU, Yan
+AU  - WANG, Xieshun
+AU  - CHEN, Hsuan-chih
+T2  - Acta Psychologica Sinica
+ER  -
+
+TY  - CHAP
+TI  - Radical-Enhanced Chinese Character Embedding
+PY  - 2014
+DO  - 10.1007/978-3-319-12640-1_34
+UR  - https://doi.org/10.1007/978-3-319-12640-1_34
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Sun, Yaming
+AU  - Lin, Lei
+AU  - Yang, Nan
+AU  - Ji, Zhenzhou
+AU  - Wang, Xiaolong
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - Using singular value decomposition to investigate degraded Chinese character recognition: evidence from eye movements during reading
+PY  - 2013
+DO  - 10.1111/j.1467-9817.2013.01558.x
+UR  - https://doi.org/10.1111/j.1467-9817.2013.01558.x
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wang, Hsueh‐Cheng
+AU  - Schotter, Elizabeth R.
+AU  - Angele, Bernhard
+AU  - Yang, Jinmian
+AU  - Simovici, Dan
+AU  - Pomplun, Marc
+AU  - Rayner, Keith
+T2  - Journal of Research in Reading
+ER  -
+
+TY  - JOUR
+TI  - A Radical Cascade Classifier for Handwritten Chinese Character Recognition
+PY  - 2012
+DO  - 10.4304/jsw.7.10.2294-2300
+UR  - https://doi.org/10.4304/jsw.7.10.2294-2300
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ni, Enzhi
+AU  - Zhou, Changle
+AU  - Jiang, Minjun
+T2  - Journal of Software
+ER  -
+
+TY  - CONF
+TI  - On-line handwritten Chinese character recognition based on inter-radical stochastic context-free grammar
+PY  - 2012
+DO  - 10.1109/ijcnn.2012.6252692
+UR  - https://doi.org/10.1109/ijcnn.2012.6252692
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ma, Long-Long
+AU  - Wu, Jian
+T2  - The 2012 International Joint Conference on Neural Networks (IJCNN)
+ER  -
+
+TY  - CHAP
+TI  - Radical Extraction for Handwritten Chinese Character Recognition by Using Radical Cascade Classifier
+PY  - 2012
+DO  - 10.1007/978-1-4471-2467-2_49
+UR  - https://doi.org/10.1007/978-1-4471-2467-2_49
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ni, Enzhi
+AU  - Jiang, Minjun
+AU  - Zhou, Changle
+T2  - Lecture Notes in Electrical Engineering
+ER  -
+
+TY  - CHAP
+TI  - Radical-Based Hybrid Statistical-Structural Approach for Online Handwritten Chinese Character Recognition
+PY  - 2011
+DO  - 10.1007/978-3-642-22407-2_24
+UR  - https://doi.org/10.1007/978-3-642-22407-2_24
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Liu, Chenglin
+AU  - Ma, Longlong
+T2  - Pattern Recognition, Machine Intelligence and Biometrics
+ER  -
+
+TY  - JOUR
+TI  - Electrophysiological evidence of the character and the radical encoding in Chinese character recognition
+PY  - 2010
+DO  - 10.1016/j.ijpsycho.2010.06.209
+UR  - https://doi.org/10.1016/j.ijpsycho.2010.06.209
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Chiu, Yi-Shiuan
+AU  - Su, Han-Yi
+T2  - International Journal of Psychophysiology
+ER  -
+
+TY  - CONF
+TI  - Rejection Optimization Based on Threshold Mapping for Offline Handwritten Chinese Character Recognition
+PY  - 2010
+DO  - 10.1109/icfhr.2010.17
+UR  - https://doi.org/10.1109/icfhr.2010.17
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zhu, Yuanping
+AU  - Sun, Jun
+AU  - Hotta, Yoshinobu
+AU  - Naoi, Satoshi
+T2  - 2010 12th International Conference on Frontiers in Handwriting Recognition
+ER  -
+
+TY  - CONF
+TI  - Special Radical Detection by Statistical Classification for On-line Handwritten Chinese Character Recognition
+PY  - 2010
+DO  - 10.1109/icfhr.2010.83
+UR  - https://doi.org/10.1109/icfhr.2010.83
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ma, Long-Long
+AU  - Delaye, Adrien
+AU  - Liu, Cheng-Lin
+T2  - 2010 12th International Conference on Frontiers in Handwriting Recognition
+ER  -
+
+TY  - CONF
+TI  - Feature Extraction for handwritten Chinese character recognition using X-Y graphs decomposition and Haar wavelet
+PY  - 2009
+DO  - 10.1109/icsipa.2009.5478638
+UR  - https://doi.org/10.1109/icsipa.2009.5478638
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Lee, J.C.
+AU  - Fong, T.J.
+AU  - Chang, Y.F.
+T2  - 2009 IEEE International Conference on Signal and Image Processing Applications
+ER  -
+
+TY  - CONF
+TI  - Recognition of Off-Line Handwritten Chinese Character by Using Decision Tree Based on Hiberarchy Decomposition
+PY  - 2009
+DO  - 10.1109/icacc.2009.21
+UR  - https://doi.org/10.1109/icacc.2009.21
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Liu, Dong
+AU  - Huang, Xiangnian
+T2  - 2009 International Conference on Advanced Computer Control
+ER  -
+
+TY  - CONF
+TI  - A new radical-based approach to online handwritten Chinese character recognition
+PY  - 2008
+DO  - 10.1109/icpr.2008.4761207
+UR  - https://doi.org/10.1109/icpr.2008.4761207
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Ma, Long-Long
+AU  - Liu, Cheng-Lin
+T2  - 2008 19th International Conference on Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - A TMS examination of semantic radical combinability effects in Chinese character recognition
+PY  - 2006
+DO  - 10.1016/j.brainres.2006.01.072
+UR  - https://doi.org/10.1016/j.brainres.2006.01.072
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Hsiao, Janet Hui-wen
+AU  - Shillcock, Richard
+AU  - Lavidor, Michal
+T2  - Brain Research
+ER  -
+
+TY  - CONF
+TI  - Online structure based Chinese character pre-classification
+PY  - 2004
+DO  - 10.1109/icpr.2004.1334230
+UR  - https://doi.org/10.1109/icpr.2004.1334230
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Hong Cao
+AU  - Kot, A.C.
+T2  - Proceedings of the 17th International Conference on Pattern Recognition, 2004. ICPR 2004.
+ER  -
+
+TY  - JOUR
+TI  - An Approach to Off-Line Handwritten Chinese Character Recognition Based on Hierarchical Radical Decomposition
+PY  - 2003
+DO  - 10.1076/jqul.10.1.41.16549
+UR  - https://doi.org/10.1076/jqul.10.1.41.16549
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Shi, Daming
+AU  - Damper, Robert I.
+AU  - Gunn, Steve R.
+T2  - Journal of Quantitative Linguistics
+ER  -
+
+TY  - JOUR
+TI  - Offline handwritten Chinese character recognition by radical decomposition
+PY  - 2003
+DO  - 10.1145/964161.964163
+UR  - https://doi.org/10.1145/964161.964163
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Shi, Daming
+AU  - Damper, Robert I.
+AU  - Gunn, Steve R.
+T2  - ACM Transactions on Asian Language Information Processing
+ER  -
+
+TY  - JOUR
+TI  - HANDWRITTEN CHINESE CHARACTER RECOGNITION WITH DIRECTIONAL DECOMPOSITION CELLULAR FEATURES
+PY  - 1998
+DO  - 10.1142/s0218126698000316
+UR  - https://doi.org/10.1142/s0218126698000316
+KW  - 구성 요소·IDS·미학습 문자
+AU  - JIN, LIANWEN
+AU  - WEI, GANG
+T2  - Journal of Circuits, Systems and Computers
+ER  -
+
+TY  - JOUR
+TI  - Printed Chinese Character Similarity Measurement Using Ring Projection and Distance Transform
+PY  - 1998
+DO  - 10.1142/s0218001498000142
+UR  - https://doi.org/10.1142/s0218001498000142
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Yuen, P. C.
+AU  - Feng, G. C.
+AU  - Tang, Y. Y.
+T2  - International Journal of Pattern Recognition and Artificial Intelligence
+ER  -
+
+TY  - JOUR
+TI  - A unit decomposition technique using fuzzy logic for real-time handwritten Chinese character recognition
+PY  - 1997
+DO  - 10.1109/41.649945
+UR  - https://doi.org/10.1109/41.649945
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Zheng Luo
+AU  - Chwan-Hwa Wu
+T2  - IEEE Transactions on Industrial Electronics
+ER  -
+
+TY  - JOUR
+TI  - Intelligent radical-based on-line Chinese character recognition system
+PY  - 1996
+DO  - 10.1117/1.600990
+UR  - https://doi.org/10.1117/1.600990
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Lee, Chao-Hao
+AU  - Jeng, Bor-Shenn
+AU  - Yau, Hon-Fai
+AU  - Ting, Pei-Yih
+AU  - Lay, Shyh-Rong
+AU  - Tseng, Chien-Cheng
+T2  - Optical Engineering
+ER  -
+
+TY  - JOUR
+TI  - On-line chinese character recognition with effective candidate radical and candidate character selections
+PY  - 1996
+DO  - 10.1016/0031-3203(96)00014-3
+UR  - https://doi.org/10.1016/0031-3203%2896%2900014-3
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Lay, Shyh-Rong
+AU  - Lee, Chao-Hao
+AU  - Cheng, Nai-Jen
+AU  - Tseng, Chien-Cheng
+AU  - Jeng, Bor-Shenn
+AU  - Ting, Pei-Yih
+AU  - Wu, Quen-Zong
+AU  - Day, Miin-Luen
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Radical-based neighboring segment matching method for on-line Chinese character recognition
+PY  - 1996
+DO  - 10.1109/icpr.1996.546799
+UR  - https://doi.org/10.1109/icpr.1996.546799
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Kuo-Sen Chou
+AU  - Kuo-Chin Fan
+AU  - Tzu-I. Fan
+T2  - Proceedings of 13th International Conference on Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Matching algorithm for radical-based online Chinese character recognition
+PY  - 1995
+DO  - 10.1117/12.206749
+UR  - https://doi.org/10.1117/12.206749
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Wu, Quen-Zong
+AU  - Jou, I-Chang
+AU  - Jeng, Bor-Shenn
+AU  - Lee, Chao-Hao
+AU  - Day, Miin-Luen
+AU  - Cheng, Nai-Jen
+T2  - SPIE Proceedings
+ER  -
+
+TY  - JOUR
+TI  - Radical-pattern-based Chinese character synthesis
+PY  - 1982
+DO  - 10.1109/proc.1982.12461
+UR  - https://doi.org/10.1109/proc.1982.12461
+KW  - 구성 요소·IDS·미학습 문자
+AU  - Yeow, Y.T.
+AU  - Tang, T.G.
+T2  - Proceedings of the IEEE
+ER  -
+
+TY  - JOUR
+TI  - A stroke-level large-scale database of Chinese character handwriting and the OpenHandWrite_Toolbox for handwriting research
+PY  - 2026
+DO  - 10.3758/s13428-026-03001-4
+UR  - https://doi.org/10.3758/s13428-026-03001-4
+KW  - 데이터와 벤치마크
+AU  - Xu, Zebo
+AU  - Yu, Shaoyun
+AU  - Torrance, Mark
+AU  - Nottbusch, Guido
+AU  - Zhao, Nan
+AU  - Cai, Zhenguang
+T2  - Behavior Research Methods
+ER  -
+
+TY  - JOUR
+TI  - Chinese character handwriting: A large-scale behavioral study and a database
+PY  - 2019
+DO  - 10.3758/s13428-019-01206-4
+UR  - https://doi.org/10.3758/s13428-019-01206-4
+KW  - 데이터와 벤치마크
+AU  - Wang, Ruiming
+AU  - Huang, Shuting
+AU  - Zhou, Yacong
+AU  - Cai, Zhenguang G.
+T2  - Behavior Research Methods
+ER  -
+
+TY  - CONF
+TI  - HITHCD-2018: Handwritten Chinese Character Database of 21K-Category
+PY  - 2019
+DO  - 10.1109/icdar.2019.00222
+UR  - https://doi.org/10.1109/icdar.2019.00222
+KW  - 데이터와 벤치마크
+AU  - Su, Tonghua
+AU  - Pan, Wei
+AU  - Yu, Lijuan
+T2  - 2019 International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - CHAP
+TI  - Chinese Handwriting Database Building and Benchmarking
+PY  - 2017
+DO  - 10.1142/9789813143685_0002
+UR  - https://doi.org/10.1142/9789813143685_0002
+KW  - 데이터와 벤치마크
+AU  - Liu, Cheng-Lin
+AU  - Yin, Fei
+AU  - Wang, Da-Han
+AU  - Wang, Qiu-Feng
+AU  - Xu, Liang
+AU  - Zhang, Xu-Yao
+T2  - Advances in Chinese Document and Text Processing
+ER  -
+
+TY  - CONF
+TI  - ICDAR 2013 Chinese Handwriting Recognition Competition
+PY  - 2013
+DO  - 10.1109/icdar.2013.218
+UR  - https://doi.org/10.1109/icdar.2013.218
+KW  - 데이터와 벤치마크
+AU  - Yin, Fei
+AU  - Wang, Qiu-Feng
+AU  - Zhang, Xu-Yao
+AU  - Liu, Cheng-Lin
+T2  - 2013 12th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - JOUR
+TI  - Online and offline handwritten Chinese character recognition: Benchmarking on new databases
+PY  - 2013
+DO  - 10.1016/j.patcog.2012.06.021
+UR  - https://doi.org/10.1016/j.patcog.2012.06.021
+KW  - 데이터와 벤치마크
+AU  - Liu, Cheng-Lin
+AU  - Yin, Fei
+AU  - Wang, Da-Han
+AU  - Wang, Qiu-Feng
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - A Touching Character Database from Chinese Handwriting for Assessing Segmentation Algorithms
+PY  - 2012
+DO  - 10.1109/icfhr.2012.173
+UR  - https://doi.org/10.1109/icfhr.2012.173
+KW  - 데이터와 벤치마크
+AU  - Xu, Liang
+AU  - Yin, Fei
+AU  - Wang, Qiu-Feng
+AU  - Liu, Cheng-Lin
+T2  - 2012 International Conference on Frontiers in Handwriting Recognition
+ER  -
+
+TY  - CONF
+TI  - An Empirical Evaluation on Online Chinese Handwriting Databases
+PY  - 2012
+DO  - 10.1109/das.2012.19
+UR  - https://doi.org/10.1109/das.2012.19
+KW  - 데이터와 벤치마크
+AU  - Zhou, Shusen
+AU  - Chen, Qingcai
+AU  - Wang, Xiaolong
+AU  - Chen, Zou
+AU  - Ao, Suqin
+T2  - 2012 10th IAPR International Workshop on Document Analysis Systems
+ER  -
+
+TY  - CONF
+TI  - CASIA Online and Offline Chinese Handwriting Databases
+PY  - 2011
+DO  - 10.1109/icdar.2011.17
+UR  - https://doi.org/10.1109/icdar.2011.17
+KW  - 데이터와 벤치마크
+AU  - Liu, Cheng-Lin
+AU  - Yin, Fei
+AU  - Wang, Da-Han
+AU  - Wang, Qiu-Feng
+T2  - 2011 International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - CONF
+TI  - ICDAR 2011 Chinese Handwriting Recognition Competition
+PY  - 2011
+DO  - 10.1109/icdar.2011.291
+UR  - https://doi.org/10.1109/icdar.2011.291
+KW  - 데이터와 벤치마크
+AU  - Liu, Cheng-Lin
+AU  - Yin, Fei
+AU  - Wang, Qiu-Feng
+AU  - Wang, Da-Han
+T2  - 2011 International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - JOUR
+TI  - SCUT-COUCH2009—a comprehensive online unconstrained Chinese handwriting database and benchmark evaluation
+PY  - 2010
+DO  - 10.1007/s10032-010-0116-6
+UR  - https://doi.org/10.1007/s10032-010-0116-6
+KW  - 데이터와 벤치마크
+AU  - Jin, Lianwen
+AU  - Gao, Yan
+AU  - Liu, Gang
+AU  - Li, Yunyang
+AU  - Ding, Kai
+T2  - International Journal on Document Analysis and Recognition (IJDAR)
+ER  -
+
+TY  - CONF
+TI  - CASIA-OLHWDB1: A Database of Online Handwritten Chinese Characters
+PY  - 2009
+DO  - 10.1109/icdar.2009.163
+UR  - https://doi.org/10.1109/icdar.2009.163
+KW  - 데이터와 벤치마크
+AU  - Wang, Da-Han
+AU  - Liu, Cheng-Lin
+AU  - Yu, Jin-Lun
+AU  - Zhou, Xiang-Dong
+T2  - 2009 10th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - CONF
+TI  - HCL2000 - A Large-scale Handwritten Chinese Character Database for Handwritten Character Recognition
+PY  - 2009
+DO  - 10.1109/icdar.2009.15
+UR  - https://doi.org/10.1109/icdar.2009.15
+KW  - 데이터와 벤치마크
+AU  - Zhang, Honggang
+AU  - Guo, Jun
+AU  - Chen, Guang
+AU  - Li, Chunguang
+T2  - 2009 10th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - CONF
+TI  - Hierarchical Chinese Character Database Based on Global Affine Transformation
+PY  - 2006
+DO  - 10.1109/chicc.2006.4347410
+UR  - https://doi.org/10.1109/chicc.2006.4347410
+KW  - 데이터와 벤치마크
+AU  - Xiaona, Zu
+AU  - Lianwen, Jin
+T2  - 2007 Chinese Control Conference
+ER  -
+
+TY  - CHAP
+TI  - HANDPRINTED CHINESE CHARACTER DATABASE
+PY  - 1989
+DO  - 10.1142/9789814434195_0010
+UR  - https://doi.org/10.1142/9789814434195_0010
+KW  - 데이터와 벤치마크
+AU  - TORAICHI, KAZUO
+AU  - MORI, RYOICHI
+AU  - SEKITA, IWAO
+AU  - YAMAMOTO, KAZUHIKO
+AU  - YAMADA, HIROMITSU
+T2  - Computer Recognition and Human Production of Handwriting
+ER  -
+
+TY  - JOUR
+TI  - Radical perception and reliance in Chinese character recognition by L2 Chinese learners: A comparison of alphabetic, Japanese, and Korean learners
+PY  - 2026
+DO  - 10.1177/13670069261433334
+UR  - https://doi.org/10.1177/13670069261433334
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Yu, Mingyang
+AU  - Chan, Yuet Hung Cecilia
+T2  - International Journal of Bilingualism
+ER  -
+
+TY  - JOUR
+TI  - The Evolution of Hanja Education Policy in Response to Changes in Language and Script Policy in Korea since the Twentieth Century
+PY  - 2026
+DO  - 10.63563/jspl.2026.012
+UR  - https://doi.org/10.63563/jspl.2026.012
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Kim, Young-ok
+T2  - Journal of Sinographic Philologies and Legacies
+ER  -
+
+TY  - JOUR
+TI  - A Education Plan for Chinese Learners about the HANJA Proficiency Test in Korea
+PY  - 2023
+DO  - 10.33252/sih.2023.6.77.5
+UR  - https://doi.org/10.33252/sih.2023.6.77.5
+KW  - 한국 한자 교육·한국인 학습자
+AU  - XU, LU
+T2  - STUDIES IN HUMANITIES
+ER  -
+
+TY  - JOUR
+TI  - Analysis of Difficulties in Chinese Character Learning for Intermediate and Advanced Korean Learners
+PY  - 2021
+DO  - 10.24285/cler.2021.5.33.79
+UR  - https://doi.org/10.24285/cler.2021.5.33.79
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Wu, Zhen
+AU  - Meng, Zhuyi
+T2  - Chinese Language Education and Research
+ER  -
+
+TY  - JOUR
+TI  - Chinese character writing errors and Chinese character acquisition of Intermediate Level Korean Chinese learners
+PY  - 2021
+DO  - 10.35955/jch.2021.12.79.133
+UR  - https://doi.org/10.35955/jch.2021.12.79.133
+KW  - 한국 한자 교육·한국인 학습자
+AU  - The Society For Chinese Humanities In Korea
+AU  - ., .
+AU  - ., .
+T2  - The Society for Chinese Humanities in Korea
+ER  -
+
+TY  - JOUR
+TI  - Using problem-based learning in a Chinese character class design: A case study of Korean learners of Chinese
+PY  - 2019
+DO  - 10.1177/2513850219826745
+UR  - https://doi.org/10.1177/2513850219826745
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Jang, Eun Young
+AU  - Park, Heung Soo
+AU  - Jeong, Yeon Sil
+T2  - Journal of Chinese Writing Systems
+ER  -
+
+TY  - JOUR
+TI  - 조어력에 따른 한국어교육용 한자 및 한자어 선정
+PY  - 2019
+DO  - 10.18628/urimal.81..201906.171
+UR  - https://doi.org/10.18628/urimal.81..201906.171
+KW  - 한국 한자 교육·한국인 학습자
+AU  - JIN JEONG
+T2  - Urimalgeul: The Korean Language and Literature
+ER  -
+
+TY  - JOUR
+TI  - 코퍼스에 기반한 교육용 한자․한자계 어휘 위계화 연구(1)-기존 교육용 한자의 재검토를 중심으로
+PY  - 2019
+DO  - 10.17963/ccek.2019.52..95
+UR  - https://doi.org/10.17963/ccek.2019.52..95
+KW  - 한국 한자 교육·한국인 학습자
+AU  - 허철
+T2  - Journal of Chinese Characters Education in Korea
+ER  -
+
+TY  - JOUR
+TI  - A study on Familiarity of Chinese Character by Korean Learners of Japanese
+PY  - 2018
+DO  - 10.16979/jmak..60.201805.41
+UR  - https://doi.org/10.16979/jmak..60.201805.41
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Namsung Cho
+T2  - The Japanese Modern Association of Korea
+ER  -
+
+TY  - JOUR
+TI  - Research on the Cognitive Processing Mechanism of Korean Chinese Learners’ Chinese Character
+PY  - 2018
+DO  - 10.24303/lakdoi.2018.26.3.159
+UR  - https://doi.org/10.24303/lakdoi.2018.26.3.159
+KW  - 한국 한자 교육·한국인 학습자
+AU  - 김해령
+AU  - Fei Gao
+AU  - Muhan Liang
+T2  - The Linguistic Association of Korea Journal
+ER  -
+
+TY  - JOUR
+TI  - A study of common and utilize ratio about high school education Hanja set 900 characters
+PY  - 2015
+DO  - 10.17963/ccek.2015..44.227
+UR  - https://doi.org/10.17963/ccek.2015..44.227
+KW  - 한국 한자 교육·한국인 학습자
+AU  - 허철
+T2  - Journal of Chinese Characters Education in Korea
+ER  -
+
+TY  - JOUR
+TI  - A study of common and utilize ratio about middle school education Hanja set 900 characters
+PY  - 2012
+DO  - 10.17293/dbkcls.2012..53.213
+UR  - https://doi.org/10.17293/dbkcls.2012..53.213
+KW  - 한국 한자 교육·한국인 학습자
+AU  - 허철
+T2  - DONG-BANG KOREAN CHINESE LIEARATURE
+ER  -
+
+TY  - JOUR
+TI  - Korea HANJA Proficiency Test & HANJA Education
+PY  - 2011
+DO  - 10.15822/skllr.2011.39.4.7
+UR  - https://doi.org/10.15822/skllr.2011.39.4.7
+KW  - 한국 한자 교육·한국인 학습자
+AU  - 남기탁
+T2  - The Society for Korean Language &amp; Literary Research
+ER  -
+
+TY  - JOUR
+TI  - 중국어 교육용 기초한자 선정기준에 관한 고찰
+PY  - 2011
+DO  - 10.24285/cler.2011.11.13.180
+UR  - https://doi.org/10.24285/cler.2011.11.13.180
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Jung, Young-Sil
+T2  - Chinese Language Education and Research
+ER  -
+
+TY  - JOUR
+TI  - Discussion about selection basic vocabulary by based on chinese character and essential chinese character set for primary school HanJa(漢字) education in Korea
+PY  - 2010
+DO  - 10.15670/hace.2010.25.1.179
+UR  - https://doi.org/10.15670/hace.2010.25.1.179
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Dankook University, Instructor
+AU  - Heo, Chul
+T2  - Han-Character and Classical written language Education
+ER  -
+
+TY  - JOUR
+TI  - A Survey of the State and Direction of Chinese Character Education for Korean Language Learners
+PY  - 2007
+DO  - 10.15734/koed..76.200708.269
+UR  - https://doi.org/10.15734/koed..76.200708.269
+KW  - 한국 한자 교육·한국인 학습자
+AU  - Younghee Lee
+T2  - KOREAN EDUCATION
+ER  -
+
+TY  - CONF
+TI  - On Optimization of Traditional Chinese Character Recognition
+PY  - 2024
+DO  - 10.1109/sse62657.2024.00051
+UR  - https://doi.org/10.1109/sse62657.2024.00051
+KW  - 번체·일본 한자 비교
+AU  - Huang, Yanbo
+AU  - Mondal, Subrota Kumar
+AU  - Cheng, Yuning
+AU  - Wang, Chengwei
+T2  - 2024 IEEE International Conference on Software Services Engineering (SSE)
+ER  -
+
+TY  - CONF
+TI  - Traditional Chinese Character Recognition Based on Unsupervised Domain Adaptation
+PY  - 2023
+DO  - 10.1109/ic-nidc59918.2023.10390696
+UR  - https://doi.org/10.1109/ic-nidc59918.2023.10390696
+KW  - 번체·일본 한자 비교
+AU  - Xu, Jiahui
+AU  - Wu, Ming
+AU  - Xu, Mengqiu
+AU  - Zhang, Chuang
+T2  - 2023 8th IEEE International Conference on Network Intelligence and Digital Content (IC-NIDC)
+ER  -
+
+TY  - CONF
+TI  - Neural Networks for the Recognition of Traditional Chinese Handwriting
+PY  - 2011
+DO  - 10.1109/cse.2011.113
+UR  - https://doi.org/10.1109/cse.2011.113
+KW  - 번체·일본 한자 비교
+AU  - Chuang, Shang-Jen
+AU  - Zeng, Shi-Ran
+AU  - Chou, Yu-Lin
+T2  - 2011 14th IEEE International Conference on Computational Science and Engineering
+ER  -
+
+TY  - CHAP
+TI  - A Japanese Text Input Interface Using On-Line Writing-Box-Free Handwriting Recognition and Kana-to-Kanji Conversion
+PY  - 2007
+DO  - 10.1007/978-3-540-73345-4_106
+UR  - https://doi.org/10.1007/978-3-540-73345-4_106
+KW  - 번체·일본 한자 비교
+AU  - Sakurada, Takeshi
+AU  - Hagiwara, Yoichi
+AU  - Oda, Hideto
+AU  - Nakagawa, Masaki
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - Toward robust handwritten Kanji character recognition
+PY  - 1999
+DO  - 10.1016/s0167-8655(99)00065-3
+UR  - https://doi.org/10.1016/s0167-8655%2899%2900065-3
+KW  - 번체·일본 한자 비교
+AU  - Wakahara, Toru
+AU  - Kimura, Yoshimasa
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - Designing a Technology-Enhanced Board Game Based on Recognition-Handwriting Separation to Boost Chinese Character Learning
+PY  - 2026
+DO  - 10.1177/07356331261421019
+UR  - https://doi.org/10.1177/07356331261421019
+KW  - 기반 필기 인식·분류
+AU  - Hsu, Hui-Ling
+AU  - Chen, Zhi-Hong
+AU  - Huang, Sora Chi-Fang
+T2  - Journal of Educational Computing Research
+ER  -
+
+TY  - JOUR
+TI  - Advances in Offline Handwritten Chinese Character Recognition : a Survey
+PY  - 2025
+DO  - 10.47297/wspciwsp2516-252712.20250902
+UR  - https://doi.org/10.47297/wspciwsp2516-252712.20250902
+KW  - 기반 필기 인식·분류
+AU  - Liu, Junhao
+T2  - Creativity and Innovation
+ER  -
+
+TY  - CONF
+TI  - Chinese Handwriting Style Recognition using Morphological Ensemble DenseNet
+PY  - 2025
+DO  - 10.1109/icoict66265.2025.11193005
+UR  - https://doi.org/10.1109/icoict66265.2025.11193005
+KW  - 기반 필기 인식·분류
+AU  - Lesmana, Raphael Alexander
+AU  - Yusrotis Zakiyyah, Alfi
+AU  - Minor, Kelvin Asclepius
+T2  - 2025 International Conference on Information and Communication Technology (ICoICT)
+ER  -
+
+TY  - CONF
+TI  - Deep learning approach for Chinese handwritten character recognition
+PY  - 2025
+DO  - 10.1117/12.3070377
+UR  - https://doi.org/10.1117/12.3070377
+KW  - 기반 필기 인식·분류
+AU  - Lingineni, Indira
+AU  - Katmandi, Sriveni
+AU  - Mogili, Sravani
+AU  - Murki, Snigdha
+AU  - Nandelli, Amruthavarshini
+AU  - Begum, Nazma
+T2  - International Conference on Advances in Photonics Science (ICAPS 2024)
+ER  -
+
+TY  - CONF
+TI  - Disentangled Representation Learning for Chinese Handwriting Recognition
+PY  - 2025
+DO  - 10.1109/icassp49660.2025.10888964
+UR  - https://doi.org/10.1109/icassp49660.2025.10888964
+KW  - 기반 필기 인식·분류
+AU  - Zhao, Tianqi
+AU  - Peng, Liangrui
+AU  - Yao, Gang
+AU  - Wu, Di
+AU  - Tao, Yao
+T2  - ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+ER  -
+
+TY  - JOUR
+TI  - A study on offline handwritten Chinese character recognition based on chaotic iteration
+PY  - 2024
+DO  - 10.47831/mjpas.v2i1.100
+UR  - https://doi.org/10.47831/mjpas.v2i1.100
+KW  - 기반 필기 인식·분류
+AU  - W. B. Yu  , T. T. Ma
+T2  - Mustansiriyah Journal of Pure and Applied Sciences
+ER  -
+
+TY  - JOUR
+TI  - Date Recognition of Handwritten Chinese Documents Based on Object Detection and Character Classification
+PY  - 2024
+DO  - 10.62381/i245802
+UR  - https://doi.org/10.62381/i245802
+KW  - 기반 필기 인식·분류
+AU  - Liu, Zhenyu
+AU  - Zhang, Jie
+T2  - Industry Science and Engineering
+ER  -
+
+TY  - JOUR
+TI  - Deep Convolutional Neural Networks Based on Knowledge Distillation for Offline Handwritten Chinese Character Recognition
+PY  - 2024
+DO  - 10.20965/jaciii.2024.p0231
+UR  - https://doi.org/10.20965/jaciii.2024.p0231
+KW  - 기반 필기 인식·분류
+AU  - He, Hongli
+AU  - Zhu, Zongnan
+AU  - Li, Zhuo
+AU  - Dan, Yongping
+T2  - Journal of Advanced Computational Intelligence and Intelligent Informatics
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese Character Recognition Based on Attention Mechanism
+PY  - 2024
+DO  - 10.1109/aicit62434.2024.10730466
+UR  - https://doi.org/10.1109/aicit62434.2024.10730466
+KW  - 기반 필기 인식·분류
+AU  - Liu, Jianke
+AU  - Zheng, Sheng
+AU  - Cai, Qianzhuo
+T2  - 2024 3rd International Conference on Artificial Intelligence and Computer Information Technology (AICIT)
+ER  -
+
+TY  - CHAP
+TI  - Visual Prompt Learning for Chinese Handwriting Recognition
+PY  - 2024
+DO  - 10.1007/978-3-031-70533-5_8
+UR  - https://doi.org/10.1007/978-3-031-70533-5_8
+KW  - 기반 필기 인식·분류
+AU  - Yao, Gang
+AU  - Ding, Ning
+AU  - Zhao, Tianqi
+AU  - Zhao, Kemeng
+AU  - Tang, Pei
+AU  - Tao, Yao
+AU  - Peng, Liangrui
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese Character Recognition Based on Residual Neural Network
+PY  - 2023
+DO  - 10.1145/3650400.3650686
+UR  - https://doi.org/10.1145/3650400.3650686
+KW  - 기반 필기 인식·분류
+AU  - Li, Min
+T2  - Proceedings of the 2023 7th International Conference on Electronic Information Technology and Computer Engineering
+ER  -
+
+TY  - JOUR
+TI  - Reconstructed SqueezeNext with C-CBAM for offline handwritten Chinese character recognition
+PY  - 2023
+DO  - 10.7717/peerj-cs.1529
+UR  - https://doi.org/10.7717/peerj-cs.1529
+KW  - 기반 필기 인식·분류
+AU  - Wu, Ruiqi
+AU  - Zhou, Feng
+AU  - Li, Nan
+AU  - Liu, Xian
+AU  - Wang, Rugang
+T2  - PeerJ Computer Science
+ER  -
+
+TY  - CONF
+TI  - RugbyNet: an efficient CNN architecture for offline unconstrained handwritten Chinese character recognition
+PY  - 2023
+DO  - 10.1117/12.2684946
+UR  - https://doi.org/10.1117/12.2684946
+KW  - 기반 필기 인식·분류
+AU  - Xudong, Li
+AU  - Caiyun, Zhao
+AU  - Haiyang, Zhang
+T2  - Fourth International Conference on Artificial Intelligence and Electromechanical Automation (AIEA 2023)
+ER  -
+
+TY  - JOUR
+TI  - Adversarial Attack and Defence on Handwritten Chinese Character Recognition
+PY  - 2022
+DO  - 10.1088/1742-6596/2278/1/012023
+UR  - https://doi.org/10.1088/1742-6596/2278/1/012023
+KW  - 기반 필기 인식·분류
+AU  - Jiang, Guoteng
+AU  - Qian, Zhuang
+AU  - Wang, Qiu-Feng
+AU  - Wei, Yan
+AU  - Huang, Kaizhu
+T2  - Journal of Physics: Conference Series
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese Character Recognition Based on Convolutional Neural Networks and TrueType Font Template Matching
+PY  - 2022
+DO  - 10.1109/iucc-cit-dsci-smartcns57392.2022.00065
+UR  - https://doi.org/10.1109/iucc-cit-dsci-smartcns57392.2022.00065
+KW  - 기반 필기 인식·분류
+AU  - Chen, Yue
+AU  - Pang, Guangyao
+AU  - Zhu, Xiaoying
+AU  - Pu, Baoxing
+AU  - Huang, Jihong
+T2  - 2022 IEEE 21st International Conference on Ubiquitous Computing and Communications (IUCC/CIT/DSCI/SmartCNS)
+ER  -
+
+TY  - CONF
+TI  - Lightweight MobileNetV2 offline handwritten Chinese character recognition based on attention mechanism
+PY  - 2022
+DO  - 10.1117/12.2659091
+UR  - https://doi.org/10.1117/12.2659091
+KW  - 기반 필기 인식·분류
+AU  - Shi, Pingping
+AU  - Huang, Hongqiong
+T2  - International Symposium on Robotics, Artificial Intelligence, and Information Engineering (RAIIE 2022)
+ER  -
+
+TY  - CONF
+TI  - Offline handwritten Chinese character recognition based on improved capsule network
+PY  - 2022
+DO  - 10.1109/iaecst57965.2022.10061975
+UR  - https://doi.org/10.1109/iaecst57965.2022.10061975
+KW  - 기반 필기 인식·분류
+AU  - Han, Mingyan
+AU  - Zhang, Haitao
+T2  - 2022 4th International Academic Exchange Conference on Science and Technology Innovation (IAECST)
+ER  -
+
+TY  - CHAP
+TI  - A Transfer Learning Method for Handwritten Chinese Character Recognition
+PY  - 2021
+DO  - 10.1007/978-981-16-2540-4_20
+UR  - https://doi.org/10.1007/978-981-16-2540-4_20
+KW  - 기반 필기 인식·분류
+AU  - Jiang, Meixian
+AU  - Zhang, Baohua
+AU  - Sun, Yan
+AU  - Qiang, Feng
+AU  - Cai, Hongming
+T2  - Communications in Computer and Information Science
+ER  -
+
+TY  - CONF
+TI  - Application of Convolutional Neural Network in Handwritten Chinese Character Recognition
+PY  - 2020
+DO  - 10.1109/iciba50161.2020.9277290
+UR  - https://doi.org/10.1109/iciba50161.2020.9277290
+KW  - 기반 필기 인식·분류
+AU  - Guo, Hongliang
+AU  - Ai, Likun
+AU  - Chen, Shuxin
+T2  - 2020 IEEE International Conference on Information Technology,Big Data and Artificial Intelligence (ICIBA)
+ER  -
+
+TY  - JOUR
+TI  - Deep Matching Network for Handwritten Chinese Character Recognition
+PY  - 2020
+DO  - 10.1016/j.patcog.2020.107471
+UR  - https://doi.org/10.1016/j.patcog.2020.107471
+KW  - 기반 필기 인식·분류
+AU  - Li, Zhiyuan
+AU  - Wu, Qi
+AU  - Xiao, Yi
+AU  - Jin, Min
+AU  - Lu, Huaxiang
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Deep template matching for offline handwritten Chinese character recognition
+PY  - 2020
+DO  - 10.1049/joe.2019.0895
+UR  - https://doi.org/10.1049/joe.2019.0895
+KW  - 기반 필기 인식·분류
+AU  - Li, Zhiyuan
+AU  - Xiao, Yi
+AU  - Wu, Qi
+AU  - Jin, Min
+AU  - Lu, Huaxiang
+T2  - The Journal of Engineering
+ER  -
+
+TY  - CONF
+TI  - Embedded Large–Scale Handwritten Chinese Character Recognition
+PY  - 2020
+DO  - 10.1109/icassp40776.2020.9053084
+UR  - https://doi.org/10.1109/icassp40776.2020.9053084
+KW  - 기반 필기 인식·분류
+AU  - Chherawala, Youssouf
+AU  - Dolfing, Hans J.G.A.
+AU  - Dixon, Ryan S.
+AU  - Bellegarda, Jerome R.
+T2  - ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+ER  -
+
+TY  - JOUR
+TI  - Image iterative method for handwritten Chinese character recognition
+PY  - 2020
+DO  - 10.1088/1742-6596/1684/1/012101
+UR  - https://doi.org/10.1088/1742-6596/1684/1/012101
+KW  - 기반 필기 인식·분류
+AU  - Yu, Wanbo
+AU  - Li, Yaosheng
+AU  - Peng, Hongwei
+AU  - Zhang, Li
+T2  - Journal of Physics: Conference Series
+ER  -
+
+TY  - CONF
+TI  - Offline Handwritten Chinese Character Recognition Based on Improved Googlenet
+PY  - 2020
+DO  - 10.1145/3430199.3430202
+UR  - https://doi.org/10.1145/3430199.3430202
+KW  - 기반 필기 인식·분류
+AU  - Min, Feng
+AU  - Zhu, Sicheng
+AU  - Wang, Yansong
+T2  - Proceedings of the 2020 3rd International Conference on Artificial Intelligence and Pattern Recognition
+ER  -
+
+TY  - CHAP
+TI  - Online Handwritten Chinese Character Recognition Simulation System Based on Web
+PY  - 2020
+DO  - 10.1007/978-981-15-2568-1_249
+UR  - https://doi.org/10.1007/978-981-15-2568-1_249
+KW  - 기반 필기 인식·분류
+AU  - Wang, Yanwen
+T2  - Advances in Intelligent Systems and Computing
+ER  -
+
+TY  - JOUR
+TI  - SmartHandwriting: Handwritten Chinese Character Recognition With Smartwatch
+PY  - 2020
+DO  - 10.1109/jiot.2019.2947448
+UR  - https://doi.org/10.1109/jiot.2019.2947448
+KW  - 기반 필기 인식·분류
+AU  - Zhang, Jian
+AU  - Bi, Hongliang
+AU  - Chen, Yanjiao
+AU  - Wang, Mingyu
+AU  - Han, Liming
+AU  - Cai, Ligan
+T2  - IEEE Internet of Things Journal
+ER  -
+
+TY  - CHAP
+TI  - Adaptively Transfer Category-Classifier for Handwritten Chinese Character Recognition
+PY  - 2019
+DO  - 10.1007/978-3-030-16148-4_9
+UR  - https://doi.org/10.1007/978-3-030-16148-4_9
+KW  - 기반 필기 인식·분류
+AU  - Zhu, Yongchun
+AU  - Zhuang, Fuzhen
+AU  - Yang, Jingyuan
+AU  - Yang, Xi
+AU  - He, Qing
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CHAP
+TI  - Deep Learning Based Handwritten Chinese Character and Text Recognition
+PY  - 2019
+DO  - 10.1007/978-3-030-06073-2_3
+UR  - https://doi.org/10.1007/978-3-030-06073-2_3
+KW  - 기반 필기 인식·분류
+AU  - Zhang, Xu-Yao
+AU  - Wu, Yi-Chao
+AU  - Yin, Fei
+AU  - Liu, Cheng-Lin
+T2  - Cognitive Computation Trends
+ER  -
+
+TY  - CONF
+TI  - Interpretable Distance Metric Learning for Handwritten Chinese Character Recognition
+PY  - 2019
+DO  - 10.1109/datacom.2019.00025
+UR  - https://doi.org/10.1109/datacom.2019.00025
+KW  - 기반 필기 인식·분류
+AU  - Dong, Boxiang
+AU  - Varde, Aparna S.
+AU  - Stevanovic, Danilo
+AU  - Wang, Jiayin
+AU  - Zhao, Liang
+T2  - 2019 IEEE 5th International Conference on Big Data Intelligence and Computing (DATACOM)
+ER  -
+
+TY  - CONF
+TI  - Multiple Comparative Attention Network for Offline Handwritten Chinese Character Recognition
+PY  - 2019
+DO  - 10.1109/icdar.2019.00101
+UR  - https://doi.org/10.1109/icdar.2019.00101
+KW  - 기반 필기 인식·분류
+AU  - Xu, Qingquan
+AU  - Bai, Xiang
+AU  - Liu, Wenyu
+T2  - 2019 International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - CONF
+TI  - Research on Offline Handwritten Chinese Character Recognition Based on Deep Learning
+PY  - 2019
+DO  - 10.1109/icist.2019.8836833
+UR  - https://doi.org/10.1109/icist.2019.8836833
+KW  - 기반 필기 인식·분류
+AU  - Hao, Qiuyun
+AU  - Wu, Xiaoming
+AU  - Zhang, Sen
+AU  - Zhang, Peng
+AU  - Ma, Xiaofeng
+AU  - Jiang, Jingsai
+T2  - 2019 9th International Conference on Information Science and Technology (ICIST)
+ER  -
+
+TY  - CONF
+TI  - Template-Instance Loss for Offline Handwritten Chinese Character Recognition
+PY  - 2019
+DO  - 10.1109/icdar.2019.00058
+UR  - https://doi.org/10.1109/icdar.2019.00058
+KW  - 기반 필기 인식·분류
+AU  - Xiao, Yao
+AU  - Meng, Dan
+AU  - Lu, Cewu
+AU  - Tang, Chi-Keung
+T2  - 2019 International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - CHAP
+TI  - Writing Style Adversarial Network for Handwritten Chinese Character Recognition
+PY  - 2019
+DO  - 10.1007/978-3-030-36808-1_8
+UR  - https://doi.org/10.1007/978-3-030-36808-1_8
+KW  - 기반 필기 인식·분류
+AU  - Liu, Huan
+AU  - Lyu, Shujing
+AU  - Zhan, Hongjian
+AU  - Lu, Yue
+T2  - Communications in Computer and Information Science
+ER  -
+
+TY  - CONF
+TI  - Accelerating and Compressing LSTM Based Model for Online Handwritten Chinese Character Recognition
+PY  - 2018
+DO  - 10.1109/icfhr-2018.2018.00028
+UR  - https://doi.org/10.1109/icfhr-2018.2018.00028
+KW  - 기반 필기 인식·분류
+AU  - Yang, Yafeng
+AU  - Liang, Kaihuan
+AU  - Xiao, Xuefeng
+AU  - Xie, Zecheng
+AU  - Jin, Lianwen
+AU  - Sun, Jun
+AU  - Zhou, Weiying
+T2  - 2018 16th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+ER  -
+
+TY  - JOUR
+TI  - Building efficient CNN architecture for offline handwritten Chinese character recognition
+PY  - 2018
+DO  - 10.1007/s10032-018-0311-4
+UR  - https://doi.org/10.1007/s10032-018-0311-4
+KW  - 기반 필기 인식·분류
+AU  - Li, Zhiyuan
+AU  - Teng, Nanjun
+AU  - Jin, Min
+AU  - Lu, Huaxiang
+T2  - International Journal on Document Analysis and Recognition (IJDAR)
+ER  -
+
+TY  - CONF
+TI  - DenseRAN for Offline Handwritten Chinese Character Recognition
+PY  - 2018
+DO  - 10.1109/icfhr-2018.2018.00027
+UR  - https://doi.org/10.1109/icfhr-2018.2018.00027
+KW  - 기반 필기 인식·분류
+AU  - Wang, Wenchao
+AU  - Zhang, Jianshu
+AU  - Du, Jun
+AU  - Wang, Zi-Rui
+AU  - Zhu, Yixing
+T2  - 2018 16th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+ER  -
+
+TY  - CHAP
+TI  - Handwritten Chinese Character Recognition Based on Domain-Specific Knowledge
+PY  - 2018
+DO  - 10.1007/978-3-030-00767-6_21
+UR  - https://doi.org/10.1007/978-3-030-00767-6_21
+KW  - 기반 필기 인식·분류
+AU  - Liu, Qian
+AU  - Wang, Danqing
+AU  - Lu, Hong
+AU  - Li, Chaopeng
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CHAP
+TI  - Offline Handwritten Chinese Character Recognition Based on New Training Methodology
+PY  - 2018
+DO  - 10.1007/978-981-10-8108-8_22
+UR  - https://doi.org/10.1007/978-981-10-8108-8_22
+KW  - 기반 필기 인식·분류
+AU  - Luo, Weike
+AU  - Zhai, Guangtao
+T2  - Communications in Computer and Information Science
+ER  -
+
+TY  - JOUR
+TI  - Building fast and compact convolutional neural networks for offline handwritten Chinese character recognition
+PY  - 2017
+DO  - 10.1016/j.patcog.2017.06.032
+UR  - https://doi.org/10.1016/j.patcog.2017.06.032
+KW  - 기반 필기 인식·분류
+AU  - Xiao, Xuefeng
+AU  - Jin, Lianwen
+AU  - Yang, Yafeng
+AU  - Yang, Weixin
+AU  - Sun, Jun
+AU  - Chang, Tianhai
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Deep Neural Networks for Handwritten Chinese Character Recognition
+PY  - 2017
+DO  - 10.1109/bracis.2017.24
+UR  - https://doi.org/10.1109/bracis.2017.24
+KW  - 기반 필기 인식·분류
+AU  - Maidana, Renan Guedes
+AU  - Monteiro dos Santos, Juarez
+AU  - Granada, Roger Leitzke
+AU  - Amory, Alexandre de Morais
+AU  - Barros, Rodrigo Coelho
+T2  - 2017 Brazilian Conference on Intelligent Systems (BRACIS)
+ER  -
+
+TY  - CONF
+TI  - Improving Offline Handwritten Chinese Character Recognition by Iterative Refinement
+PY  - 2017
+DO  - 10.1109/icdar.2017.11
+UR  - https://doi.org/10.1109/icdar.2017.11
+KW  - 기반 필기 인식·분류
+AU  - Yang, Xiao
+AU  - He, Dafang
+AU  - Zhou, Zihan
+AU  - Kifer, Daniel
+AU  - Giles, C. Lee
+T2  - 2017 14th IAPR International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - CHAP
+TI  - Online Handwritten Chinese Character Recognition: From a Bayesian Approach to Deep Learning
+PY  - 2017
+DO  - 10.1142/9789813143685_0004
+UR  - https://doi.org/10.1142/9789813143685_0004
+KW  - 기반 필기 인식·분류
+AU  - Jin, Lianwen
+AU  - Yang, Weixin
+AU  - Feng, Ziyong
+AU  - Xie, Zecheng
+T2  - Advances in Chinese Document and Text Processing
+ER  -
+
+TY  - CONF
+TI  - Similar Handwritten Chinese Character Recognition Based on CNN-SVM
+PY  - 2017
+DO  - 10.1145/3121360.3121376
+UR  - https://doi.org/10.1145/3121360.3121376
+KW  - 기반 필기 인식·분류
+AU  - Lu, Liu
+AU  - Pei-liang, Yang
+AU  - Wei-wei, Sun
+AU  - Jian-wei, Ma
+T2  - Proceedings of the 1st International Conference on Graphics and Signal Processing
+ER  -
+
+TY  - CONF
+TI  - Similar Handwritten Chinese Character Recognition Using Hierarchical CNN Model
+PY  - 2017
+DO  - 10.1109/icdar.2017.104
+UR  - https://doi.org/10.1109/icdar.2017.104
+KW  - 기반 필기 인식·분류
+AU  - Wang, Qingqing
+AU  - Lu, Yue
+T2  - 2017 14th IAPR International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - CONF
+TI  - A Handwritten Chinese Character Recognition Method Combining Sub-structure Recognition
+PY  - 2016
+DO  - 10.1109/icfhr.2016.0101
+UR  - https://doi.org/10.1109/icfhr.2016.0101
+KW  - 기반 필기 인식·분류
+AU  - Zhu, Yuanping
+AU  - An, Xingle
+AU  - Zhang, Kuang
+T2  - 2016 15th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+ER  -
+
+TY  - JOUR
+TI  - Approximative Bayes optimality linear discriminant analysis for Chinese handwriting character recognition
+PY  - 2016
+DO  - 10.1016/j.neucom.2016.05.017
+UR  - https://doi.org/10.1016/j.neucom.2016.05.017
+KW  - 기반 필기 인식·분류
+AU  - Yao, Chao
+AU  - Cheng, Gong
+T2  - Neurocomputing
+ER  -
+
+TY  - CONF
+TI  - Deep LSTM Networks for Online Chinese Handwriting Recognition
+PY  - 2016
+DO  - 10.1109/icfhr.2016.0059
+UR  - https://doi.org/10.1109/icfhr.2016.0059
+KW  - 기반 필기 인식·분류
+AU  - Sun, Li
+AU  - Su, Tonghua
+AU  - Liu, Ce
+AU  - Wang, Ruigang
+T2  - 2016 15th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+ER  -
+
+TY  - JOUR
+TI  - Discriminative quadratic feature learning for handwritten Chinese character recognition
+PY  - 2016
+DO  - 10.1016/j.patcog.2015.07.007
+UR  - https://doi.org/10.1016/j.patcog.2015.07.007
+KW  - 기반 필기 인식·분류
+AU  - Zhou, Ming-Ke
+AU  - Zhang, Xu-Yao
+AU  - Yin, Fei
+AU  - Liu, Cheng-Lin
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese Character Recognition by Joint Classification and Similarity Ranking
+PY  - 2016
+DO  - 10.1109/icfhr.2016.0099
+UR  - https://doi.org/10.1109/icfhr.2016.0099
+KW  - 기반 필기 인식·분류
+AU  - Cheng, Cheng
+AU  - Zhang, Xu-Yao
+AU  - Shao, Xiao-Hu
+AU  - Zhou, Xiang-Dong
+T2  - 2016 15th International Conference on Frontiers in Handwriting Recognition (ICFHR)
+ER  -
+
+TY  - CHAP
+TI  - Multi-stage Feature Extraction in Offline Handwritten Chinese Character Recognition
+PY  - 2016
+DO  - 10.1007/978-981-10-3005-5_39
+UR  - https://doi.org/10.1007/978-981-10-3005-5_39
+KW  - 기반 필기 인식·분류
+AU  - Wu, Xianglian
+AU  - Shu, Chang
+AU  - Zhou, Ning
+T2  - Communications in Computer and Information Science
+ER  -
+
+TY  - CONF
+TI  - Novel character segmentation method for overlapped Chinese handwriting recognition based on LSTM neural networks
+PY  - 2016
+DO  - 10.1109/icpr.2016.7899790
+UR  - https://doi.org/10.1109/icpr.2016.7899790
+KW  - 기반 필기 인식·분류
+AU  - Su, Tonghua
+AU  - Shukai Jia
+AU  - Wang, Qiufeng
+AU  - Li Sun
+AU  - Ruigang Wang
+T2  - 2016 23rd International Conference on Pattern Recognition (ICPR)
+ER  -
+
+TY  - CONF
+TI  - Offline Chinese Handwriting Character Recognition through Feature Extraction
+PY  - 2016
+DO  - 10.1109/cgiv.2016.83
+UR  - https://doi.org/10.1109/cgiv.2016.83
+KW  - 기반 필기 인식·분류
+AU  - Luo, Yuchen
+AU  - Xia, Rui
+AU  - Abdulghafour, M.
+T2  - 2016 13th International Conference on Computer Graphics, Imaging and Visualization (CGiV)
+ER  -
+
+TY  - CONF
+TI  - Offline handwritten Chinese character recognition based on DBN fusion model
+PY  - 2016
+DO  - 10.1109/icinfa.2016.7832111
+UR  - https://doi.org/10.1109/icinfa.2016.7832111
+KW  - 기반 필기 인식·분류
+AU  - Liu, Lu
+AU  - Sun, Weiwei
+AU  - Ding, Bo
+T2  - 2016 IEEE International Conference on Information and Automation (ICIA)
+ER  -
+
+TY  - CONF
+TI  - A Robust System for Online Handwritten Chinese/Japanese Character Recognition
+PY  - 2015
+DO  - 10.1142/9789814740104_0048
+UR  - https://doi.org/10.1142/9789814740104_0048
+KW  - 기반 필기 인식·분류
+AU  - Zhu, B.L.
+AU  - Nakagawa, Masaki
+T2  - Software Engineering and Information Technology
+ER  -
+
+TY  - JOUR
+TI  - Handwritten Chinese character recognition using fuzzy image alignment
+PY  - 2015
+DO  - 10.1007/s00500-015-1923-y
+UR  - https://doi.org/10.1007/s00500-015-1923-y
+KW  - 기반 필기 인식·분류
+AU  - Li, Fangyi
+AU  - Shen, Qiang
+AU  - Li, Ying
+AU  - Parthaláin, Neil Mac
+T2  - Soft Computing
+ER  -
+
+TY  - CONF
+TI  - Multi-Column Deep Neural Networks for offline handwritten Chinese character classification
+PY  - 2015
+DO  - 10.1109/ijcnn.2015.7280516
+UR  - https://doi.org/10.1109/ijcnn.2015.7280516
+KW  - 기반 필기 인식·분류
+AU  - Ciresan, Dan
+AU  - Meier, Ueli
+T2  - 2015 International Joint Conference on Neural Networks (IJCNN)
+ER  -
+
+TY  - CONF
+TI  - Recognition confidence analysis of handwritten Chinese character with CNN
+PY  - 2015
+DO  - 10.1109/icdar.2015.7333726
+UR  - https://doi.org/10.1109/icdar.2015.7333726
+KW  - 기반 필기 인식·분류
+AU  - He, Meijun
+AU  - Zhang, Shuye
+AU  - Mao, Huiyun
+AU  - Jin, Lianwen
+T2  - 2015 13th International Conference on Document Analysis and Recognition (ICDAR)
+ER  -
+
+TY  - JOUR
+TI  - A character image restoration method for unconstrained handwritten Chinese character recognition
+PY  - 2014
+DO  - 10.1007/s10032-014-0232-9
+UR  - https://doi.org/10.1007/s10032-014-0232-9
+KW  - 기반 필기 인식·분류
+AU  - Shao, Yunxue
+AU  - Wang, Chunheng
+AU  - Xiao, Baihua
+T2  - International Journal on Document Analysis and Recognition (IJDAR)
+ER  -
+
+TY  - CONF
+TI  - A fuzzy image congealing-based handwritten Chinese character recognition and classification system
+PY  - 2014
+DO  - 10.1109/ukci.2014.6930166
+UR  - https://doi.org/10.1109/ukci.2014.6930166
+KW  - 기반 필기 인식·분류
+AU  - Li, Fangyi
+AU  - Shen, Qiang
+AU  - Li, Ying
+AU  - Parthalain, Neil Mac
+T2  - 2014 14th UK Workshop on Computational Intelligence (UKCI)
+ER  -
+
+TY  - CONF
+TI  - An MQDF-CNN Hybrid Model for Offline Handwritten Chinese Character Recognition
+PY  - 2014
+DO  - 10.1109/icfhr.2014.49
+UR  - https://doi.org/10.1109/icfhr.2014.49
+KW  - 기반 필기 인식·분류
+AU  - Wang, Yanwei
+AU  - Li, Xin
+AU  - Liu, Changsong
+AU  - Ding, Xiaoqing
+AU  - Chen, Youxin
+T2  - 2014 14th International Conference on Frontiers in Handwriting Recognition
+ER  -
+
+TY  - JOUR
+TI  - Handwritten Chinese Character Recognition Based on Self-generation
+PY  - 2014
+DO  - 10.3724/sp.j.1004.2013.00450
+UR  - https://doi.org/10.3724/sp.j.1004.2013.00450
+KW  - 기반 필기 인식·분류
+AU  - SHAO, Yun-Xue
+AU  - WANG, Chun-Heng
+AU  - XIAO, Bai-Hua
+AU  - ZHANG, Lin-Bo
+T2  - Acta Automatica Sinica
+ER  -
+
+TY  - CONF
+TI  - Improving Handwritten Chinese Character Recognition with Discriminative Quadratic Feature Extraction
+PY  - 2014
+DO  - 10.1109/icpr.2014.51
+UR  - https://doi.org/10.1109/icpr.2014.51
+KW  - 기반 필기 인식·분류
+AU  - Zhou, Ming-Ke
+AU  - Zhang, Xu-Yao
+AU  - Yin, Fei
+AU  - Liu, Cheng-Lin
+T2  - 2014 22nd International Conference on Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Offline handwritten Chinese character recognition using genetic algorithm and rough set
+PY  - 2014
+DO  - 10.1109/itaic.2014.7065008
+UR  - https://doi.org/10.1109/itaic.2014.7065008
+KW  - 기반 필기 인식·분류
+AU  - Jipeng, Tian
+AU  - Weiguang, Liu
+AU  - Hailong, Wang
+T2  - 2014 IEEE 7th Joint International Information Technology and Artificial Intelligence Conference
+ER  -
+
+TY  - CONF
+TI  - An Empirical Comparative Study of Online Handwriting Chinese Character Recognition: Simplified vs. Traditional
+PY  - 2013
+DO  - 10.1109/icdar.2013.176
+UR  - https://doi.org/10.1109/icdar.2013.176
+KW  - 기반 필기 인식·분류
+AU  - Gao, Yan
+AU  - Jin, Lianwen
+AU  - Yang, Weixin
+T2  - 2013 12th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - GEN
+TI  - Chinese Handwriting Recognition: An Algorithmic Perspective
+PY  - 2013
+DO  - 10.1007/978-3-642-31812-2
+UR  - https://doi.org/10.1007/978-3-642-31812-2
+KW  - 기반 필기 인식·분류
+AU  - Su, Tonghua
+T2  - SpringerBriefs in Electrical and Computer Engineering
+ER  -
+
+TY  - CONF
+TI  - Exploring MPE/MWE Training for Chinese Handwriting Recognition
+PY  - 2013
+DO  - 10.1109/icdar.2013.258
+UR  - https://doi.org/10.1109/icdar.2013.258
+KW  - 기반 필기 인식·분류
+AU  - Su, Tonghua
+AU  - Ma, Peijun
+AU  - Wei, Tong
+AU  - Liu, Shu
+AU  - Deng, Shengchun
+T2  - 2013 12th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - CONF
+TI  - Style Consistent Perturbation for Handwritten Chinese Character Recognition
+PY  - 2013
+DO  - 10.1109/icdar.2013.210
+UR  - https://doi.org/10.1109/icdar.2013.210
+KW  - 기반 필기 인식·분류
+AU  - Yin, Fei
+AU  - Zhou, Ming-Ke
+AU  - Wang, Qiu-Feng
+AU  - Liu, Cheng-Lin
+T2  - 2013 12th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - JOUR
+TI  - Different Edge Detection Algorithms Comparison and Analysis on Handwritten Chinese Character Recognition
+PY  - 2012
+DO  - 10.5120/7281-0391
+UR  - https://doi.org/10.5120/7281-0391
+KW  - 기반 필기 인식·분류
+AU  - HemanthaKumar, G.
+AU  - Jipeng, Tian
+T2  - International Journal of Computer Applications
+ER  -
+
+TY  - JOUR
+TI  - Fast self-generation voting for handwritten Chinese character recognition
+PY  - 2012
+DO  - 10.1007/s10032-012-0194-8
+UR  - https://doi.org/10.1007/s10032-012-0194-8
+KW  - 기반 필기 인식·분류
+AU  - Shao, Yunxue
+AU  - Wang, Chunheng
+AU  - Xiao, Baihua
+T2  - International Journal on Document Analysis and Recognition (IJDAR)
+ER  -
+
+TY  - CHAP
+TI  - Online Handwritten Chinese/Japanese Character Recognition
+PY  - 2012
+DO  - 10.5772/51474
+UR  - https://doi.org/10.5772/51474
+KW  - 기반 필기 인식·분류
+AU  - Zhu, Bilan
+AU  - Nakagaw, Masaki
+T2  - Advances in Character Recognition
+ER  -
+
+TY  - CONF
+TI  - Post processing for offline Chinese handwritten character string recognition
+PY  - 2012
+DO  - 10.1117/12.905985
+UR  - https://doi.org/10.1117/12.905985
+KW  - 기반 필기 인식·분류
+AU  - Wang, YanWei
+AU  - Ding, XiaoQing
+AU  - Liu, ChangSong
+T2  - SPIE Proceedings
+ER  -
+
+TY  - CONF
+TI  - MQDF Discriminative Learning Based Offline Handwritten Chinese Character Recognition
+PY  - 2011
+DO  - 10.1109/icdar.2011.222
+UR  - https://doi.org/10.1109/icdar.2011.222
+KW  - 기반 필기 인식·분류
+AU  - Wang, Yanwei
+AU  - Ding, Xiaoqing
+AU  - Liu, Changsong
+T2  - 2011 International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - JOUR
+TI  - Recognition Research of Offline-handwritten Chinese Character Based on Biomimetic Pattern
+PY  - 2011
+DO  - 10.1016/j.proeng.2011.08.949
+UR  - https://doi.org/10.1016/j.proeng.2011.08.949
+KW  - 기반 필기 인식·분류
+AU  - Xiaobing, Xu
+AU  - Xiaoxu, Wu
+AU  - Jianping, Wang
+AU  - Chenghui, Zhu
+AU  - Yuping, Qiao
+T2  - Procedia Engineering
+ER  -
+
+TY  - JOUR
+TI  - Segmentation and Recognition Algorithm for Chinese Handwritten Address Character String
+PY  - 2011
+DO  - 10.3724/sp.j.1146.2007.00961
+UR  - https://doi.org/10.3724/sp.j.1146.2007.00961
+KW  - 기반 필기 인식·분류
+AU  - Fu, Qiang
+AU  - Ding, Xiao-qing
+AU  - Jiang, Yan
+T2  - Journal of Electronics &amp; Information Technology
+ER  -
+
+TY  - CONF
+TI  - An Improved Method for Similar Handwritten Chinese Character Recognition
+PY  - 2010
+DO  - 10.1109/iitsi.2010.70
+UR  - https://doi.org/10.1109/iitsi.2010.70
+KW  - 기반 필기 인식·분류
+AU  - Yang, Fang
+AU  - Tian, Xue-Dong
+AU  - Zhang, Xin
+AU  - Jia, Xin-Biao
+T2  - 2010 Third International Symposium on Intelligent Information Technology and Security Informatics
+ER  -
+
+TY  - CONF
+TI  - Chinese Handwriting Recognition Contest 2010
+PY  - 2010
+DO  - 10.1109/ccpr.2010.5659229
+UR  - https://doi.org/10.1109/ccpr.2010.5659229
+KW  - 기반 필기 인식·분류
+AU  - Liu, Cheng-Lin
+AU  - Yin, Fei
+AU  - Wang, Da-Han
+AU  - Wang, Qiu-Feng
+T2  - 2010 Chinese Conference on Pattern Recognition (CCPR)
+ER  -
+
+TY  - JOUR
+TI  - New HHT-based handwritten Chinese character recognition method
+PY  - 2010
+DO  - 10.3724/sp.j.1087.2009.03363
+UR  - https://doi.org/10.3724/sp.j.1087.2009.03363
+KW  - 기반 필기 인식·분류
+AU  - SONG, Wan-gan
+AU  - YANG, Yang
+AU  - LI, Xin
+T2  - Journal of Computer Applications
+ER  -
+
+TY  - CONF
+TI  - Semantic-Based Handwritten Chinese Character Recognition Model
+PY  - 2010
+DO  - 10.1109/iccms.2010.62
+UR  - https://doi.org/10.1109/iccms.2010.62
+KW  - 기반 필기 인식·분류
+AU  - Zhongyuan, Liu
+AU  - Yu, Bai
+AU  - Qingxin, Xu
+T2  - 2010 Second International Conference on Computer Modeling and Simulation
+ER  -
+
+TY  - CONF
+TI  - A Novel Approach for Rotation Free Online Handwritten Chinese Character Recognition
+PY  - 2009
+DO  - 10.1109/icdar.2009.114
+UR  - https://doi.org/10.1109/icdar.2009.114
+KW  - 기반 필기 인식·분류
+AU  - Huang, Shengming
+AU  - Jin, Lianwen
+AU  - Lv, Jin
+T2  - 2009 10th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - CONF
+TI  - Character-SIFT: A Novel Feature for Offline Handwritten Chinese Character Recognition
+PY  - 2009
+DO  - 10.1109/icdar.2009.27
+UR  - https://doi.org/10.1109/icdar.2009.27
+KW  - 기반 필기 인식·분류
+AU  - Zhang, Zhiyi
+AU  - Jin, Lianwen
+AU  - Ding, Kai
+AU  - Gao, Xue
+T2  - 2009 10th International Conference on Document Analysis and Recognition
+ER  -
+
+TY  - JOUR
+TI  - Handwritten Chinese character recognition based on double elastic mesh
+PY  - 2009
+DO  - 10.3724/sp.j.1087.2009.00395
+UR  - https://doi.org/10.3724/sp.j.1087.2009.00395
+KW  - 기반 필기 인식·분류
+AU  - CHEN, Zhang-hui
+AU  - HUANG, Xiao-hui
+AU  - CHEN, Peng-fei
+AU  - LI, Wen-long
+AU  - ZHU, Si-yao
+T2  - Journal of Computer Applications
+ER  -
+
+TY  - CONF
+TI  - LDA-Based Compound Distance for Handwritten Chinese Character Recognition
+PY  - 2007
+DO  - 10.1109/icdar.2007.4377046
+UR  - https://doi.org/10.1109/icdar.2007.4377046
+KW  - 기반 필기 인식·분류
+AU  - Gao, T.-F
+AU  - Gao, T.-F
+AU  - Liu, C.-L.
+AU  - Liu, C.-L.
+T2  - Ninth International Conference on Document Analysis and Recognition (ICDAR 2007) Vol 2
+ER  -
+
+TY  - JOUR
+TI  - Remarks on different reviews of Chinese character recognition
+PY  - 2007
+DO  - 10.1007/s11704-007-0011-6
+UR  - https://doi.org/10.1007/s11704-007-0011-6
+KW  - 기반 필기 인식·분류
+AU  - Tang, Yuanyan
+T2  - Frontiers of Computer Science in China
+ER  -
+
+TY  - CHAP
+TI  - A Novel Multistage Classification Strategy for Handwriting Chinese Character Recognition Using Local Linear Discriminant Analysis
+PY  - 2006
+DO  - 10.1007/11893257_4
+UR  - https://doi.org/10.1007/11893257_4
+KW  - 기반 필기 인식·분류
+AU  - Xu, Lei
+AU  - Xiao, Baihua
+AU  - Wang, Chunheng
+AU  - Dai, Ruwei
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Combining Krawtchouk Moments and HMMs for Offline Handwritten Chinese Character Recognition
+PY  - 2006
+DO  - 10.1109/is.2006.348498
+UR  - https://doi.org/10.1109/is.2006.348498
+KW  - 기반 필기 인식·분류
+AU  - Wang, Xianmei
+AU  - Xie, Bin
+AU  - Yang, Yang
+T2  - 2006 3rd International IEEE Conference Intelligent Systems
+ER  -
+
+TY  - CONF
+TI  - Online Chinese Character Recognition Based on Force Vector
+PY  - 2006
+DO  - 10.1109/wcica.2006.1713866
+UR  - https://doi.org/10.1109/wcica.2006.1713866
+KW  - 기반 필기 인식·분류
+AU  - Mingxu Wei
+AU  - Ming Meng
+AU  - Zhongcheng Wu
+AU  - Yunjian Ge
+AU  - Fei Shen
+T2  - 2006 6th World Congress on Intelligent Control and Automation
+ER  -
+
+TY  - CONF
+TI  - Markov random fields for handwritten Chinese character recognition
+PY  - 2005
+DO  - 10.1109/icdar.2005.158
+UR  - https://doi.org/10.1109/icdar.2005.158
+KW  - 기반 필기 인식·분류
+AU  - Jia Zeng
+AU  - Zhi-Qiang Liu
+T2  - Eighth International Conference on Document Analysis and Recognition (ICDAR'05)
+ER  -
+
+TY  - JOUR
+TI  - Handwritten Chinese Address Recognition Based on Enhanced Key Character Extraction and Holistic Word Matching
+PY  - 2004
+DO  - 10.1142/s0219427904001097
+UR  - https://doi.org/10.1142/s0219427904001097
+KW  - 기반 필기 인식·분류
+AU  - WANG, CHUNHENG
+AU  - HOTTA, YOSHINOBU
+AU  - SUWA, MISAKO
+AU  - NAOI, SATOSHI
+T2  - International Journal of Computer Processing of Languages
+ER  -
+
+TY  - JOUR
+TI  - Parallel compact integration in handwritten Chinese character recognition
+PY  - 2004
+DO  - 10.1360/02yf0068
+UR  - https://doi.org/10.1360/02yf0068
+KW  - 기반 필기 인식·분류
+AU  - WANG, Chunheng
+T2  - Science in China Series F
+ER  -
+
+TY  - JOUR
+TI  - Statistical character structure modeling and its application to handwritten chinese character recognition
+PY  - 2003
+DO  - 10.1109/tpami.2003.1240117
+UR  - https://doi.org/10.1109/tpami.2003.1240117
+KW  - 기반 필기 인식·분류
+AU  - In-Jung Kim
+AU  - Jin-Hyung Kim
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+ER  -
+
+TY  - JOUR
+TI  - METASYNTHETIC APPROACH FOR HANDWRITTEN CHINESE CHARACTER RECOGNITION
+PY  - 2002
+DO  - 10.1142/s0219622002000488
+UR  - https://doi.org/10.1142/s0219622002000488
+KW  - 기반 필기 인식·분류
+AU  - XIAO, BAIHUA
+AU  - WANG, CHUNHENG
+AU  - DAI, RUWEI
+T2  - International Journal of Information Technology &amp; Decision Making
+ER  -
+
+TY  - CHAP
+TI  - A New Multi-classifier Combination Scheme and Its Application in Handwriting Chinese Character Recognition
+PY  - 2000
+DO  - 10.1007/3-540-40063-x_61
+UR  - https://doi.org/10.1007/3-540-40063-x_61
+KW  - 기반 필기 인식·분류
+AU  - Wang, Minqing
+AU  - Jin, Lianwen
+AU  - Li, Kun
+AU  - Yin, Junxun
+AU  - Huang, Jiancheng
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CHAP
+TI  - A Novel Algorithm for Handwritten Chinese Character Recognition
+PY  - 2000
+DO  - 10.1007/3-540-40063-x_50
+UR  - https://doi.org/10.1007/3-540-40063-x_50
+KW  - 기반 필기 인식·분류
+AU  - Qi, Feng
+AU  - Deng, Minghua
+AU  - Qian, Minping
+AU  - Zhu, Xueqing
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - A new linguistic decoding method for online handwritten Chinese character recognition
+PY  - 2000
+DO  - 10.1007/bf02948842
+UR  - https://doi.org/10.1007/bf02948842
+KW  - 기반 필기 인식·분류
+AU  - Xu, Zhiming
+AU  - Wang, Xiaolong
+T2  - Journal of Computer Science and Technology
+ER  -
+
+TY  - CONF
+TI  - Handwritten Chinese character recognition through a video camera
+PY  - 2000
+DO  - 10.1109/icip.2000.899803
+UR  - https://doi.org/10.1109/icip.2000.899803
+KW  - 기반 필기 인식·분류
+AU  - Xiaoou Tang
+AU  - Cheung Yung Chan
+AU  - Jianzhuang Liu
+T2  - Proceedings 2000 International Conference on Image Processing (Cat. No.00CH37101)
+ER  -
+
+TY  - CHAP
+TI  - Offline Handwritten Chinese Character Recognition Using Optimal Sampling Features
+PY  - 2000
+DO  - 10.1007/3-540-40063-x_60
+UR  - https://doi.org/10.1007/3-540-40063-x_60
+KW  - 기반 필기 인식·분류
+AU  - Zhang, Rui
+AU  - Xiaoqing, D I N G
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - CONF
+TI  - Online handwritten Chinese character recognition system
+PY  - 1999
+DO  - 10.1117/12.373505
+UR  - https://doi.org/10.1117/12.373505
+KW  - 기반 필기 인식·분류
+AU  - Fan, Fang
+AU  - Lin, Zhen Yong
+T2  - SPIE Proceedings
+ER  -
+
+TY  - CHAP
+TI  - SEGMENTATION AND RECOGNITION OF CONTINUOUS HANDWRITING CHINESE TEXT
+PY  - 1999
+DO  - 10.1142/9789812797643_0014
+UR  - https://doi.org/10.1142/9789812797643_0014
+KW  - 기반 필기 인식·분류
+AU  - HONG, CHEN
+AU  - LOUDON, GARETH
+AU  - WU, YIMIN
+AU  - ZITSERMAN, RUSLANA
+T2  - Series in Machine Perception and Artificial Intelligence
+ER  -
+
+TY  - JOUR
+TI  - An integration approach to handwritten Chinese character recognition system
+PY  - 1998
+DO  - 10.1007/bf02916879
+UR  - https://doi.org/10.1007/bf02916879
+KW  - 기반 필기 인식·분류
+AU  - Hao, Hongwei
+AU  - Dai, Ruwei
+T2  - Science in China Series E: Technological Sciences
+ER  -
+
+TY  - JOUR
+TI  - A Handwritten Chinese Character Recognition by Adaptive Mahalanobis Distance
+PY  - 1997
+DO  - 10.1541/ieejeiss1987.117.5_569
+UR  - https://doi.org/10.1541/ieejeiss1987.117.5_569
+KW  - 기반 필기 인식·분류
+AU  - OOHORI, Takahumi
+AU  - YAMAMOTO, Takahiro
+AU  - HORI, Masaki
+AU  - WATANABE, Kazuhisa
+T2  - IEEJ Transactions on Electronics, Information and Systems
+ER  -
+
+TY  - JOUR
+TI  - Handwritten Chinese character recognition by metasynthetic approach
+PY  - 1997
+DO  - 10.1016/s0031-3203(96)00152-5
+UR  - https://doi.org/10.1016/s0031-3203%2896%2900152-5
+KW  - 기반 필기 인식·분류
+AU  - Hao, Hong-Wei
+AU  - Xiao, Xu-Hong
+AU  - Dai, Ru-Wei
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Fuzzy ring data for invariant handwritten Chinese character recognition
+PY  - 1996
+DO  - 10.1109/icpr.1996.546801
+UR  - https://doi.org/10.1109/icpr.1996.546801
+KW  - 기반 필기 인식·분류
+AU  - Din-Chang Tseng
+AU  - Hung-Pin Chiu
+T2  - Proceedings of 13th International Conference on Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Invariant handwritten Chinese character recognition using fuzzy ring data
+PY  - 1996
+DO  - 10.1016/0262-8856(96)84489-1
+UR  - https://doi.org/10.1016/0262-8856%2896%2984489-1
+KW  - 기반 필기 인식·분류
+AU  - Tseng, Din-Chang
+AU  - Chin, Hung-Pin
+AU  - Cheng, Jen-Chieh
+T2  - Image and Vision Computing
+ER  -
+
+TY  - JOUR
+TI  - Bipartite weighted matching for on-line handwritten Chinese character recognition
+PY  - 1995
+DO  - 10.1016/0031-3203(94)00090-9
+UR  - https://doi.org/10.1016/0031-3203%2894%2900090-9
+KW  - 기반 필기 인식·분류
+AU  - Hsieh, Ai-Jia
+AU  - Fan, Kuo-Chin
+AU  - Fan, Tzu-I
+T2  - Pattern Recognition
+ER  -
+
+TY  - CONF
+TI  - Consistent relaxation matching for handwritten Chinese character recognition
+PY  - 1995
+DO  - 10.1049/cp:19950627
+UR  - https://doi.org/10.1049/cp:19950627
+KW  - 기반 필기 인식·분류
+AU  - Jin, L.-W.
+T2  - Fifth International Conference on Image Processing and its Applications
+ER  -
+
+TY  - JOUR
+TI  - Handwritten Chinese character recognition by rule-embedded Neocognitron
+PY  - 1994
+DO  - 10.1007/bf01414810
+UR  - https://doi.org/10.1007/bf01414810
+KW  - 기반 필기 인식·분류
+AU  - Yeung, Daniel S.
+AU  - Fong, H. S.
+T2  - Neural Computing &amp; Applications
+ER  -
+
+TY  - CONF
+TI  - Word class discovery for postprocessing Chinese handwriting recognition
+PY  - 1994
+DO  - 10.3115/991250.991350
+UR  - https://doi.org/10.3115/991250.991350
+KW  - 기반 필기 인식·분류
+AU  - Chang, Chao-Huang
+T2  - Proceedings of the 15th conference on Computational linguistics  -
+ER  -
+
+TY  - CHAP
+TI  - OPTICAL HANDWRITTEN CHINESE CHARACTER RECOGNITION
+PY  - 1993
+DO  - 10.1142/9789814343138_0021
+UR  - https://doi.org/10.1142/9789814343138_0021
+KW  - 기반 필기 인식·분류
+AU  - HUANG, JUN S.
+T2  - Handbook of Pattern Recognition and Computer Vision
+ER  -
+
+TY  - CHAP
+TI  - MACHINE-PRINTED CHINESE CHARACTER RECOGNITION BASED ON LINEAR REGRESSION
+PY  - 1991
+DO  - 10.1142/9789814503549_0008
+UR  - https://doi.org/10.1142/9789814503549_0008
+KW  - 기반 필기 인식·분류
+AU  - HUANG, JUN S.
+AU  - HUANG, PEI-MING
+T2  - Character and Handwriting Recognition
+ER  -
+
+TY  - JOUR
+TI  - A transformation invariant matching algorithm for handwritten chinese character recognition
+PY  - 1990
+DO  - 10.1016/0031-3203(90)90114-z
+UR  - https://doi.org/10.1016/0031-3203%2890%2990114-z
+KW  - 기반 필기 인식·분류
+AU  - Liao, Chia-Wei
+AU  - Huang, Jun S
+T2  - Pattern Recognition
+ER  -
+
+TY  - JOUR
+TI  - Handprinted Chinese character recognition via neural networks
+PY  - 1988
+DO  - 10.1016/0167-8655(88)90040-2
+UR  - https://doi.org/10.1016/0167-8655%2888%2990040-2
+KW  - 기반 필기 인식·분류
+AU  - Yong, Yao
+T2  - Pattern Recognition Letters
+ER  -
+
+TY  - JOUR
+TI  - An On-Line Chinese Character Recognition System
+PY  - 1981
+DO  - 10.1147/rd.252.0187
+UR  - https://doi.org/10.1147/rd.252.0187
+KW  - 기반 필기 인식·분류
+AU  - Yhap, E. F.
+AU  - Greanias, E. C.
+T2  - IBM Journal of Research and Development
+ER  -
+
+TY  - CONF
+TI  - Cross-Class Threshold Calibration for Out-of-Distribution Detection with Deep Visual Features
+PY  - 2026
+DO  - 10.1109/ismsit70758.2026.11807175
+UR  - https://doi.org/10.1109/ismsit70758.2026.11807175
+KW  - 판단 보류·분포 외 탐지
+AU  - Mirrashid, Mohammad Mahdi
+T2  - 2026 10th International Symposium on Multidisciplinary Studies and Innovative Technologies (ISMSIT)
+ER  -
+
+TY  - CONF
+TI  - Few-shot out-of-distribution detection via local contextual adaptation and prompt semantic calibration
+PY  - 2026
+DO  - 10.1117/12.3118144
+UR  - https://doi.org/10.1117/12.3118144
+KW  - 판단 보류·분포 외 탐지
+AU  - Feng, Huimin
+AU  - Yu, Shijie
+AU  - Wang, Da-Han
+T2  - International Conference on AI and Engineering (AI+E 2026)
+ER  -
+
+TY  - JOUR
+TI  - GAFD-CC: Global-aware feature decoupling with confidence calibration for out-of-distribution detection
+PY  - 2026
+DO  - 10.1016/j.neunet.2026.108728
+UR  - https://doi.org/10.1016/j.neunet.2026.108728
+KW  - 판단 보류·분포 외 탐지
+AU  - Zou, Kun
+AU  - Xu, Yongheng
+AU  - Yu, Jianxing
+AU  - Pan, Yan
+AU  - Yin, Jian
+AU  - Lai, Hanjiang
+T2  - Neural Networks
+ER  -
+
+TY  - JOUR
+TI  - Protodetect: Prototype Compactness and Inference Calibration for Few-Shot Out-of-Distribution Detection
+PY  - 2026
+DO  - 10.3390/sym18101647
+UR  - https://doi.org/10.3390/sym18101647
+KW  - 판단 보류·분포 외 탐지
+AU  - Huang, Zexia
+AU  - Jiang, Haoyu
+AU  - Hu, Jinsong
+AU  - Gu, Xu
+AU  - Chen, Xiaoliang
+T2  - Symmetry
+ER  -
+
+TY  - JOUR
+TI  - Selective classification under imbalance in multiclass settings: A novel metric for bias-aware risk–coverage evaluation
+PY  - 2026
+DO  - 10.1016/j.jbi.2026.105084
+UR  - https://doi.org/10.1016/j.jbi.2026.105084
+KW  - 판단 보류·분포 외 탐지
+AU  - Sağlam, Fatih
+AU  - Özgen, Ünsal
+AU  - Uygun, Alper
+AU  - Dinçer, Oğuz Salih
+AU  - Albayrak, Canan
+T2  - Journal of Biomedical Informatics
+ER  -
+
+TY  - CHAP
+TI  - Calibration Misalignment as a Post-Hoc Approach for Out-of-Distribution Detection in Deep Neural Networks
+PY  - 2025
+DO  - 10.1007/978-981-97-8702-9_32
+UR  - https://doi.org/10.1007/978-981-97-8702-9_32
+KW  - 판단 보류·분포 외 탐지
+AU  - Cuevas, Felip Guimerà
+AU  - Schmid, Helmut
+T2  - Lecture Notes in Computer Science
+ER  -
+
+TY  - JOUR
+TI  - Recognizing unknowns: a survey on visual open-set recognition
+PY  - 2025
+DO  - 10.1007/s10489-025-06956-7
+UR  - https://doi.org/10.1007/s10489-025-06956-7
+KW  - 판단 보류·분포 외 탐지
+AU  - Li, Xiwen
+AU  - Quan, Wei
+AU  - Huang, Jia
+AU  - Hong, Peiyuan
+T2  - Applied Intelligence
+ER  -
+
+TY  - JOUR
+TI  - Generalized Out-of-Distribution Detection: A Survey
+PY  - 2024
+DO  - 10.1007/s11263-024-02117-4
+UR  - https://doi.org/10.1007/s11263-024-02117-4
+KW  - 판단 보류·분포 외 탐지
+AU  - Yang, Jingkang
+AU  - Zhou, Kaiyang
+AU  - Li, Yixuan
+AU  - Liu, Ziwei
+T2  - International Journal of Computer Vision
+ER  -
+
+TY  - JOUR
+TI  - LogitAC: Logit Amplitude Constraints for Confidence Calibration and Out-of-Distribution Detection
+PY  - 2024
+DO  - 10.1109/tetci.2024.3440196
+UR  - https://doi.org/10.1109/tetci.2024.3440196
+KW  - 판단 보류·분포 외 탐지
+AU  - Cao, Zongjing
+AU  - Li, Yan
+AU  - Shin, Byeong-Seok
+T2  - IEEE Transactions on Emerging Topics in Computational Intelligence
+ER  -
+
+TY  - CONF
+TI  - OpenOOD: Benchmarking Generalized Out-Of-Distribution Detection
+PY  - 2022
+DO  - 10.52202/068431-2362
+UR  - https://doi.org/10.52202/068431-2362
+KW  - 판단 보류·분포 외 탐지
+AU  - Yang, Jingkang
+AU  - Wang, Pengyun
+AU  - Zou, Dejian
+AU  - Zhou, Zitang
+AU  - Ding, Kunyuan
+AU  - Peng, Wenxuan
+AU  - Wang, Haoqi
+AU  - Chen, Guangyao
+AU  - Li, Bo
+AU  - Sun, Yiyou
+AU  - Du, Xuefeng
+AU  - Zhou, Kaiyang
+AU  - Zhang, Wayne
+AU  - Hendrycks, Dan
+AU  - Li, Yixuan
+AU  - Liu, Ziwei
+T2  - Advances in Neural Information Processing Systems 35
+ER  -
+
+TY  - CONF
+TI  - A Survey on Open Set Recognition
+PY  - 2021
+DO  - 10.1109/aike52691.2021.00013
+UR  - https://doi.org/10.1109/aike52691.2021.00013
+KW  - 판단 보류·분포 외 탐지
+AU  - Mahdavi, Atefeh
+AU  - Carvalho, Marco
+T2  - 2021 IEEE Fourth International Conference on Artificial Intelligence and Knowledge Engineering (AIKE)
+ER  -
+
+TY  - JOUR
+TI  - Recent Advances in Open Set Recognition: A Survey
+PY  - 2021
+DO  - 10.1109/tpami.2020.2981604
+UR  - https://doi.org/10.1109/tpami.2020.2981604
+KW  - 판단 보류·분포 외 탐지
+AU  - Geng, Chuanxing
+AU  - Huang, Sheng-Jun
+AU  - Chen, Songcan
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+ER  -
