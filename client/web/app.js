@@ -20,6 +20,7 @@ const nav = [
   ["saved", "bookmark", "북마크"],
   ["review", "history", "복습 노트"],
   ["history", "clock-3", "학습 기록"],
+  ["profile", "graduation-cap", "내 프로필"],
   ["settings", "settings", "설정"],
 ];
 const key = "hanja-studio-v1";
@@ -37,7 +38,7 @@ function save() {
 const dateKey = () => new Date().toLocaleDateString("sv-SE");
 const all = () => [...cards, ...db.extra];
 const find = (id) => all().find((c) => c.id === id);
-const hanja = () => all().filter((c) => c.category === "한자");
+const hanja = () => gradePool(all(), db.grade, db.cumulative);
 const gloss = (c) =>
   c.category === "한자"
     ? c.meaning + " " + c.reading
@@ -50,8 +51,8 @@ const mix = (arr) => {
   }
   return a;
 };
-let page = "home",
-  featured = cards[0],
+let page = db.grade ? "home" : "profile",
+  featured = hanja().find((c) => c.grade === db.grade) || hanja()[0],
   filter = "전체",
   query = "",
   deck = [],
@@ -72,9 +73,9 @@ function mark(c) {
 function side() {
   const count = db.log.filter((x) => x.day === dateKey()).length;
   $("aside").innerHTML =
-    `<div class="brand"><b>漢</b> Hanja Studio</div><nav>` +
+    `<div class="brand"><b>漢</b> Hanja Studio</div><button class="profile-entry ${page === "profile" ? "active" : ""}" data-act="profile" title="내 프로필 · 과정 변경"><b class="avatar">${esc([...(db.nickname || "학")][0])}</b><span><strong>${esc(db.nickname || "내 프로필")}</strong><small>${esc(db.grade || "과정 선택")}</small></span>${icon("chevron-right")}</button><nav>` +
     nav
-      .slice(0, -1)
+      .slice(0, -2)
       .map(
         ([id, i, t], j) =>
           (j === 1
@@ -99,12 +100,13 @@ function render() {
   side();
   main.innerHTML = `<header><h1>${page === "home" ? "학습 홈" : modeInfo()[2]}</h1><span>${icon("calendar-days")}${new Date().toLocaleDateString("ko-KR", { dateStyle: "full" })}</span></header><section></section>`;
   const body = $("section");
-  if (page === "home") {
+  if (page === "profile") profile(body);
+  else if (page === "home") {
     art ??= panorama();
-    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "써 보기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
-  <h2>바로 학습</h2><div class="modes">${modes.map(([id, i, t, d]) => button(id, `<div><b>${icon(i)}</b>${icon("arrow-up-right")}</div><strong>${t}</strong><p>${d}</p>`)).join("")}</div>
-  <h2>한자 둘러보기 ${button("library", "전체 보기 " + icon("chevron-right"), "link")}</h2><div class="shelf">${cards
-    .slice(1, 7)
+    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(db.grade || free)}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "써 보기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
+  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(db.grade || free) + " · 과정 변경", "link")}</h2><div class="modes">${modes.map(([id, i, t, d]) => button(id, `<div><b>${icon(i)}</b>${icon("arrow-up-right")}</div><strong>${t}</strong><p>${d}</p>`)).join("")}</div>
+  <h2>과정 한자 ${button("courseList", "과정 전체 보기 " + icon("chevron-right"), "link")}</h2><div class="shelf">${hanja()
+    .slice(0, 6)
     .map((c) =>
       button(
         "detail:" + c.id,
@@ -126,7 +128,7 @@ function render() {
       : empty("학습을 마치면 기록이 쌓여요.") +
         button("drawn", "추첨한 한자 보기", "outline");
   } else {
-    body.innerHTML = `<div class="bar"><label>${icon("search")}<input id="query" value="${esc(query)}" placeholder="한자, 뜻, 음 검색"></label>${button("studyList", "목록 암기 " + icon("arrow-right"), "primary")}</div><div class="tabs">${["전체", "한자", "사자성어", "반대 한자", "반대어", "가져온 자료"].map((f, i) => button("filter:" + f, f, filter === f ? "active" : "")).join("")}</div><div id="results"></div>`;
+    body.innerHTML = `<div class="bar"><label>${icon("search")}<input id="query" value="${esc(query)}" placeholder="한자, 뜻, 음 검색"></label>${button("studyList", "목록 암기 " + icon("arrow-right"), "primary")}</div><div class="tabs">${["전체", "내 과정", "한자", "사자성어", "반대 한자", "반대어", "가져온 자료"].map((f, i) => button("filter:" + f, f, filter === f ? "active" : "")).join("")}</div><div id="results"></div>`;
     $("#query").oninput = (e) => {
       query = e.target.value;
       list();
@@ -139,10 +141,12 @@ function empty(msg) {
   return `<div class="empty">${icon("book-open")}<p>${msg}</p>${button("library", "한자 사전 열기", "outline")}</div>`;
 }
 function matches() {
+  const courseIds = new Set(hanja().map((x) => x.id));
   return all().filter(
     (c) =>
       (page === "library" || db[page].includes(c.id)) &&
       (filter === "전체" ||
+        (filter === "내 과정" && courseIds.has(c.id)) ||
         filter === c.category ||
         (filter === "가져온 자료" && c.id.startsWith("custom"))) &&
       (c.term + gloss(c)).includes(query.trim()),
@@ -154,7 +158,7 @@ function list() {
     ? rows
         .map(
           (c) =>
-            `<div class="row">${button("detail:" + c.id, `<b class="han">${c.term}</b><span>${esc(gloss(c))}</span><small>${c.category}</small>`)}${mark(c)}</div>`,
+            `<div class="row">${button("detail:" + c.id, `<b class="han">${c.term}</b><span>${esc(gloss(c))}</span><small>${esc(c.grade || c.category)}</small>`)}${mark(c)}</div>`,
         )
         .join("")
     : empty(
@@ -357,7 +361,15 @@ document.addEventListener("click", (e) => {
     window.scrollTo(0, 0);
   } else
     switch (a) {
+      case "courseList":
+        page = "library";
+        query = "";
+        filter = "내 과정";
+        window.scrollTo(0, 0);
+        break;
       case "practice":
+        if (!hanja().some((c) => c.id === id))
+          return start("write", [find(id)]);
         return start("write", [
           find(id),
           ...mix(hanja().filter((c) => c.id !== id)).slice(0, 9),

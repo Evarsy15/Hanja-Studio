@@ -2,15 +2,17 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
-const { cards, importCards, bindBoard } = vm.runInNewContext(
-  fs.readFileSync("data.js", "utf8") +
+const { cards, importCards, bindBoard, grades, gradePool } = vm.runInNewContext(
+  fs.readFileSync("profile.js", "utf8") +
+    "\n" +
+    fs.readFileSync("data.js", "utf8") +
     "\n" +
     fs.readFileSync("pen.js", "utf8") +
-    "\n;({cards,importCards,bindBoard})",
+    "\n;({cards,importCards,bindBoard,grades,gradePool})",
   { crypto, structuredClone, cards: require("../../data/samples.json") },
 );
 test("bundled data round trips without duplicates", () => {
-  assert.equal(importCards(cards).length, 72);
+  assert.equal(importCards(cards).length, 114);
   assert.equal(new Set(cards.map((c) => c.id)).size, cards.length);
 });
 test("legacy paired characters and invalid imports", () => {
@@ -60,4 +62,26 @@ test("pen coordinates, undo, cancellation, and immutable snapshots", () => {
   pen.undo();
   assert.equal(pen.request().strokes.length, 0);
   assert.equal(req.strokes.length, 1);
+});
+test("15 exam grades include distinct quiz choices and optional lower levels", () => {
+  assert.equal(grades.length, 15);
+  let total = 0;
+  for (const grade of grades) {
+    const own = gradePool(cards, grade, false);
+    assert.ok(new Set(own.map((x) => x.meaning + x.reading)).size >= 4);
+    assert.ok(own.every((c) => c.grade === grade));
+    total += own.length;
+    assert.equal(gradePool(cards, grade, true).length, total);
+  }
+  assert.equal(total, 90);
+  assert.equal(gradePool(cards, undefined, false).length, total);
+});
+test("imports keep grade II, ungraded cards only join free practice", () => {
+  const items = importCards([
+    { ...cards[0], grade: "7급II" },
+    { ...cards[1], grade: undefined },
+  ]);
+  assert.equal(gradePool(items, "7급Ⅱ", false).length, 1);
+  assert.equal(gradePool(items, "특급", true).length, 1);
+  assert.equal(gradePool(items, "자유 학습", false).length, 2);
 });

@@ -79,7 +79,7 @@ aside {
     serif;
   letter-spacing: -0.6px;
   color: #173d33;
-  margin: 0 6px 39px;
+  margin: 0 6px 22px;
   white-space: nowrap;
 }
 .brand b {
@@ -658,5 +658,226 @@ canvas {
   }
   .row small {
     display: none;
+  }
+}
+
+/* Learner profile */
+.profile-entry {
+  padding: 10px;
+  gap: 10px;
+  margin: 0 0 16px;
+  border: 1px solid var(--line);
+  text-align: left;
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  background: #e0ebe4;
+  color: #20513e;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: 700;
+}
+.profile-entry span {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+}
+.profile-entry strong,
+.profile-entry small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.profile-entry small {
+  font-size: 12px;
+  margin: 0;
+}
+.profile-entry svg {
+  width: 16px;
+}
+.profile-form {
+  max-width: 920px;
+  margin: auto;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 26px 32px;
+  background: #f1eee3 center/cover;
+  border-radius: 18px;
+}
+.identity .avatar {
+  width: 74px;
+  height: 74px;
+  background: var(--green);
+  color: white;
+  border: 3px solid white;
+  font-size: 30px;
+}
+.identity label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.identity input {
+  font-weight: 500;
+  padding: 10px 13px;
+  border-radius: 8px;
+  border: 1px solid #d8dbd0;
+  font-size: 16px;
+}
+.profile-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 26px 0;
+  min-width: 0;
+}
+.profile-form legend {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  padding: 0;
+}
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.course-grid label,
+.targets label {
+  cursor: pointer;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  transition: 0.15s;
+  position: relative;
+}
+.course-grid label {
+  height: 58px;
+  justify-content: center;
+  font-weight: 600;
+}
+.course-grid label:hover,
+.targets label:hover {
+  border-color: #85a697;
+}
+.course-grid label:has(:checked),
+.targets label:has(:checked) {
+  background: #e7f2ea;
+  border-color: var(--green);
+  box-shadow: inset 0 0 0 1px var(--green);
+  color: var(--green);
+}
+.course-grid input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+}
+.course-grid label:has(:focus-visible) {
+  outline: 3px solid #ae6441;
+}
+.course-grid svg {
+  display: none;
+}
+.course-grid label:has(:checked) svg {
+  display: block;
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 14px;
+  height: 14px;
+  stroke-width: 3;
+}
+.scope {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.scope input {
+  accent-color: var(--green);
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+.scope label:has(:disabled) {
+  color: var(--muted);
+}
+.scope output {
+  color: var(--green);
+  font-weight: 600;
+}
+.targets {
+  display: flex;
+  gap: 10px;
+}
+.targets label {
+  padding: 10px 21px;
+  border-radius: 9px;
+  position: relative;
+}
+.targets input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+}
+.targets label:has(:focus-visible) {
+  outline: 3px solid #ae6441;
+}
+.profile-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+@media (max-width: 1060px) {
+  .course-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 780px) {
+  .profile-entry {
+    margin: 0 4px 0 0;
+    vertical-align: middle;
+  }
+  .profile-entry small,
+  .profile-entry svg {
+    display: none;
+  }
+  .profile-entry strong {
+    max-width: 80px;
+  }
+  .profile-entry .avatar {
+    width: 24px;
+    height: 24px;
+    font-size: 13px;
+  }
+  .identity {
+    padding: 18px;
+    gap: 12px;
+  }
+  .identity label {
+    min-width: 0;
+  }
+  .targets label {
+    padding: 10px 14px;
+  }
+  .course-grid label {
+    font-size: 14px;
+    height: 48px;
+  }
+  .tabs {
+    flex-wrap: wrap;
   }
 }

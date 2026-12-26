@@ -1,4 +1,4 @@
-// JSON.parse를 마친 배열만 받는다. 옛 예시의 grade와 grade_seq는 학습 카드에 포함하지 않는다.
+// JSON.parse를 마친 배열만 받는다. 한국어문회 급수 표기가 있는 단일 한자는 과정 선택에 포함한다.
 function importCards(value) {
   if (!Array.isArray(value) || !value.length || value.length > 10000) {
     throw new Error("카드 1~10,000개가 담긴 배열을 선택해 주세요.");
@@ -87,7 +87,11 @@ function importCards(value) {
       ) {
         fail("분류와 한자 수가 일치하지 않습니다.");
       }
+      const grade = String(item.grade ?? item.level ?? "")
+        .trim()
+        .replace(/II$/, "Ⅱ");
       result.push({
+        ...(category === "한자" && grades.includes(grade) ? { grade } : {}),
         id: "import-" + (result.length + 1),
         term: parts.join(" ↔ "),
         reading,

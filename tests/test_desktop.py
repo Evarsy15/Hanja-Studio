@@ -67,7 +67,7 @@ class DesktopTests(unittest.TestCase):
     def test_lookup_and_quiz(self):
         self.window.select("학습 자료")
         view = self.window.screens["학습 자료"]
-        self.assertEqual(view.results.count(), 72)
+        self.assertEqual(view.results.count(), 114)
         view.search.setText("쉴")
         view.write.click()
         self.assertEqual(self.screen.target_char, "休")
