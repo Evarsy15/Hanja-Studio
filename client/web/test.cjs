@@ -12,6 +12,9 @@ const {
   words,
   wordPool,
   accepts,
+  schedule,
+  dueCards,
+  studyGroups,
 } = vm.runInNewContext(
   fs.readFileSync("profile.js", "utf8") +
     "\n" +
@@ -20,7 +23,9 @@ const {
     fs.readFileSync("pen.js", "utf8") +
     "\n" +
     fs.readFileSync("quizzes.js", "utf8") +
-    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts})",
+    "\n" +
+    fs.readFileSync("study.js", "utf8") +
+    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups})",
   { crypto, structuredClone, cards: require("./catalog.cjs") },
 );
 test("bundled data round trips without duplicates", () => {
@@ -147,4 +152,41 @@ test("written words require the correct characters in order", () => {
   assert.ok(accepts("word", words[0], "學 校"));
   assert.ok(!accepts("word", words[0], "학교"));
   assert.ok(!accepts("word", words[0], "校學"));
+});
+test("study categories use the selected Hanja course and separate vocabulary", () => {
+  const sets = studyGroups(
+    [...cards, ...words],
+    gradePool(cards, "8급", false),
+    {},
+  );
+  for (const [k, n] of Object.entries({
+    한자: 50,
+    한자어: 50,
+    사자성어: 8,
+    "반대 한자": 8,
+    반대어: 8,
+  })) {
+    assert.equal(sets.get(k).length, n);
+    assert.ok(sets.get(k).every((c) => c.category === k));
+  }
+});
+test("review scheduling prioritizes due cards without advancing early repeats", () => {
+  const day = 86400000;
+  const first = schedule(null, true, 0);
+  assert.equal(first.due, day);
+  assert.equal(schedule(first, true, 100).due, day);
+  assert.equal(schedule(first, true, day).due, 4 * day);
+  const retry = schedule(first, false, 0);
+  assert.equal(retry.due, 600000);
+  const rows = [{ id: "a" }, { id: "b" }, { id: "new" }];
+  assert.equal(dueCards(rows, { a: first, b: retry }, 599999).length, 0);
+  assert.deepEqual(dueCards(rows, { a: first, b: retry }, day), [
+    rows[1],
+    rows[0],
+  ]);
+});
+
+test("word cards round-trip as vocabulary rather than idioms", () => {
+  assert.equal(importCards(words)[0].category, "한자어");
+  assert.throws(() => importCards([{ ...words[0], term: "學" }]));
 });

@@ -9,16 +9,16 @@ const icon = (name) => `<i data-lucide="${name}"></i>`;
 const button = (action, label, cls = "") =>
   `<button class="${cls}" data-act="${action}">${label}</button>`;
 const learning = [
-  ["notes", "pen-line", "필기 연습"],
-  ["flip", "layers", "암기 카드"],
+  ["packs", "layers", "암기 카드"],
+  ["journal", "notebook-pen", "한자 노트"],
 ];
 const quizzes = [
-  ["word", "square-pen", "단어 쓰기"],
-  ["write", "brush", "쓰기 퀴즈"],
   ["huneum", "book-marked", "훈음 퀴즈"],
+  ["write", "brush", "한자 쓰기"],
+  ["word", "square-pen", "단어 쓰기"],
   ["quiz", "list-checks", "객관식 퀴즈"],
 ];
-const modes = [learning[1], ...quizzes];
+const modes = [["flip", "layers", "암기 카드"], ...quizzes];
 function modeLabel(mode) {
   // Preserve historical attempts from the two former quiz types.
   const id = ["reading", "meaning"].includes(mode) ? "huneum" : mode;
@@ -29,7 +29,8 @@ const shortcuts = (items) =>
 const nav = [
   ["home", "house", "홈"],
   ...learning,
-  ["quizzes", "list-checks", "퀴즈"],
+  ["notes", "pen-line", "필기 연습"],
+  ["quizzes", "list-checks", "전체 퀴즈"],
   ["library", "book-open", "한자 사전"],
   ["saved", "bookmark", "북마크"],
   ["review", "history", "복습 노트"],
@@ -38,13 +39,23 @@ const nav = [
   ["settings", "settings", "설정"],
 ];
 const key = "hanja-studio-v1";
-let db = { extra: [], saved: [], review: [], log: [], goal: 10, drawn: [] };
+let db = {
+  extra: [],
+  saved: [],
+  review: [],
+  log: [],
+  goal: 10,
+  drawn: [],
+  plan: {},
+  journal: [],
+};
 try {
   Object.assign(db, JSON.parse(localStorage.getItem(key)));
 } catch {}
 function save() {
   try {
     localStorage.setItem(key, JSON.stringify(db));
+    return true;
   } catch {
     alert("저장 공간을 확인하세요. 이번 변경은 앱을 닫으면 사라집니다.");
   }
@@ -87,51 +98,62 @@ let page = db.grade ? "home" : "profile",
   run = 0;
 const main = $("main"),
   modal = $("dialog");
-const modeInfo = () => [...nav, ...quizzes].find((n) => n[0] === page);
+const modeInfo = () => [...nav, ...modes].find((n) => n[0] === page);
 function mark(c) {
   return `<button data-act="star:${c.id}" aria-label="북마크" aria-pressed="${db.saved.includes(c.id)}" class="star">${icon("bookmark")}</button>`;
+}
+const expanded = new Set();
+function sideMenu() {
+  const item = ([id, i, t]) =>
+    button(
+      id,
+      icon(i) +
+        t +
+        (id === "review" && db.review.length
+          ? `<em>${db.review.length}</em>`
+          : ""),
+      id === page || (id === "packs" && page === "flip") ? "active" : "",
+    );
+  function group(key, name, primary, extra) {
+    const open = expanded.has(key);
+    return `<div class="nav-group"><small>${name}</small>${primary.map(item).join("")}<button class="expand" data-act="expand:${key}" aria-expanded="${open}" aria-label="${name} 더보기">${icon("chevron-down")}${open ? "접기" : "더보기"}</button><div ${open ? "" : "hidden"}>${extra.map(item).join("")}</div></div>`;
+  }
+  return (
+    item(nav[0]) +
+    group("learn", "학습", learning, [
+      ["pack:복습할 카드", "clock-3", "복습할 카드"],
+      ...categories.map((k) => ["pack:" + k, "layers", k]),
+    ]) +
+    group("test", "퀴즈", quizzes.slice(0, 3), [
+      quizzes[3],
+      nav.find((n) => n[0] === "quizzes"),
+    ]) +
+    '<div class="nav-group"><small>내 서재</small>' +
+    nav
+      .filter(([id]) => ["library", "saved", "review", "history"].includes(id))
+      .map(item)
+      .join("") +
+    "</div>"
+  );
 }
 function side() {
   const count = db.log.filter((x) => x.day === dateKey()).length;
   $("aside").innerHTML =
     `<div class="brand"><b>漢</b> Hanja Studio</div><button class="profile-entry ${page === "profile" ? "active" : ""}" data-act="profile" title="내 프로필 · 과정 변경"><b class="avatar">${esc([...(db.nickname || "학")][0])}</b><span><strong>${esc(db.nickname || "내 프로필")}</strong><small>${esc(db.grade ? courseTitle(db) : "과정 선택")}</small></span>${icon("chevron-right")}</button><nav>` +
-    nav
-      .slice(0, -2)
-      .map(
-        ([id, i, t]) =>
-          (id === "notes"
-            ? "<small>학습</small>"
-            : id === "quizzes"
-              ? "<hr>"
-              : id === "library"
-                ? "<small>내 서재</small>"
-                : "") +
-          button(
-            id,
-            icon(i) +
-              t +
-              (id === "review" && db.review.length
-                ? `<em>${db.review.length}</em>`
-                : ""),
-            id === page ||
-              (id === "quizzes" && quizzes.some((q) => q[0] === page))
-              ? "active"
-              : "",
-          ),
-      )
-      .join("") +
-    `</nav><footer><div class="goal"><div>오늘의 목표 <strong>${count} / ${db.goal}</strong></div><progress value="${count}" max="${db.goal}"></progress></div>${button("settings", icon("settings") + "설정", page === "settings" ? "active" : "")}</footer>`;
+    sideMenu() +
+    `</nav><footer><div class="goal"><div>오늘의 목표 <strong>${count} / ${db.goal}</strong></div><progress value="${count}" max="${db.goal}"></progress></div>${button("settings", icon("settings") + "설정", page === "settings" ? "active" : "")}${button("notes", icon("pen-line") + "필기 연습", page === "notes" ? "active" : "")}</footer>`;
 }
 function render() {
   side();
   main.innerHTML = `<header><h1>${page === "home" ? "학습 홈" : modeInfo()[2]}</h1><span>${icon("calendar-days")}${new Date().toLocaleDateString("ko-KR", { dateStyle: "full" })}</span></header><section></section>`;
   const body = $("section");
   if (page === "profile") profile(body);
+  else if (page === "packs") studyMenu(body);
   else if (page === "notes") notebook(body);
   else if (page === "quizzes") body.innerHTML = quizMenu();
   else if (page === "home") {
     art ??= panorama();
-    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(courseTitle(db))}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "쓰기 퀴즈", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
+    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(courseTitle(db))}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "한자 쓰기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
   <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(courseTitle(db)) + " · 과정 변경", "link")}</h2>${shortcuts(learning)}
   <h2>퀴즈</h2>${quizMenu()}
   <h2>과정 한자 ${button("courseList", "과정 전체 보기 " + icon("chevron-right"), "link")}</h2><div class="shelf">${hanja()
@@ -212,7 +234,7 @@ function list(limit = 100) {
 }
 function showDetail(c) {
   detail = c;
-  modal.innerHTML = `<div class="bar">${mark(c)}${button("close", icon("x") + "닫기", "link")}</div><div class="han big">${c.term}</div><h2>${esc(gloss(c))}</h2><div class="actions">${button("reviewToggle", db.review.includes(c.id) ? "복습에서 제외" : "복습에 추가", "outline")}${c.category === "한자" ? button("practice:" + c.id, icon("pen-line") + "쓰기 퀴즈", "primary") : ""}</div>`;
+  modal.innerHTML = `<div class="bar">${mark(c)}${button("close", icon("x") + "닫기", "link")}</div><div class="han big">${c.term}</div><h2>${esc(gloss(c))}</h2><div class="actions">${button("detailNote", "한자 노트", "link")}${button("reviewToggle", db.review.includes(c.id) ? "복습에서 제외" : "복습에 추가", "outline")}${c.category === "한자" ? button("practice:" + c.id, icon("pen-line") + "한자 쓰기", "primary") : ""}</div>`;
   drawIcons();
   if (!modal.open) modal.showModal();
 }
@@ -244,7 +266,7 @@ function study(body) {
     body.innerHTML = `<div class="empty">${icon("circle-check")}<h2>학습 완료</h2><p>${deck.length}개 중 ${score}개 완료 · ${deck.length - score}개 복습 필요</p><div class="actions">${button("repeat", "다시 학습", "outline")}${button("review", "복습 노트", "primary")}</div></div>`;
     return;
   }
-  body.innerHTML = `<div class="bar"><span>${page === "word" ? wordScope : c.category}　 ${pos + 1} / ${deck.length}</span><progress max="${deck.length}" value="${pos + 1}"></progress>${mark(c)}</div><article></article>`;
+  body.innerHTML = `<div class="bar"><span>${page === "word" ? wordScope : c.category}　 ${pos + 1} / ${deck.length}</span><progress max="${deck.length}" value="${pos + 1}"></progress><div class="actions">${button("quickNote", icon("notebook-pen") + "한자 노트", "link")}${mark(c)}</div></div><article></article>`;
   const area = $("article");
   if (["word", "huneum"].includes(page)) shortAnswer(area, c);
   else if (page === "write") {
@@ -259,7 +281,11 @@ function study(body) {
       $('[data-act="reveal"]').disabled = busy || !count;
     });
   } else if (page === "flip") {
-    area.innerHTML = `<div class="big han">${c.term}</div>${shown ? `<h2>${esc(gloss(c))}</h2>${ratings()}` : button("reveal", icon("eye") + "훈음 확인", "primary")}`;
+    const front =
+      !shown && c.category.startsWith("반대")
+        ? c.term.split("↔")[0] + " ↔ ?"
+        : c.term;
+    area.innerHTML = `<div class="big han">${front}</div>${shown ? `<h2>${esc(gloss(c))}</h2>${ratings()}` : button("reveal", icon("eye") + (c.category === "한자" ? "훈음 확인" : "정답 확인"), "primary")}`;
   } else {
     const choices = new Map([[gloss(c), c]]);
     for (const x of mix(hanja())) {
@@ -330,6 +356,7 @@ async function reveal() {
 }
 function finish(ok, advance = true) {
   const c = deck[pos];
+  if (page === "flip") db.plan[c.id] = schedule(db.plan[c.id], ok);
   if (ok) score++;
   db.review = db.review.filter((x) => x !== c.id);
   if (!ok) db.review.unshift(c.id);
@@ -344,7 +371,7 @@ function finish(ok, advance = true) {
   }
 }
 function settings(body) {
-  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
+  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 한자어, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 한자 노트, 암기 일정, 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
   $("#file").onchange = async (e) => {
     const file = e.target.files[0],
       info = $("#importInfo");
@@ -387,6 +414,28 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("button[data-act]");
   if (!b || b.disabled) return;
   const [a, id] = b.dataset.act.split(":");
+  if (a === "expand") {
+    if (expanded.has(id)) expanded.delete(id);
+    else expanded.add(id);
+    side();
+    drawIcons();
+    $(`[data-act="expand:${id}"]`).focus({ preventScroll: true });
+    return;
+  }
+  if (a === "journal") return noteDialog();
+  if (a === "detailNote") return noteDialog(detail.term);
+  if (a === "quickNote") {
+    const c = deck[selected ? pos - 1 : pos];
+    return noteDialog(
+      c &&
+        (selected ||
+          (!["word", "write"].includes(page) &&
+            !(page === "flip" && !shown && c.category.startsWith("반대"))))
+        ? c.term
+        : "",
+    );
+  }
+  if (a === "pack") return beginPack(id);
   if (a === "star") {
     toggle(db.saved, id);
     document

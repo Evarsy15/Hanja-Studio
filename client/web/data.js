@@ -4,7 +4,7 @@ function importCards(value) {
     throw new Error("카드 1~10,000개가 담긴 배열을 선택해 주세요.");
   }
   const result = [];
-  const categories = ["한자", "사자성어", "반대 한자", "반대어"];
+
   for (const [index, item] of value.entries()) {
     function fail(reason) {
       throw new Error(index + 1 + "번째 항목: " + reason);
@@ -80,7 +80,7 @@ function importCards(value) {
       const lengths = parts.map((part) => Array.from(part).length);
       if (
         lengths.some((n) =>
-          category === "반대어"
+          category === "반대어" || category === "한자어"
             ? n < 2
             : n !== (category === "사자성어" ? 4 : 1),
         )
