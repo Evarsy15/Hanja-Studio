@@ -26,18 +26,55 @@ function gradePool(rows, grade, cumulative) {
     );
   });
 }
+const schools = ["중학교", "고등학교", "전체"];
+function courseType(p) {
+  return p.course || (grades.includes(p.grade) ? "exam" : "free");
+}
+function courseTitle(p) {
+  if (courseType(p) === "school") return "교육용 · " + p.school;
+  return courseType(p) === "exam" ? "어문회 · " + p.grade : free;
+}
+function coursePool(rows, p) {
+  if (courseType(p) === "school")
+    return rows.filter(
+      (c) =>
+        c.category === "한자" &&
+        c.school &&
+        (p.school === "전체" || c.school === p.school),
+    );
+  return gradePool(
+    rows,
+    courseType(p) === "exam" ? p.grade : free,
+    p.cumulative,
+  );
+}
+function radio(name, value, label, current) {
+  return `<label><input type="radio" name="${name}" value="${value}" ${current === value ? "checked" : ""}><span>${label}</span>${icon("check")}</label>`;
+}
 function profile(body) {
   art ??= panorama();
-  const current = db.grade || free;
+  const current = db.course || (db.grade ? courseType(db) : "exam");
   const label = db.nickname || "학습자";
   body.innerHTML = `<form class="profile-form">
   <div class="identity" style="background-image:url(${art})">
     <span class="avatar" aria-hidden="true">${esc([...label][0])}</span>
     <label>닉네임<input name="nickname" maxlength="16" placeholder="학습자" autocomplete="nickname" value="${esc(db.nickname || "")}"></label>
   </div>
-  <fieldset><legend>한국어문회 목표 급수</legend>
-   <p>준비하는 급수를 선택하세요. 현재 보유한 연습용 예시만 출제됩니다.</p>
-   <div class="course-grid">${[...grades, free].map((g) => `<label><input type="radio" name="grade" value="${g}" ${current === g ? "checked" : ""}><span>${g}</span>${icon("check")}</label>`).join("")}</div>
+  <fieldset><legend>학습 과정</legend>
+    <div class="course-grid tracks">${[
+      ["exam", "한국어문회"],
+      ["school", "교육용 한자"],
+      ["free", free],
+    ]
+      .map(([value, label]) => radio("course", value, label, current))
+      .join("")}</div>
+  </fieldset>
+  <fieldset id="exam"><legend>목표 급수</legend>
+    <div class="course-grid">${grades.map((g) => radio("grade", g, g, grades.includes(db.grade) ? db.grade : grades[0])).join("")}</div>
+  </fieldset>
+  <fieldset id="school"><legend>한문 교육용 기초 한자</legend>
+    <p>중학교 900자와 고등학교 900자를 따로 또는 함께 학습합니다.</p>
+    <div class="course-grid tracks">${schools.map((g) => radio("school", g, g, db.school || schools[0])).join("")}</div>
   </fieldset>
   <div class="scope"><label><input name="cumulative" type="checkbox" ${db.cumulative ? "checked" : ""}>하위 급수도 함께 학습</label><output aria-live="polite"></output></div>
   <fieldset><legend>하루 학습 목표</legend><div class="targets">${[5, 10, 20, 30].map((n) => `<label><input type="radio" name="goal" value="${n}" ${db.goal === n ? "checked" : ""}>${n}개</label>`).join("")}</div></fieldset>
@@ -45,12 +82,22 @@ function profile(body) {
     <button type="submit" class="primary">${db.grade ? "변경 사항 저장" : "저장하고 시작하기"}</button></div>
   </form>`;
   const form = $(".profile-form"),
-    { nickname, grade, cumulative, goal } = form.elements;
+    { nickname, course, school, grade, cumulative, goal } = form.elements;
+  const selection = () => ({
+    course: course.value,
+    school: school.value,
+    grade: grade.value,
+    cumulative: grade.value !== grades[0] && cumulative.checked,
+  });
   const update = () => {
-    const g = grade.value;
-    cumulative.disabled = g === free || g === grades[0];
-    const n = gradePool(all(), g, cumulative.checked).length;
-    form.querySelector("output").textContent = g + " · 연습 한자 " + n + "자";
+    const p = selection();
+    $("#exam").hidden = p.course !== "exam";
+    $("#school").hidden = p.course !== "school";
+    cumulative.closest("label").hidden = p.course !== "exam";
+    cumulative.disabled = p.grade === grades[0];
+    const n = coursePool(all(), p).length;
+    form.querySelector("output").textContent =
+      courseTitle(p) + " · " + n.toLocaleString("ko-KR") + "자";
     form.querySelector(".avatar").textContent =
       [...nickname.value.trim()][0] || "학";
   };
@@ -60,12 +107,11 @@ function profile(body) {
     e.preventDefault();
     Object.assign(db, {
       nickname: nickname.value.trim(),
-      grade: grade.value,
-      cumulative: !cumulative.disabled && cumulative.checked,
+      ...selection(),
       goal: Number(goal.value),
     });
     save();
-    featured = hanja().find((c) => c.grade === db.grade) || hanja()[0];
+    featured = firstCard();
     page = "home";
     window.scrollTo(0, 0);
     render();

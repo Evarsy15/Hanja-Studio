@@ -38,7 +38,14 @@ function save() {
 const dateKey = () => new Date().toLocaleDateString("sv-SE");
 const all = () => [...cards, ...db.extra];
 const find = (id) => all().find((c) => c.id === id);
-const hanja = () => gradePool(all(), db.grade, db.cumulative);
+const hanja = () => coursePool(all(), db);
+function firstCard() {
+  const pool = hanja();
+  return (
+    (courseType(db) === "exam" && pool.find((c) => c.grade === db.grade)) ||
+    pool[0]
+  );
+}
 const gloss = (c) =>
   c.category === "한자"
     ? c.meaning + " " + c.reading
@@ -52,7 +59,7 @@ const mix = (arr) => {
   return a;
 };
 let page = db.grade ? "home" : "profile",
-  featured = hanja().find((c) => c.grade === db.grade) || hanja()[0],
+  featured = firstCard(),
   filter = "전체",
   query = "",
   deck = [],
@@ -73,7 +80,7 @@ function mark(c) {
 function side() {
   const count = db.log.filter((x) => x.day === dateKey()).length;
   $("aside").innerHTML =
-    `<div class="brand"><b>漢</b> Hanja Studio</div><button class="profile-entry ${page === "profile" ? "active" : ""}" data-act="profile" title="내 프로필 · 과정 변경"><b class="avatar">${esc([...(db.nickname || "학")][0])}</b><span><strong>${esc(db.nickname || "내 프로필")}</strong><small>${esc(db.grade || "과정 선택")}</small></span>${icon("chevron-right")}</button><nav>` +
+    `<div class="brand"><b>漢</b> Hanja Studio</div><button class="profile-entry ${page === "profile" ? "active" : ""}" data-act="profile" title="내 프로필 · 과정 변경"><b class="avatar">${esc([...(db.nickname || "학")][0])}</b><span><strong>${esc(db.nickname || "내 프로필")}</strong><small>${esc(db.grade ? courseTitle(db) : "과정 선택")}</small></span>${icon("chevron-right")}</button><nav>` +
     nav
       .slice(0, -2)
       .map(
@@ -103,8 +110,8 @@ function render() {
   if (page === "profile") profile(body);
   else if (page === "home") {
     art ??= panorama();
-    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(db.grade || free)}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "써 보기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
-  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(db.grade || free) + " · 과정 변경", "link")}</h2><div class="modes">${modes.map(([id, i, t, d]) => button(id, `<div><b>${icon(i)}</b>${icon("arrow-up-right")}</div><strong>${t}</strong><p>${d}</p>`)).join("")}</div>
+    body.innerHTML = `<div class="hero" style="background-image:url(${art})"><div class="label"><b></b> 오늘의 한자 · ${esc(courseTitle(db))}</div><div class="heroTerm"><span class="han">${featured.term}</span><div><strong>${esc(gloss(featured))}</strong>${mark(featured)}<div>${button("practice:" + featured.id, icon("pen-line") + "써 보기", "primary")}${button("shuffle", icon("shuffle") + "다른 한자", "ghost")}</div></div></div></div>
+  <h2>바로 학습 ${button("profile", icon("graduation-cap") + esc(courseTitle(db)) + " · 과정 변경", "link")}</h2><div class="modes">${modes.map(([id, i, t, d]) => button(id, `<div><b>${icon(i)}</b>${icon("arrow-up-right")}</div><strong>${t}</strong><p>${d}</p>`)).join("")}</div>
   <h2>과정 한자 ${button("courseList", "과정 전체 보기 " + icon("chevron-right"), "link")}</h2><div class="shelf">${hanja()
     .slice(0, 6)
     .map((c) =>
@@ -152,13 +159,14 @@ function matches() {
       (c.term + gloss(c)).includes(query.trim()),
   );
 }
-function list() {
+function list(limit = 100) {
   const rows = matches();
   $("#results").innerHTML = rows.length
     ? rows
+        .slice(0, limit)
         .map(
           (c) =>
-            `<div class="row">${button("detail:" + c.id, `<b class="han">${c.term}</b><span>${esc(gloss(c))}</span><small>${esc(c.grade || c.category)}</small>`)}${mark(c)}</div>`,
+            `<div class="row">${button("detail:" + c.id, `<b class="han">${c.term}</b><span>${esc(gloss(c))}</span><small>${esc([c.grade, c.school].filter(Boolean).join(" · ") || c.category)}</small>`)}${mark(c)}</div>`,
         )
         .join("")
     : empty(
@@ -168,6 +176,15 @@ function list() {
             ? "북마크한 카드가 여기에 모여요."
             : "틀렸거나 다시 볼 카드가 여기에 모여요.",
       );
+  if (rows.length > limit)
+    $("#results").insertAdjacentHTML(
+      "beforeend",
+      button(
+        "more:" + (limit + 100),
+        "더 보기 · " + limit + " / " + rows.length,
+        "outline more",
+      ),
+    );
   $('[data-act="studyList"]').disabled = !rows.length;
   drawIcons();
 }
@@ -212,12 +229,12 @@ function study(body) {
   } else if (page === "flip") {
     area.innerHTML = `<div class="big han">${c.term}</div>${shown ? `<h2>${esc(gloss(c))}</h2>${ratings()}` : button("reveal", icon("eye") + "훈음 확인", "primary")}`;
   } else {
-    const options = mix([
-      c,
-      ...mix(hanja().filter((x) => x.term !== c.term && gloss(x) !== gloss(c)))
-        .filter((x, i, a) => a.findIndex((y) => gloss(y) === gloss(x)) === i)
-        .slice(0, 3),
-    ]);
+    const choices = new Map([[gloss(c), c]]);
+    for (const x of mix(hanja())) {
+      if (x.term !== c.term && !choices.has(gloss(x))) choices.set(gloss(x), x);
+      if (choices.size === 4) break;
+    }
+    const options = mix([...choices.values()]);
     area.innerHTML = `<small>다음 한자의 훈음을 고르세요</small><div class="big han">${c.term}</div><div class="options">${options.map((x) => button("pick:" + x.id, esc(gloss(x)), "outline")).join("")}</div><div id="feedback" aria-live="polite"></div>`;
   }
 }
@@ -295,7 +312,7 @@ function finish(ok, advance = true) {
   }
 }
 function settings(body) {
-  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 예시 ${cards.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>저장 방식</h2><p>필기는 저장하지 않습니다. 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
+  body.innerHTML = `<article class="settings"><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>필기는 저장하지 않습니다. 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
   $("#file").onchange = async (e) => {
     const file = e.target.files[0],
       info = $("#importInfo");
@@ -389,6 +406,8 @@ document.addEventListener("click", (e) => {
         db.goal = +id;
         save();
         break;
+      case "more":
+        return list(Number(id));
       case "studyList":
         return start("flip", matches());
       case "repeat":

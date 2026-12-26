@@ -881,3 +881,25 @@ canvas {
     flex-wrap: wrap;
   }
 }
+.profile-form [hidden] {
+  display: none;
+}
+.course-grid.tracks {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.more {
+  margin: 20px auto;
+}
+@media (max-width: 480px) {
+  .course-grid.tracks {
+    gap: 6px;
+  }
+  .tracks label {
+    font-size: 13px;
+    padding: 0;
+  }
+  .tracks svg {
+    width: 10px;
+    height: 10px;
+  }
+}

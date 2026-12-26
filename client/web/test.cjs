@@ -2,17 +2,18 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
-const { cards, importCards, bindBoard, grades, gradePool } = vm.runInNewContext(
-  fs.readFileSync("profile.js", "utf8") +
-    "\n" +
-    fs.readFileSync("data.js", "utf8") +
-    "\n" +
-    fs.readFileSync("pen.js", "utf8") +
-    "\n;({cards,importCards,bindBoard,grades,gradePool})",
-  { crypto, structuredClone, cards: require("../../data/samples.json") },
-);
+const { cards, importCards, bindBoard, grades, gradePool, coursePool } =
+  vm.runInNewContext(
+    fs.readFileSync("profile.js", "utf8") +
+      "\n" +
+      fs.readFileSync("data.js", "utf8") +
+      "\n" +
+      fs.readFileSync("pen.js", "utf8") +
+      "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool})",
+    { crypto, structuredClone, cards: require("./catalog.cjs") },
+  );
 test("bundled data round trips without duplicates", () => {
-  assert.equal(importCards(cards).length, 114);
+  assert.equal(importCards(cards).length, 6002);
   assert.equal(new Set(cards.map((c) => c.id)).size, cards.length);
 });
 test("legacy paired characters and invalid imports", () => {
@@ -73,7 +74,7 @@ test("15 exam grades include distinct quiz choices and optional lower levels", (
     total += own.length;
     assert.equal(gradePool(cards, grade, true).length, total);
   }
-  assert.equal(total, 90);
+  assert.equal(total, 5978);
   assert.equal(gradePool(cards, undefined, false).length, total);
 });
 test("imports keep grade II, ungraded cards only join free practice", () => {
@@ -84,4 +85,33 @@ test("imports keep grade II, ungraded cards only join free practice", () => {
   assert.equal(gradePool(items, "7급Ⅱ", false).length, 1);
   assert.equal(gradePool(items, "특급", true).length, 1);
   assert.equal(gradePool(items, "자유 학습", false).length, 2);
+});
+test("school stages partition the 1800 characters and preserve legacy profiles", () => {
+  const pool = (school) =>
+    coursePool(cards, {
+      course: "school",
+      school,
+      grade: "8급",
+      cumulative: true,
+    });
+  const middle = pool("중학교"),
+    high = pool("고등학교");
+  assert.equal(middle.length, 900);
+  assert.equal(high.length, 900);
+  assert.equal(
+    new Set([...middle, ...high].map((c) => c.term.normalize())).size,
+    1800,
+  );
+  assert.equal(pool("전체").length, 1800);
+  assert.equal(
+    coursePool(cards, { grade: "7급Ⅱ", cumulative: true }).length,
+    100,
+  );
+  assert.equal(
+    coursePool(cards, { course: "free", grade: "8급" }).length,
+    5978,
+  );
+  for (const c of require("../../data/samples.json")) {
+    assert.equal(cards.find((x) => x.id === c.id).term, c.term);
+  }
 });
