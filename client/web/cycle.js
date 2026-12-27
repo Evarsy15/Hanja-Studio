@@ -18,33 +18,36 @@ function stepRange({ from, to, current }, delta) {
   const size = to - from + 1;
   return from + ((current - from + delta + size) % size);
 }
-function cycleSettings(root) {
-  const rows = hanja(),
-    key = rangeKey(db);
-  const saved = cycleRange(rows.length, db.ranges[key]);
-  const form = root.querySelector("#rotation");
-  form.innerHTML = `<h2>한자 암기 방식</h2>
-  <div class="targets">${radio("method", "spaced", "간격 반복", db.method)}${radio("method", "cycle", "범위 순회", db.method)}</div>
+function packKey(p, pack) {
+  return pack === "한자" ? rangeKey(p) : "묶음:" + pack;
+}
+function packMethod(p, pack) {
+  return p.methods[packKey(p, pack)] ?? (pack === "한자" ? p.method : "spaced");
+}
+function methodEditor(root, initial = "한자", locked = false) {
+  root.innerHTML = `<legend>암기 방식과 범위</legend>
+  <label>카드 묶음<select name="pack" ${locked ? "disabled" : ""}>${categories.map((c) => `<option ${c === initial ? "selected" : ""}>${c}</option>`).join("")}</select></label>
+  <div class="targets">${radio("studyMode", "spaced", "간격 반복", "")}${radio("studyMode", "cycle", "범위 순회", "")}</div>
+  <small></small>
   <div class="range-panel">
-  <small>${esc(courseTitle(db))} · ${rows.length.toLocaleString("ko-KR")}자</small>
-  <div class="limits">${[
-    ["from", "시작 번호"],
-    ["to", "끝 번호"],
-  ]
-    .map(
-      ([k, label]) =>
-        `<label>${label}<input type="number" name="${k}" min="1" max="${rows.length}" required value="${saved[k]}"></label>`,
-    )
-    .join("")}</div>
-  <output aria-live="polite"></output>
-  <label>자동 넘김<select name="seconds">${[3, 5, 10, 30, 60].map((n) => `<option value="${n}" ${db.seconds === n ? "selected" : ""}>${n}초</option>`).join("")}</select></label>
-  <button type="submit" class="primary">저장하고 순회</button>
+    <div class="limits">${[
+      ["from", "시작 번호"],
+      ["to", "끝 번호"],
+    ]
+      .map(
+        ([k, label]) =>
+          `<label>${label}<input type="number" name="${k}" min="1" required></label>`,
+      )
+      .join("")}</div>
+    <output aria-live="polite"></output>
   </div>`;
-  const { method, from, to, seconds } = form.elements;
-  const preview = () => {
-    const enabled = method.value === "cycle";
-    form.querySelector(".range-panel").hidden = !enabled;
-    from.disabled = to.disabled = !enabled;
+  const { pack, studyMode, from, to } = root.form.elements;
+  const drafts = new Map();
+  let key, rows;
+  function preview() {
+    const cycle = studyMode.value === "cycle";
+    root.querySelector(".range-panel").hidden = !cycle;
+    from.disabled = to.disabled = !cycle;
     const a = from.valueAsNumber,
       b = to.valueAsNumber;
     const ok =
@@ -53,36 +56,94 @@ function cycleSettings(root) {
       a >= 1 &&
       a <= b &&
       b <= rows.length;
-    form.querySelector("output").textContent = ok
-      ? `${rows[a - 1].term} – ${rows[b - 1].term} · ${b - a + 1}자`
-      : `1~${rows.length} 사이에서 순서대로 지정하세요.`;
-    form.querySelector("button").disabled = !ok;
-    return ok;
-  };
-  form.oninput = preview;
-  form.onchange = (e) => {
-    if (e.target.name === "method") {
-      db.method = method.value;
-      save();
+    const error = `1~${rows.length} 사이에서 순서대로 지정하세요.`;
+    to.setCustomValidity(cycle && !ok ? error : "");
+    root.querySelector("output").textContent = ok
+      ? `${rows[a - 1].term} – ${rows[b - 1].term} · ${b - a + 1}장`
+      : error;
+    return !cycle || ok;
+  }
+  function update(p) {
+    const id = packKey(p, pack.value);
+    if (id !== key) {
+      key = id;
+      rows =
+        pack.value === "한자"
+          ? coursePool(all(), p)
+          : all().filter((c) => c.category === pack.value);
+      const saved = cycleRange(rows.length, db.ranges[key]);
+      const draft = drafts.get(key) ?? {
+        method: packMethod({ ...db, ...p }, pack.value),
+        ...saved,
+      };
+      studyMode.value = draft.method;
+      from.max = to.max = rows.length;
+      from.value = draft.from;
+      to.value = draft.to;
+      root.querySelector("small").textContent =
+        (pack.value === "한자" ? courseTitle(p) + " · " : "") +
+        rows.length.toLocaleString("ko-KR") +
+        "장";
     }
-    if (e.target.name === "seconds") {
-      db.seconds = Number(seconds.value);
-      save();
-    }
+    if (preview()) {
+      const saved = cycleRange(rows.length, db.ranges[key]);
+      const a = from.valueAsNumber,
+        b = to.valueAsNumber;
+      const range =
+        studyMode.value === "spaced" || (a === saved.from && b === saved.to)
+          ? saved
+          : { from: a, to: b, current: a };
+      drafts.set(key, { method: studyMode.value, ...range });
+    } else drafts.delete(key);
+  }
+  return {
+    update,
+    commit() {
+      for (const [id, { method, ...range }] of drafts) {
+        db.methods[id] = method;
+        if (
+          method === "cycle" &&
+          (db.ranges[id]?.from !== range.from || db.ranges[id]?.to !== range.to)
+        )
+          db.ranges[id] = range;
+      }
+    },
   };
+}
+function editMethod() {
+  const active = page !== "packs";
+  const dialog = document.createElement("dialog");
+  dialog.className = "method-dialog";
+  dialog.innerHTML = `<form><fieldset class="rotation"></fieldset><div class="actions"><button type="button" class="outline">취소</button><button class="primary" type="submit">적용</button></div></form>`;
+  document.body.append(dialog);
+  const form = dialog.querySelector("form");
+  const editor = methodEditor(
+    form.querySelector("fieldset"),
+    active ? activePack : "한자",
+    active,
+  );
+  form.oninput = () => editor.update(db);
+  editor.update(db);
+  form.querySelector('[type="button"]').onclick = () => dialog.close();
+  dialog.onclose = () => dialog.remove();
   form.onsubmit = (e) => {
     e.preventDefault();
-    if (method.value !== "cycle" || !preview()) return;
-    const a = from.valueAsNumber,
-      b = to.valueAsNumber;
-    db.ranges[key] =
-      a === saved.from && b === saved.to
-        ? saved
-        : { from: a, to: b, current: a };
+    const before = active && db.ranges[packKey(db, activePack)];
+    editor.commit();
     save();
-    beginCycle(rows);
+    dialog.close();
+    if (!active) return render();
+    const cycling = packMethod(db, activePack) === "cycle";
+    if (cycling !== (page === "cycle")) return beginPack(activePack);
+    if (cycling) {
+      const key = packKey(db, activePack);
+      const after = db.ranges[key];
+      if (before.from !== after.from || before.to !== after.to)
+        beginPack(activePack);
+    }
   };
-  preview();
+  dialog.showModal();
+  drawIcons();
 }
 let cycleTimer;
 function stopCycle() {
@@ -92,15 +153,15 @@ function stopCycle() {
 function beginCycle(rows) {
   page = "cycle";
   deck = rows;
-  const k = rangeKey(db);
+  const k = packKey(db, activePack);
   db.ranges[k] = cycleRange(rows.length, db.ranges[k]);
   run++;
   render();
   window.scrollTo(0, 0);
 }
 function cycleView(body) {
-  const range = db.ranges[rangeKey(db)];
-  body.innerHTML = `<div class="bar"><small>${esc(courseTitle(db))} · ${range.from}–${range.to}</small>${button("settings", "범위 설정", "link")}</div>
+  const range = db.ranges[packKey(db, activePack)];
+  body.innerHTML = `<div class="bar"><small>${esc(activePack === "한자" ? courseTitle(db) : activePack)} · ${range.from}–${range.to}</small>${button("editMethod", "방식·범위 변경", "link")}</div>
   <article class="cycle-view"><div class="cycle-card" aria-live="polite"></div>
   <div class="actions"><button class="outline" id="prevCard">${icon("arrow-left")}이전</button><button class="primary" id="autoCard"></button><button class="outline" id="nextCard">다음${icon("arrow-right")}</button></div></article>`;
   const auto = $("#autoCard");
@@ -108,7 +169,7 @@ function cycleView(body) {
     pos = range.current - 1;
     const c = deck[pos];
     $(".cycle-card").innerHTML =
-      `<small>${range.current} / ${deck.length}</small><div class="han">${esc(c.term)}</div><h2>${esc(gloss(c))}</h2><div class="actions">${mark(c)}${button("cycleNote", icon("notebook-pen") + "한자 노트", "link")}</div>`;
+      `<small>${range.current} / ${deck.length}</small><div class="han ${c.category === "한자" ? "" : "compound"}">${esc(c.term)}</div><h2>${esc(gloss(c))}</h2><div class="actions">${mark(c)}${button("cycleNote", icon("notebook-pen") + "한자 노트", "link")}</div>`;
     drawIcons();
   }
   function move(delta) {

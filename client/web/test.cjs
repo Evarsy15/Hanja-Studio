@@ -18,6 +18,8 @@ const {
   rangeKey,
   cycleRange,
   stepRange,
+  packKey,
+  packMethod,
 } = vm.runInNewContext(
   fs.readFileSync("profile.js", "utf8") +
     "\n" +
@@ -30,7 +32,7 @@ const {
     fs.readFileSync("study.js", "utf8") +
     "\n" +
     fs.readFileSync("cycle.js", "utf8") +
-    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange})",
+    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange,packKey,packMethod})",
   { crypto, structuredClone, cards: require("./catalog.cjs") },
 );
 test("bundled data round trips without duplicates", () => {
@@ -206,4 +208,17 @@ test("inclusive cycle ranges wrap, resume and handle a single card", () => {
     rangeKey({ grade: "7급" }),
     rangeKey({ grade: "7급", cumulative: true }),
   );
+});
+test("a legacy Hanja preference is independent of course and vocabulary overrides", () => {
+  const p = { grade: "8급", method: "cycle", methods: {} };
+  assert.equal(packMethod(p, "한자"), "cycle");
+  assert.equal(packKey(p, "한자"), rangeKey(p));
+  assert.equal(packMethod(p, "사자성어"), "spaced");
+  p.methods[packKey(p, "사자성어")] = "cycle";
+  p.methods[packKey(p, "한자")] = "spaced";
+  assert.equal(packMethod(p, "한자"), "spaced");
+  const other = { ...p, course: "school", school: "중학교" };
+  assert.equal(packMethod(other, "한자"), "cycle");
+  assert.equal(packMethod(other, "사자성어"), "cycle");
+  assert.equal(packMethod(other, "한자어"), "spaced");
 });

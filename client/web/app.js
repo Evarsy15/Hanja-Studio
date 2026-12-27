@@ -47,7 +47,8 @@ let db = {
   log: [],
   goal: 10,
   drawn: [],
-  method: "spaced",
+  method: "spaced", // Legacy default for existing Hanja courses.
+  methods: {},
   ranges: {},
   seconds: 5,
   plan: {},
@@ -250,7 +251,9 @@ function quizMenu() {
   return `<div class="quiz-menu"><div><h3>주관식</h3>${shortcuts(quizzes.slice(0, -1))}</div><div><h3>객관식</h3>${shortcuts(quizzes.slice(-1))}</div></div>`;
 }
 let wordScope = "";
-function start(mode, items) {
+let activePack = null;
+function start(mode, items, pack = null) {
+  activePack = pack;
   if (mode === "word" && !items) {
     const pool = wordPool(hanja());
     wordScope = pool.length ? "내 과정" : "공통 어휘";
@@ -275,6 +278,13 @@ function study(body) {
     return;
   }
   body.innerHTML = `<div class="bar"><span>${page === "word" ? wordScope : c.category}　 ${pos + 1} / ${deck.length}</span><progress max="${deck.length}" value="${pos + 1}"></progress><div class="actions">${button("quickNote", icon("notebook-pen") + "한자 노트", "link")}${mark(c)}</div></div><article></article>`;
+  if (page === "flip" && activePack)
+    body
+      .querySelector("article")
+      .insertAdjacentHTML(
+        "beforebegin",
+        button("editMethod", "방식·범위 변경", "link pack-change"),
+      );
   const area = $("article");
   if (["word", "huneum"].includes(page)) shortAnswer(area, c);
   else if (page === "write") {
@@ -379,8 +389,11 @@ function finish(ok, advance = true) {
   }
 }
 function settings(body) {
-  body.innerHTML = `<article class="settings"><form id="rotation"></form><h2>하루 학습 목표</h2><div class="actions">${[5, 10, 20, 30].map((n) => button("goal:" + n, n + "개", db.goal === n ? "primary" : "outline")).join("")}</div><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 한자어, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 한자 노트, 암기 일정, 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
-  cycleSettings(body);
+  body.innerHTML = `<article class="settings"><h2>자동 넘김</h2><label>순회 간격<select name="seconds">${[3, 5, 10, 30, 60].map((n) => `<option value="${n}" ${db.seconds === n ? "selected" : ""}>${n}초</option>`).join("")}</select></label><h2>내 자료 가져오기</h2><p>기본 카드 ${cards.length + words.length}개 · 추가한 카드 ${db.extra.length}개</p><p>한자, 한자어, 사자성어, 반대 한자, 반대어 JSON 파일을 추가하세요. 같은 분류와 표기의 카드는 건너뜁니다.</p><pre>[{"category":"한자","term":"川","reading":"천","meaning":"내"}]</pre><input type="file" id="file" accept="application/json,.json"><p role="status" id="importInfo"></p><h2>학습 자료 출처</h2><p>한국어문회 배정 한자 · rycont/hanja-grade-dataset<br>교육용 한자 학교 구분 · hanja1800/hanja1800.github.io</p><h2>저장 방식</h2><p>자유 필기는 이 탭을 닫거나 새로고침하면 사라집니다. 한자 노트, 암기 일정, 북마크, 복습 목록과 최근 학습 500건은 이 기기에 저장합니다.</p></article>`;
+  body.querySelector("[name=seconds]").onchange = (e) => {
+    db.seconds = Number(e.target.value);
+    save();
+  };
   $("#file").onchange = async (e) => {
     const file = e.target.files[0],
       info = $("#importInfo");
@@ -431,6 +444,7 @@ document.addEventListener("click", (e) => {
     $(`[data-act="expand:${id}"]`).focus({ preventScroll: true });
     return;
   }
+  if (a === "editMethod") return editMethod();
   if (a === "cycleNote") return noteDialog(deck[pos].term);
   if (a === "journal") return noteDialog();
   if (a === "detailNote") return noteDialog(detail.term);
@@ -493,16 +507,12 @@ document.addEventListener("click", (e) => {
       case "filter":
         filter = id;
         break;
-      case "goal":
-        db.goal = +id;
-        save();
-        break;
       case "more":
         return list(Number(id));
       case "studyList":
         return start("flip", matches());
       case "repeat":
-        return start(page, deck);
+        return start(page, deck, activePack);
       case "clear":
       case "undo":
         return board[a]();

@@ -27,16 +27,18 @@ function groups() {
 }
 function studyMenu(body) {
   const sets = groups();
-  body.innerHTML = `<h2>카드 묶음</h2><div class="packs">${[...sets]
+  body.innerHTML = `<h2>카드 묶음 ${button("editMethod", icon("sliders-horizontal") + "방식·범위 변경", "link")}</h2><div class="packs">${[
+    ...sets,
+  ]
     .map(([k, items]) => {
       if (k === "가져온 자료" && !items.length) return "";
-      const cycle = k === "한자" && db.method === "cycle";
+      const cycle = packMethod(db, k) === "cycle";
       const due = cycle ? 0 : dueCards(items, db.plan).length;
       const range = cycle
-        ? cycleRange(items.length, db.ranges[rangeKey(db)])
+        ? cycleRange(items.length, db.ranges[packKey(db, k)])
         : null;
       return `<button data-act="pack:${k}" ${items.length ? "" : "disabled"}>
-    <strong>${k}</strong><small>${k === "한자" ? esc(courseTitle(db)) + " · " : ""}${cycle ? `범위 순회 · ${range.from}–${range.to}` : items.length.toLocaleString("ko-KR") + "장"}</small>
+    <strong>${k}</strong><small>${k === "한자" ? esc(courseTitle(db)) + " · " : ""}${cycle ? `범위 순회 · ${range.from}–${range.to}` : (categories.includes(k) ? "간격 반복 · " : "") + items.length.toLocaleString("ko-KR") + "장"}</small>
     ${due && k !== "복습할 카드" ? `<em>복습 ${due}</em>` : ""}${icon("chevron-right")}</button>`;
     })
     .join("")}</div>`;
@@ -48,12 +50,19 @@ function beginPack(k) {
     render();
     return;
   }
-  if (k === "한자" && db.method === "cycle") return beginCycle(items);
+  if (packMethod(db, k) === "cycle") {
+    activePack = k;
+    return beginCycle(items);
+  }
   if (k === "복습할 카드") return start("flip", items.slice(0, 10));
   const due = dueCards(items, db.plan);
   const fresh = mix(items.filter((c) => !db.plan[c.id]));
   const cards = due.concat(fresh);
-  start("flip", (cards.length ? cards : mix(items)).slice(0, 10));
+  start(
+    "flip",
+    (cards.length ? cards : mix(items)).slice(0, 10),
+    categories.includes(k) ? k : null,
+  );
 }
 function noteDialog(term = "") {
   const box = document.createElement("dialog");
