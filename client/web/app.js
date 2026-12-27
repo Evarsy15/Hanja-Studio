@@ -47,7 +47,7 @@ let db = {
   log: [],
   goal: 10,
   drawn: [],
-  method: "spaced", // Legacy default for existing Hanja courses.
+  method: "spaced",
   methods: {},
   ranges: {},
   seconds: 5,

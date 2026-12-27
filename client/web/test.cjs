@@ -209,16 +209,20 @@ test("inclusive cycle ranges wrap, resume and handle a single card", () => {
     rangeKey({ grade: "7급", cumulative: true }),
   );
 });
-test("a legacy Hanja preference is independent of course and vocabulary overrides", () => {
+test("decks follow the profile default unless explicitly overridden", () => {
   const p = { grade: "8급", method: "cycle", methods: {} };
-  assert.equal(packMethod(p, "한자"), "cycle");
   assert.equal(packKey(p, "한자"), rangeKey(p));
-  assert.equal(packMethod(p, "사자성어"), "spaced");
-  p.methods[packKey(p, "사자성어")] = "cycle";
+  for (const k of ["한자", "한자어", "사자성어", "반대 한자", "반대어"])
+    assert.equal(packMethod(p, k), "cycle");
+  assert.equal(packMethod(p, "복습할 카드"), "spaced");
+  assert.equal(packMethod(p, "가져온 자료"), "spaced");
   p.methods[packKey(p, "한자")] = "spaced";
   assert.equal(packMethod(p, "한자"), "spaced");
-  const other = { ...p, course: "school", school: "중학교" };
-  assert.equal(packMethod(other, "한자"), "cycle");
-  assert.equal(packMethod(other, "사자성어"), "cycle");
-  assert.equal(packMethod(other, "한자어"), "spaced");
+  assert.equal(packMethod({ ...p, grade: "7급" }, "한자"), "cycle");
+  p.methods[packKey(p, "사자성어")] = "cycle";
+  p.method = "spaced";
+  assert.equal(packMethod(p, "사자성어"), "cycle");
+  assert.equal(packMethod(p, "한자어"), "spaced");
+  delete p.methods[packKey(p, "사자성어")];
+  assert.equal(packMethod(p, "사자성어"), "spaced");
 });

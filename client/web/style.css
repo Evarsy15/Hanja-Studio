@@ -1224,3 +1224,11 @@ footer {
   font-size: clamp(32px, 7vw, 94px);
   overflow-wrap: anywhere;
 }
+
+.method-dialog .targets {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.method-dialog .targets label {
+  padding: 10px 12px;
+}

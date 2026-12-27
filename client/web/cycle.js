@@ -22,12 +22,13 @@ function packKey(p, pack) {
   return pack === "한자" ? rangeKey(p) : "묶음:" + pack;
 }
 function packMethod(p, pack) {
-  return p.methods[packKey(p, pack)] ?? (pack === "한자" ? p.method : "spaced");
+  if (!categories.includes(pack)) return "spaced";
+  return p.methods[packKey(p, pack)] ?? p.method;
 }
 function methodEditor(root, initial = "한자", locked = false) {
   root.innerHTML = `<legend>암기 방식과 범위</legend>
   <label>카드 묶음<select name="pack" ${locked ? "disabled" : ""}>${categories.map((c) => `<option ${c === initial ? "selected" : ""}>${c}</option>`).join("")}</select></label>
-  <div class="targets">${radio("studyMode", "spaced", "간격 반복", "")}${radio("studyMode", "cycle", "범위 순회", "")}</div>
+  <div class="targets">${radio("studyMode", "inherit", "기본값", "")}${radio("studyMode", "spaced", "간격 반복", "")}${radio("studyMode", "cycle", "범위 순회", "")}</div>
   <small></small>
   <div class="range-panel">
     <div class="limits">${[
@@ -43,9 +44,11 @@ function methodEditor(root, initial = "한자", locked = false) {
   </div>`;
   const { pack, studyMode, from, to } = root.form.elements;
   const drafts = new Map();
+  const isCycle = () =>
+    (studyMode.value === "inherit" ? db.method : studyMode.value) === "cycle";
   let key, rows;
   function preview() {
-    const cycle = studyMode.value === "cycle";
+    const cycle = isCycle();
     root.querySelector(".range-panel").hidden = !cycle;
     from.disabled = to.disabled = !cycle;
     const a = from.valueAsNumber,
@@ -73,7 +76,7 @@ function methodEditor(root, initial = "한자", locked = false) {
           : all().filter((c) => c.category === pack.value);
       const saved = cycleRange(rows.length, db.ranges[key]);
       const draft = drafts.get(key) ?? {
-        method: packMethod({ ...db, ...p }, pack.value),
+        method: db.methods[key] ?? "inherit",
         ...saved,
       };
       studyMode.value = draft.method;
@@ -83,14 +86,15 @@ function methodEditor(root, initial = "한자", locked = false) {
       root.querySelector("small").textContent =
         (pack.value === "한자" ? courseTitle(p) + " · " : "") +
         rows.length.toLocaleString("ko-KR") +
-        "장";
+        "장 · 기본값 " +
+        (db.method === "cycle" ? "범위 순회" : "간격 반복");
     }
     if (preview()) {
       const saved = cycleRange(rows.length, db.ranges[key]);
       const a = from.valueAsNumber,
         b = to.valueAsNumber;
       const range =
-        studyMode.value === "spaced" || (a === saved.from && b === saved.to)
+        !isCycle() || (a === saved.from && b === saved.to)
           ? saved
           : { from: a, to: b, current: a };
       drafts.set(key, { method: studyMode.value, ...range });
@@ -100,9 +104,10 @@ function methodEditor(root, initial = "한자", locked = false) {
     update,
     commit() {
       for (const [id, { method, ...range }] of drafts) {
-        db.methods[id] = method;
+        if (method === "inherit") delete db.methods[id];
+        else db.methods[id] = method;
         if (
-          method === "cycle" &&
+          (db.methods[id] ?? db.method) === "cycle" &&
           (db.ranges[id]?.from !== range.from || db.ranges[id]?.to !== range.to)
         )
           db.ranges[id] = range;

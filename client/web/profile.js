@@ -77,14 +77,15 @@ function profile(body) {
     <div class="course-grid tracks">${schools.map((g) => radio("school", g, g, db.school || schools[0])).join("")}</div>
   </fieldset>
   <div class="scope"><label><input name="cumulative" type="checkbox" ${db.cumulative ? "checked" : ""}>하위 급수도 함께 학습</label><output aria-live="polite"></output></div>
-  <fieldset class="rotation"></fieldset>
+  <fieldset class="rotation"><legend>기본 암기 방식</legend>
+    <div class="targets">${radio("defaultMode", "spaced", "간격 반복", db.method)}${radio("defaultMode", "cycle", "범위 순회", db.method)}</div>
+  </fieldset>
   <fieldset><legend>하루 학습 목표</legend><div class="targets">${[5, 10, 20, 30].map((n) => `<label><input type="radio" name="goal" value="${n}" ${db.goal === n ? "checked" : ""}>${n}개</label>`).join("")}</div></fieldset>
   <div class="profile-bottom"><p>이 브라우저에 저장되며, 과정을 바꿔도 이전 기록은 유지됩니다.</p>
     <button type="submit" class="primary">${db.grade ? "변경 사항 저장" : "저장하고 시작하기"}</button></div>
   </form>`;
   const form = $(".profile-form"),
     { nickname, course, school, grade, cumulative, goal } = form.elements;
-  const editor = methodEditor(form.querySelector(".rotation"));
   const selection = () => ({
     course: course.value,
     school: school.value,
@@ -93,7 +94,6 @@ function profile(body) {
   });
   const update = () => {
     const p = selection();
-    editor.update(p);
     $("#exam").hidden = p.course !== "exam";
     $("#school").hidden = p.course !== "school";
     cumulative.closest("label").hidden = p.course !== "exam";
@@ -108,11 +108,11 @@ function profile(body) {
   update();
   form.onsubmit = (e) => {
     e.preventDefault();
-    editor.commit();
     Object.assign(db, {
       nickname: nickname.value.trim(),
       ...selection(),
       goal: Number(goal.value),
+      method: form.elements.defaultMode.value,
     });
     save();
     featured = firstCard();
