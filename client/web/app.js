@@ -123,7 +123,8 @@ function sideMenu() {
     );
   function group(key, name, primary, extra) {
     const open = expanded.has(key);
-    return `<div class="nav-group"><small>${name}</small>${primary.map(item).join("")}<button class="expand" data-act="expand:${key}" aria-expanded="${open}" aria-label="${name} 더보기">${icon("chevron-down")}${open ? "접기" : "더보기"}</button><div ${open ? "" : "hidden"}>${extra.map(item).join("")}</div></div>`;
+    const label = open ? "접기" : "더보기";
+    return `<div class="nav-group"><small>${name}</small>${primary.map(item).join("")}<div id="extra-${key}" ${open ? "" : "hidden"}>${extra.map(item).join("")}</div><button class="expand" data-act="expand:${key}" aria-controls="extra-${key}" aria-expanded="${open}" aria-label="${name} ${label}">${icon("chevron-down")}${label}</button></div>`;
   }
   return (
     item(nav[0]) +
