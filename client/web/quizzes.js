@@ -170,3 +170,33 @@ function notebook(body) {
   board = sheet.pad;
   body.append(sheet.paper);
 }
+
+// Both questions and distractors use the same ordered slice as the Hanja deck.
+function choiceScope(rows, profile) {
+  const course = coursePool(rows, profile);
+  const cycle = packMethod(profile, "한자") === "cycle";
+  const range = cycleRange(
+    course.length,
+    cycle ? profile.ranges[rangeKey(profile)] : undefined,
+  );
+  const pool = course.slice(range.from - 1, range.to);
+  const lower = courseType(profile) === "exam" && profile.cumulative;
+  const label = [
+    courseTitle(profile),
+    lower && "하위 급수 포함",
+    cycle && `${range.from}–${range.to}번`,
+    `${pool.length}자`,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  return { pool, label };
+}
+function choiceOptions(answer, pool, format) {
+  const choices = new Map([[format(answer), answer]]);
+  for (const x of pool) {
+    if (x.term !== answer.term && !choices.has(format(x)))
+      choices.set(format(x), x);
+    if (choices.size === 4) break;
+  }
+  return [...choices.values()];
+}

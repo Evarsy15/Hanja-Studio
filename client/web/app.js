@@ -252,9 +252,14 @@ function quizMenu() {
   return `<div class="quiz-menu"><div><h3>주관식</h3>${shortcuts(quizzes.slice(0, -1))}</div><div><h3>객관식</h3>${shortcuts(quizzes.slice(-1))}</div></div>`;
 }
 let wordScope = "";
+let choiceSession;
 let activePack = null;
 function start(mode, items, pack = null) {
   activePack = pack;
+  if (mode === "quiz" && !items) {
+    choiceSession = choiceScope(all(), db);
+    items = mix(choiceSession.pool).slice(0, 10);
+  }
   if (mode === "word" && !items) {
     const pool = wordPool(hanja());
     wordScope = pool.length ? "내 과정" : "공통 어휘";
@@ -306,13 +311,13 @@ function study(body) {
         : c.term;
     area.innerHTML = `<div class="big han">${front}</div>${shown ? `<h2>${esc(gloss(c))}</h2>${ratings()}` : button("reveal", icon("eye") + (c.category === "한자" ? "훈음 확인" : "정답 확인"), "primary")}`;
   } else {
-    const choices = new Map([[gloss(c), c]]);
-    for (const x of mix(hanja())) {
-      if (x.term !== c.term && !choices.has(gloss(x))) choices.set(gloss(x), x);
-      if (choices.size === 4) break;
+    const { pool, label } = choiceSession;
+    const options = mix(choiceOptions(c, mix(pool), gloss));
+    if (options.length < 2) {
+      body.innerHTML = `<div class="empty"><small>${esc(label)}</small><p>객관식에는 서로 다른 훈음이 두 개 이상 필요해요.</p>${button("packs", "암기 카드에서 범위 변경", "outline")}</div>`;
+      return;
     }
-    const options = mix([...choices.values()]);
-    area.innerHTML = `<small>다음 한자의 훈음을 고르세요</small><div class="big han">${c.term}</div><div class="options">${options.map((x) => button("pick:" + x.id, esc(gloss(x)), "outline")).join("")}</div><div id="feedback" aria-live="polite"></div>`;
+    area.innerHTML = `<small>${esc(label)}</small><p>다음 한자의 훈음을 고르세요</p><div class="big han">${c.term}</div><div class="options">${options.map((x) => button("pick:" + x.id, esc(gloss(x)), "outline")).join("")}</div><div id="feedback" aria-live="polite"></div>`;
   }
 }
 function ratings() {

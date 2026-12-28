@@ -20,6 +20,8 @@ const {
   stepRange,
   packKey,
   packMethod,
+  choiceScope,
+  choiceOptions,
 } = vm.runInNewContext(
   fs.readFileSync("profile.js", "utf8") +
     "\n" +
@@ -32,7 +34,7 @@ const {
     fs.readFileSync("study.js", "utf8") +
     "\n" +
     fs.readFileSync("cycle.js", "utf8") +
-    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange,packKey,packMethod})",
+    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange,packKey,packMethod,choiceScope,choiceOptions})",
   { crypto, structuredClone, cards: require("./catalog.cjs") },
 );
 test("bundled data round trips without duplicates", () => {
@@ -225,4 +227,41 @@ test("decks follow the profile default unless explicitly overridden", () => {
   assert.equal(packMethod(p, "한자어"), "spaced");
   delete p.methods[packKey(p, "사자성어")];
   assert.equal(packMethod(p, "사자성어"), "spaced");
+});
+test("multiple choice uses the active course and inclusive range for every option", () => {
+  for (const p of [
+    { grade: "8급" },
+    { grade: "7급", cumulative: true },
+    { course: "school", school: "고등학교" },
+    { course: "free" },
+  ]) {
+    const key = rangeKey(p);
+    const profile = {
+      ...p,
+      methods: { [key]: "cycle" },
+      method: "spaced",
+      ranges: { [key]: { from: 3, to: 6, current: 4 } },
+    };
+    const course = coursePool(cards, profile);
+    const { pool } = choiceScope(cards, profile);
+    assert.deepEqual(pool, course.slice(2, 6));
+    for (const c of pool) {
+      const options = choiceOptions(c, pool, (x) => x.meaning + x.reading);
+      assert.ok(options.includes(c));
+      assert.ok(options.every((x) => pool.includes(x)));
+    }
+    profile.methods[key] = "spaced";
+    assert.deepEqual(choiceScope(cards, profile).pool, course);
+  }
+});
+test("small quiz ranges never borrow extra distractors", () => {
+  const p = { grade: "8급", methods: {}, method: "cycle", ranges: {} };
+  for (const n of [1, 2, 3, 4, 10]) {
+    p.ranges[rangeKey(p)] = { from: 1, to: n };
+    const { pool } = choiceScope(cards, p);
+    assert.equal(
+      choiceOptions(pool[0], pool, (x) => x.term).length,
+      Math.min(n, 4),
+    );
+  }
 });
