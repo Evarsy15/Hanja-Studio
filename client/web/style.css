@@ -1232,3 +1232,8 @@ footer {
 .method-dialog .targets label {
   padding: 10px 12px;
 }
+.quiz-scope {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--green);
+}

@@ -20,8 +20,9 @@ const {
   stepRange,
   packKey,
   packMethod,
-  choiceScope,
+  quizScope,
   choiceOptions,
+  mix,
 } = vm.runInNewContext(
   fs.readFileSync("profile.js", "utf8") +
     "\n" +
@@ -34,7 +35,7 @@ const {
     fs.readFileSync("study.js", "utf8") +
     "\n" +
     fs.readFileSync("cycle.js", "utf8") +
-    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange,packKey,packMethod,choiceScope,choiceOptions})",
+    "\n;({cards,importCards,bindBoard,grades,gradePool,coursePool,words,wordPool,accepts,schedule,dueCards,studyGroups,rangeKey,cycleRange,stepRange,packKey,packMethod,quizScope,choiceOptions,mix})",
   { crypto, structuredClone, cards: require("./catalog.cjs") },
 );
 test("bundled data round trips without duplicates", () => {
@@ -243,7 +244,7 @@ test("multiple choice uses the active course and inclusive range for every optio
       ranges: { [key]: { from: 3, to: 6, current: 4 } },
     };
     const course = coursePool(cards, profile);
-    const { pool } = choiceScope(cards, profile);
+    const { pool } = quizScope(cards, profile);
     assert.deepEqual(pool, course.slice(2, 6));
     for (const c of pool) {
       const options = choiceOptions(c, pool, (x) => x.meaning + x.reading);
@@ -251,17 +252,42 @@ test("multiple choice uses the active course and inclusive range for every optio
       assert.ok(options.every((x) => pool.includes(x)));
     }
     profile.methods[key] = "spaced";
-    assert.deepEqual(choiceScope(cards, profile).pool, course);
+    assert.deepEqual(quizScope(cards, profile).pool, course);
   }
 });
 test("small quiz ranges never borrow extra distractors", () => {
   const p = { grade: "8급", methods: {}, method: "cycle", ranges: {} };
   for (const n of [1, 2, 3, 4, 10]) {
     p.ranges[rangeKey(p)] = { from: 1, to: n };
-    const { pool } = choiceScope(cards, p);
+    const { pool } = quizScope(cards, p);
     assert.equal(
       choiceOptions(pool[0], pool, (x) => x.term).length,
       Math.min(n, 4),
     );
   }
+});
+test("all quiz types share the same range and never fall back to unrelated words", () => {
+  const rows = [...cards, ...words];
+  const p = { grade: "8급", method: "cycle", methods: {}, ranges: {} };
+  const key = rangeKey(p);
+  p.ranges[key] = { from: 29, to: 30 };
+  for (const mode of ["huneum", "write", "quiz"]) {
+    assert.equal(
+      quizScope(rows, p, mode)
+        .pool.map((c) => c.term)
+        .join(""),
+      "學校",
+    );
+  }
+  assert.deepEqual(
+    Array.from(quizScope(rows, p, "word").pool, (c) => c.term),
+    ["學校"],
+  );
+  p.ranges[key].to = 29;
+  assert.equal(mix(quizScope(rows, p, "word").pool).length, 0);
+  p.ranges[key].to = 30;
+  p.ranges[packKey(p, "한자어")] = { from: 2, to: 4 };
+  assert.equal(mix(quizScope(rows, p, "word").pool).length, 0);
+  p.methods[packKey(p, "한자어")] = "spaced";
+  assert.equal(quizScope(rows, p, "word").pool.length, 1);
 });

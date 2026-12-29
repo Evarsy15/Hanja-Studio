@@ -1,3 +1,11 @@
+const mix = (arr) => {
+  let a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    let j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
 // Common vocabulary until the dictionary provides course-specific entries.
 const words = [
   ["學校", "학교", "학생이 모여 배우는 곳"],
@@ -58,9 +66,9 @@ const words = [
   meaning,
 }));
 
-function wordPool(pool) {
+function wordPool(pool, candidates = words) {
   const terms = new Set(pool.map((c) => c.term.normalize()));
-  return words.filter((w) =>
+  return candidates.filter((w) =>
     [...w.term].every((ch) => terms.has(ch.normalize())),
   );
 }
@@ -172,7 +180,7 @@ function notebook(body) {
 }
 
 // Both questions and distractors use the same ordered slice as the Hanja deck.
-function choiceScope(rows, profile) {
+function quizScope(rows, profile, mode) {
   const course = coursePool(rows, profile);
   const cycle = packMethod(profile, "한자") === "cycle";
   const range = cycleRange(
@@ -189,6 +197,18 @@ function choiceScope(rows, profile) {
   ]
     .filter(Boolean)
     .join(" · ");
+  if (mode === "word") {
+    const vocabulary = rows.filter((c) => c.category === "한자어");
+    const wordCycle = packMethod(profile, "한자어") === "cycle";
+    const saved = wordCycle && profile.ranges[packKey(profile, "한자어")];
+    const { from, to } = cycleRange(vocabulary.length, saved || undefined);
+    const eligible = wordPool(pool, vocabulary.slice(from - 1, to));
+    const suffix = saved ? ` · 한자어 ${from}–${to}번` : "";
+    return {
+      pool: eligible,
+      label: label + suffix + ` · ${eligible.length}단어`,
+    };
+  }
   return { pool, label };
 }
 function choiceOptions(answer, pool, format) {
