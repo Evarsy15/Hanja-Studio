@@ -8,11 +8,26 @@
 
 기존 Python 함수 `diagnose(request)`를 단일 진입점으로 유지한다. PyQt6는 로컬 작업자에서 직접 호출하고, 웹은 [FastAPI](../core/server/app.py)의 `POST /v1/diagnose`에 연결하는 방안을 제안한다. 두 경로의 입력과 결과는 [진단 계약 v1.0](INTERFACE.md)을 따른다. 웹에서 서버를 사용할 수 없으면 기존 직접 비교를 유지한다.
 
+## 기준 자형 자료
+
+저장소 루트에서 두 서브모듈을 초기화한다.
+
+```sh
+git submodule update --init --depth 1 -- core/data/cjkvi-ids core/data/makemeahanzi
+```
+
+- `core/data/cjkvi-ids/ids.txt`에서 IDS 분해 후보를 조회한다.
+- `core/data/makemeahanzi/`의 `dictionary.txt`에서 부품과 획의 대응을, `graphics.txt`에서 획 윤곽과 중심선을 확인한다.
+
+연결한 버전에서 休는 양쪽 모두 `⿰亻木`이다. CJKVI는 末·未·隹를 각각 한 글자로 두고, Make Me a Hanzi는 `⿻木一`·`⿻一木`·`⿰亻？`로 기록한다. 출처별 원문을 유지하고 미확인 부품은 오자 근거에서 제외한다.
+
+두 자료는 한국 교육용 자형과 대조할 연구 자료다. 배포 전에는 [CJKVI의 파일별 이용 조건](https://github.com/cjkvi/cjkvi-ids#licenses)과 [Make Me a Hanzi의 라이선스](https://github.com/skishore/makemeahanzi/blob/master/COPYING)를 확인한다.
+
 ## 한 번의 진단이 처리되는 순서
 
 | 단계 | 담당 | 반환할 정보 |
 |---|---|---|
-| 기준 조회 | `data/`, `core/ids` | 글자별 기준 획, 허용 변형, 한자 구성 구조(IDS), 출처와 버전 |
+| 기준 조회 | `core/data/`, `core/ids` | 글자별 기준 획, 허용 변형, 한자 구성 구조(IDS), 출처와 버전 |
 | 획 대응 | `core/stroke` | 입력 좌표를 정규화한 뒤 기준 획과 대응시킨 후보, 길이·위치·교차 관계, 원본 획 ID |
 | 오류 판정 | `core/diagnosis` | 구성 요소와 획 차이를 종합한 정답·허용 변형·오답·판단 보류 판정과 근거 |
 | 설명 | `core/agent` | 확정된 근거로 만든 한국어 문장. 초기에는 템플릿을 사용한다. |
