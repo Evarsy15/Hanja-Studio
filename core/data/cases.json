@@ -1,0 +1,15 @@
+[
+  {"target":"玉","contrast":"王","kinds":["missing_stroke"],"check":"오른쪽 아래 점이 빠졌는지 확인한다."},
+  {"target":"日","contrast":"目","kinds":["extra_stroke"],"check":"테두리 안의 가로획이 하나 더 있는지 확인한다."},
+  {"target":"土","contrast":"士","kinds":["length"],"check":"위아래 가로획 길이의 비율을 비교한다."},
+  {"target":"犬","contrast":"太","kinds":["position"],"check":"점이 오른쪽 위에서 두 다리 사이로 이동했는지 확인한다."},
+  {"target":"甲","contrast":"由","kinds":["position","intersection"],"check":"가운데 세로획이 테두리 위와 아래 중 어디로 돌출되는지 확인한다."},
+  {"target":"天","contrast":"夫","kinds":["intersection"],"check":"왼쪽으로 뻗는 삐침이 위쪽 가로획을 관통하는지 확인한다."},
+  {"target":"晴","contrast":"睛","kinds":["component"],"check":"왼쪽 日과 目을 구별한다. 내부 가로획 차이를 중복 감점하지 않는다."},
+  {"target":"困","contrast":"因","kinds":["component"],"check":"바깥 囗을 유지한 채 내부 木과 大를 구별한다."},
+  {"target":"杏","contrast":"呆","kinds":["structure"],"check":"木과 口가 모두 있어도 상하 배치가 뒤바뀌었는지 확인한다."},
+  {"target":"林","contrast":null,"kinds":["structure"],"check":"두 木을 좌우 대신 상하로 배치한 합성 입력을 비교한다."},
+  {"target":"休","contrast":"体","kinds":["extra_stroke","component"],"check":"오른쪽 木에 추가된 가로획으로 本이 된 경우를 한 원인으로 묶는다."},
+  {"target":"末","contrast":"未","kinds":["length"],"check":"두 가로획의 상대 길이를 비교한다."},
+  {"target":"隹","contrast":null,"kinds":["extra_stroke"],"check":"오른쪽 가로획을 다섯 개로 늘린 합성 입력에서 추가 위치를 찾는다."}
+]
