@@ -126,7 +126,7 @@ HanjaTutor-AI/
 │   └── mobile/
 ├── core/
 │   ├── ids/
-│   ├── model/
+│   ├── stroke/
 │   ├── diagnosis/
 │   ├── agent/
 │   └── server/
